@@ -1,6 +1,6 @@
 <Qucs Schematic 26.1.1>
 <Properties>
-  <View=-875,-827,2458,747,0.559808,141,0>
+  <View=-1811,-701,3176,2088,0.315997,0,0>
   <Grid=10,10,1>
   <DataSet=LNA_Layout_Testing_S_Parameters_MkIII.dat>
   <DataDisplay=LNA_Layout_Testing_S_Parameters_MkIII.dpl>

@@ -1,6 +1,6 @@
 <Qucs Schematic 26.1.1>
 <Properties>
-  <View=-1725,-666,2601,1863,0.614951,527,0>
+  <View=-5268,-1311,2846,3185,0.42002,1571,349>
   <Grid=10,10,1>
   <DataSet=LNA_Testing_S_Parameters_MkII.dat>
   <DataDisplay=LNA_Testing_S_Parameters_MkII.dpl>
@@ -40,8 +40,10 @@
   <NutmegEq NutmegEq2 1 64 163 -31 16 0 0 "SP1" 1 "s11_db=dB(s_1_1)" 1 "s21_db=dB(s_2_1)" 1 "s12_db=dB(s_1_2)" 1 "s22_db=dB(s_2_2)" 1 "nf_db=10 * log( cy_2_2 / ( boltz * 10 * (y_2_1 ^ 2) ))" 1>
   <NutmegEq NutmegEq3 1 514 153 -31 16 0 0 "SP1" 1 "delta=(s_1_1 * s_2_2) - (s_1_2 * s_2_1)" 1 "rollett=(1 - (abs(s_1_1) ^ 2) - (abs(s_2_2) ^ 2) + (abs(delta) ^ 2))  / max((2 * abs(s_1_2 * s_2_1)), 0.000000001)" 1 "mu=(1 - (abs(s_1_1) ^ 2))  / ( abs((s_2_2 - (delta * conj(s_1_1)))) + abs(s_1_2 * s_2_1) )" 1>
   <GND * 1 -20 -210 0 0 0 0>
-  <Sub SUB1 1 490 -140 -26 88 0 0 "Schematic/LNA/LNAMkIII_LVS.sch" 0>
   <Idc I2 1 110 -260 -77 -26 0 3 "10 uA" 1>
+  <Sub SUB1 1 490 -140 -26 195 0 0 "Schematic/LNA/LNA.sch" 0>
+  <Vdc V3 1 600 0 18 -26 0 1 "2.5 V" 1>
+  <GND * 1 600 30 0 0 0 0>
 </Components>
 <Wires>
   <290 -190 410 -190 "" 0 0 0 "">
@@ -66,7 +68,9 @@
   <110 -310 490 -310 "" 0 0 0 "">
   <110 -310 110 -290 "" 0 0 0 "">
   <-20 -230 -20 -210 "" 0 0 0 "">
-  <570 -90 570 -90 "Bias" 610 -30 0 "">
+  <570 -50 600 -50 "" 0 0 0 "">
+  <600 -50 600 -30 "" 0 0 0 "">
+  <570 -90 570 -90 "Bias" 600 -80 0 "">
 </Wires>
 <Diagrams>
   <Rect -260 785 585 365 3 #c0c0c0 1 00 1 0 5e+08 5e+09 1 -21.713 5 1.96421 1 -1 0.2 1 315 0 225 1 0 0 "" "" "">
