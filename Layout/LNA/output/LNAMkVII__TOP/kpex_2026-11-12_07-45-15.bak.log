@@ -1,0 +1,222 @@
+[2026-11-12 07:45:15,126] [INFO]    GDS input file passed, running in LVS mode
+[2026-11-12 07:45:15,128] [INFO]    No explicit top cell specified, using top cell 'TOP'
+[2026-11-12 07:45:15,128] [INFO]    LVS input schematic not specified (argument --schematic), using dummy schematic
+[2026-11-12 07:45:15,137] [INFO]    Calling MAGIC
+[2026-11-12 07:45:15,138] [SUBPROCESS]    magic -dnull -noconsole -rcfile ../gf180mcuD.magicrc.custom output/LNAMkVII__TOP/magic_CC/TOP_MAGIC_CC_Script.tcl, output file: output/LNAMkVII__TOP/magic_CC/TOP_MAGIC_CC_Output.txt
+[2026-11-12 07:45:15,151] [SUBPROCESS]    
+[2026-11-12 07:45:15,151] [SUBPROCESS]    Magic 8.3 revision 681 - Compiled on Tue Aug 25 11:50:23 AM CEST 2026.
+[2026-11-12 07:45:15,152] [SUBPROCESS]    Starting magic under Tcl interpreter
+[2026-11-12 07:45:15,152] [SUBPROCESS]    Using the terminal as the console.
+[2026-11-12 07:45:15,153] [SUBPROCESS]    Using NULL graphics device.
+[2026-11-12 07:45:15,167] [SUBPROCESS]    Processing system .magicrc file
+[2026-11-12 07:45:15,173] [SUBPROCESS]    Switching to WIRING tool.
+[2026-11-12 07:45:15,173] [SUBPROCESS]    Switching to NETLIST tool.
+[2026-11-12 07:45:15,174] [SUBPROCESS]    Switching to PICK tool.
+[2026-11-12 07:45:15,174] [SUBPROCESS]    Switching to BOX tool.
+[2026-11-12 07:45:15,175] [SUBPROCESS]    Sourcing design custom .magicrc for technology gf180mcuD ...
+[2026-11-12 07:45:15,175] [SUBPROCESS]    10 Magic internal units = 1 Lambda
+[2026-11-12 07:45:15,176] [SUBPROCESS]    "gf180mcuD" is not one of the extraction styles Magic knows.
+[2026-11-12 07:45:15,176] [SUBPROCESS]    The current style is "default".
+[2026-11-12 07:45:15,177] [SUBPROCESS]    The extraction styles are: default.
+[2026-11-12 07:45:15,197] [SUBPROCESS]    Input style import: scaleFactor=10, multiplier=2
+[2026-11-12 07:45:15,287] [SUBPROCESS]    The following types are not handled by extraction and will be treated as non-electrical types:
+[2026-11-12 07:45:15,287] [SUBPROCESS]        obsactive mvobsactive filldiff fillpoly m1hole obsm1 fillm1 obsv1 m2hole obsm2 fillm2 obsv2 m3hole obsm3 fillm3 m4hole obsm4 fillm4 m5hole obsm5 fillm5 glass fillblock lvstext obscomment 
+[2026-11-12 07:45:15,292] [SUBPROCESS]    Scaled tech values by 10 / 1 to match internal grid scaling
+[2026-11-12 07:45:15,294] [SUBPROCESS]    Loading gf180mcuD Device Generator Menu ...
+[2026-11-12 07:45:15,294] [SUBPROCESS]    Loading "output/LNAMkVII__TOP/magic_CC/TOP_MAGIC_CC_Script.tcl" from command line.
+[2026-11-12 07:45:15,295] [SUBPROCESS]    Warning: Calma reading is not undoable!  I hope that's OK.
+[2026-11-12 07:45:15,296] [SUBPROCESS]    Library written using GDS-II Release 6.0
+[2026-11-12 07:45:15,297] [SUBPROCESS]    Library name: LIB
+[2026-11-12 07:45:15,298] [SUBPROCESS]    Reading "$$$CONTEXT_INFO$$$".
+[2026-11-12 07:45:15,299] [SUBPROCESS]    Reading "TOP".
+[2026-11-12 07:45:15,353] [SUBPROCESS]    Extracting TOP into /foss/designs/LNA/MkIII/Layout/LNA/output/LNAMkVII__TOP/magic_CC/TOP.ext:
+[2026-11-12 07:45:15,354] [SUBPROCESS]    Processing TOP
+[2026-11-12 07:45:15,381] [SUBPROCESS]    Warning:  Ports "Output" and "I1_default_E" are electrically shorted.
+[2026-11-12 07:45:15,382] [SUBPROCESS]    Warning:  Ports "GainStage2" and "I1_default_B" are electrically shorted.
+[2026-11-12 07:45:15,385] [SUBPROCESS]    Warning:  Ports "VDD" and "GND" are electrically shorted.
+[2026-11-12 07:45:15,385] [SUBPROCESS]    Warning:  Ports "VDD" and "I1_default_C" are electrically shorted.
+[2026-11-12 07:45:15,386] [SUBPROCESS]    Warning:  Ports "VDD" and "I1_default_S" are electrically shorted.
+[2026-11-12 07:45:15,386] [SUBPROCESS]    exttospice finished.
+[2026-11-12 07:45:15,387] [INFO]    MAGIC succeeded after 0.2469s
+[2026-11-12 07:45:15,391] [SUBPROCESS]    Report DB saved at: output/LNAMkVII__TOP/magic_CC/TOP_MAGIC_report.rdb.gz
+[2026-11-12 07:45:15,392] [SUBPROCESS]    SPICE netlist saved at: output/LNAMkVII__TOP/magic_CC/TOP.pex.spice
+[2026-11-12 07:45:15,392] [SUBPROCESS]    * NGSPICE file created from TOP.ext - technology: gf180mcuD
+
+.subckt TOP InputBuffer Tbias Output GainStage2 GainStage1 Input iDAC2 Div VDD vDAC
++ BandGap iDAC1
+X0 Tbias a_n5268_7424# VDD VDD pfet_06v0 ad=5.2p pd=20.52u as=15.4p ps=41.54u w=20u l=10u
+X1 VDD Input VDD ppolyf_s r_width=4u r_length=36u
+X2 a_n44_n524# Tbias a_1934_n3434# VDD pfet_03v3 ad=0.486p pd=2.82u as=0.267p ps=1.49u w=0.6u l=0.3u
+X3 VDD InputBuffer a_5136_n6834# VDD nfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X4 a_n5268_7424# BandGap a_5938_7392# VDD nfet_06v0 ad=7.3p pd=21.46u as=2.6p ps=10.52u w=10u l=4u
+X5 a_n124_n2836# a_n44_n524# VDD VDD pfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X6 VDD a_n44_n524# a_n124_n2836# VDD pfet_03v3 ad=12.9p pd=22.58u as=2.6p ps=10.52u w=10u l=0.28u
+X7 VDD GainStage1 a_38_n6834# VDD nfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X8 VDD VDD InputBuffer VDD pfet_03v3 ad=12.9p pd=22.58u as=2.6p ps=10.52u w=10u l=0.28u
+X9 VDD a_2068_n3216# a_7032_n3434# VDD pfet_03v3 ad=0.9p pd=4.2u as=0.48p ps=2.8u w=0.6u l=0.3u
+X10 a_n44_n524# a_1950_n4494# VDD VDD nfet_03v3 ad=0.474p pd=2.78u as=0.273p ps=1.51u w=0.6u l=0.3u
+X11 VDD a_5054_n524# a_4974_n2836# VDD pfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X12 a_10342_n2388# a_2068_n3216# VDD VDD pfet_03v3 ad=0.48p pd=2.8u as=0.9p ps=4.2u w=0.6u l=0.3u
+X13 a_n5268_7424# a_6730_10102# VDD VDD pfet_06v0 ad=7.7p pd=21.54u as=2.6p ps=10.52u w=10u l=4u
+X14 a_5938_7392# iDAC1 VDD VDD nfet_06v0 ad=7.3p pd=21.46u as=13p ps=22.6u w=10u l=4u
+X15 GainStage2 vDAC a_38_n6834# VDD nfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X16 Input Tbias InputBuffer VDD nfet_03v3 ad=2.6p pd=10.52u as=6p ps=21.2u w=10u l=0.28u
+X17 VDD a_n5268_7424# Tbias VDD pfet_06v0 ad=15.4p pd=41.54u as=5.2p ps=20.52u w=20u l=10u
+X18 a_38_n6834# vDAC GainStage2 VDD nfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X19 InputBuffer Tbias Input VDD nfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X20 VDD VDD cap_nmos_03v3_b c_width=0.6u c_length=0.3u
+X21 a_n124_n2836# a_n44_n524# VDD VDD pfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X22 VDD a_6730_10102# a_6730_10102# VDD pfet_06v0 ad=2.6p pd=10.52u as=7.7p ps=21.54u w=10u l=4u
+X23 a_1934_n3434# GainStage2 a_1950_n4494# VDD pfet_03v3 ad=0.267p pd=1.49u as=0.48p ps=2.8u w=0.6u l=0.3u
+X24 VDD GainStage1 a_38_n6834# VDD nfet_03v3 ad=13.2p pd=22.64u as=2.6p ps=10.52u w=10u l=0.28u
+X25 a_5136_n6834# vDAC GainStage1 VDD nfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X26 a_4974_n2836# a_5054_n524# VDD VDD pfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X27 VDD a_5054_n524# a_4974_n2836# VDD pfet_03v3 ad=12.9p pd=22.58u as=2.6p ps=10.52u w=10u l=0.28u
+X28 InputBuffer VDD VDD VDD pfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X29 a_n124_n2836# GainStage2 VDD ppolyf_s r_width=2u r_length=5u
+X30 a_5054_n524# Tbias a_7032_n3434# VDD pfet_03v3 ad=0.486p pd=2.82u as=0.267p ps=1.49u w=0.6u l=0.3u
+X31 VDD a_n5268_7424# Tbias VDD pfet_06v0 ad=5.2p pd=20.52u as=5.2p ps=20.52u w=20u l=10u
+X32 GainStage2 vDAC a_38_n6834# VDD nfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X33 Input Tbias InputBuffer VDD nfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X34 a_38_n6834# GainStage1 VDD VDD nfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X35 VDD InputBuffer a_5136_n6834# VDD nfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X36 VDD a_7048_n4494# a_7048_n4494# VDD nfet_03v3 ad=0.273p pd=1.51u as=0.48p ps=2.8u w=0.6u l=0.3u
+X37 a_5054_n524# a_7048_n4494# VDD VDD nfet_03v3 ad=0.474p pd=2.78u as=0.273p ps=1.51u w=0.6u l=0.3u
+X38 GainStage1 vDAC a_5136_n6834# VDD nfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X39 a_38_n6834# GainStage1 VDD VDD nfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X40 a_5136_n6834# vDAC GainStage1 VDD nfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X41 VDD iDAC1 iDAC1 VDD nfet_06v0 ad=2.6p pd=10.52u as=7.3p ps=21.46u w=10u l=4u
+X42 VDD a_5054_n524# a_4974_n2836# VDD pfet_03v3 ad=2.6p pd=10.52u as=5.3p ps=21.06u w=10u l=0.28u
+X43 a_10342_n2388# Tbias VDD VDD pfet_03v3 ad=0.27p pd=1.5u as=0.474p ps=2.78u w=0.6u l=0.3u
+X44 a_4974_n2836# a_5054_n524# VDD VDD pfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X45 a_4974_n2836# GainStage1 VDD ppolyf_s r_width=2u r_length=5u
+X46 Tbias a_n5268_7424# VDD VDD pfet_06v0 ad=5.2p pd=20.52u as=5.2p ps=20.52u w=20u l=10u
+X47 VDD a_n44_n524# a_n124_n2836# VDD pfet_03v3 ad=2.6p pd=10.52u as=5.3p ps=21.06u w=10u l=0.28u
+X48 VDD VDD InputBuffer VDD pfet_03v3 ad=2.6p pd=10.52u as=5.3p ps=21.06u w=10u l=0.28u
+X49 a_2068_n3216# a_2068_n3216# VDD VDD pfet_03v3 ad=0.39p pd=2.5u as=0.828p ps=3.96u w=0.6u l=0.3u
+X50 VDD VDD cap_nmos_03v3_b c_width=0.6u c_length=0.3u
+X51 InputBuffer VDD VDD VDD pfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X52 Output VDD VDD ppolyf_u_1k r_width=4u r_length=4u
+X53 Input Tbias InputBuffer VDD nfet_03v3 ad=5.5p pd=21.1u as=2.6p ps=10.52u w=10u l=0.28u
+X54 Tbias Div cap_mim_2f0_m4m5_noshield c_width=22u c_length=11u
+X55 a_2068_n3216# iDAC1 VDD VDD nfet_06v0 ad=7.3p pd=21.46u as=2.6p ps=10.52u w=10u l=4u
+X56 VDD GainStage1 a_38_n6834# VDD nfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X57 a_5136_n6834# InputBuffer VDD VDD nfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X58 VDD a_2068_n3216# a_1934_n3434# VDD pfet_03v3 ad=0.9p pd=4.2u as=0.48p ps=2.8u w=0.6u l=0.3u
+X59 a_5136_n6834# vDAC GainStage1 VDD nfet_03v3 ad=2.6p pd=10.52u as=6p ps=21.2u w=10u l=0.28u
+X60 VDD InputBuffer a_5136_n6834# VDD nfet_03v3 ad=13.2p pd=22.64u as=2.6p ps=10.52u w=10u l=0.28u
+X61 VDD InputBuffer a_10342_n2388# VDD pfet_03v3 ad=0.486p pd=2.82u as=0.27p ps=1.5u w=0.6u l=0.3u
+X62 GainStage1 vDAC a_5136_n6834# VDD nfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X63 Div Tbias VDD ppolyf_u_1k r_width=1u r_length=20u
+X64 a_38_n6834# vDAC GainStage2 VDD nfet_03v3 ad=2.6p pd=10.52u as=6p ps=21.2u w=10u l=0.28u
+X65 VDD GainStage2 Output VDD npn_10p00x10p00
+X66 Div iDAC2 VDD VDD nfet_06v0 ad=7.3p pd=21.46u as=2.6p ps=10.52u w=10u l=4u
+X67 VDD a_n44_n524# a_n124_n2836# VDD pfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X68 VDD VDD InputBuffer VDD pfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X69 VDD a_1950_n4494# a_1950_n4494# VDD nfet_03v3 ad=0.273p pd=1.51u as=0.48p ps=2.8u w=0.6u l=0.3u
+X70 a_5938_7392# Div a_6730_10102# VDD nfet_06v0 ad=2.6p pd=10.52u as=7.3p ps=21.46u w=10u l=4u
+X71 a_5136_n6834# InputBuffer VDD VDD nfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X72 a_7032_n3434# GainStage1 a_7048_n4494# VDD pfet_03v3 ad=0.267p pd=1.49u as=0.48p ps=2.8u w=0.6u l=0.3u
+X73 VDD iDAC2 iDAC2 VDD nfet_06v0 ad=2.6p pd=10.52u as=7.3p ps=21.46u w=10u l=4u
+X74 a_38_n6834# vDAC GainStage2 VDD nfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+X75 InputBuffer Tbias Input VDD nfet_03v3 ad=2.6p pd=10.52u as=2.6p ps=10.52u w=10u l=0.28u
+C0 a_7048_n4494# a_5054_n524# 0.07007f
+C1 a_2068_n3216# a_5054_n524# 1.26161f
+C2 a_1950_n4494# a_n44_n524# 0.07007f
+C3 Tbias a_10342_n2388# 0.06484f
+C4 a_10342_n2388# InputBuffer 0.09075f
+C5 GainStage1 Tbias 0.48099f
+C6 a_n5268_7424# a_2068_n3216# 0.44228f
+C7 Tbias GainStage2 0.03067f
+C8 a_6730_10102# BandGap 0.02463f
+C9 a_n5268_7424# a_5938_7392# 0.05918f
+C10 a_2068_n3216# Div 0.14454f
+C11 Tbias InputBuffer 1.3516f
+C12 a_4974_n2836# a_5054_n524# 0.50491f
+C13 a_5938_7392# Div 1.08727f
+C14 a_7048_n4494# a_7032_n3434# 0.02626f
+C15 GainStage2 a_1934_n3434# 0.09831f
+C16 a_2068_n3216# iDAC1 0.52559f
+C17 a_2068_n3216# a_7032_n3434# 0.02295f
+C18 a_5938_7392# iDAC1 0.43871f
+C19 Tbias a_1934_n3434# 0.05126f
+C20 a_5136_n6834# vDAC 0.764f
+C21 a_6730_10102# a_2068_n3216# 0.09199f
+C22 a_n44_n524# a_n124_n2836# 0.50491f
+C23 a_n5268_7424# Div 2.10836f
+C24 Tbias Input 0.9019f
+C25 a_10342_n2388# a_2068_n3216# 0.02078f
+C26 a_6730_10102# a_5938_7392# 0.35992f
+C27 InputBuffer Input 2.87851f
+C28 GainStage1 a_7048_n4494# 0.04494f
+C29 a_5054_n524# a_7032_n3434# 0.05137f
+C30 Output vDAC 0.04826f
+C31 a_7048_n4494# Tbias 0.01404f
+C32 a_n5268_7424# iDAC1 0.80463f
+C33 Tbias a_2068_n3216# 12.1605f
+C34 GainStage2 a_1950_n4494# 0.04494f
+C35 iDAC2 Div 0.30751f
+C36 InputBuffer a_2068_n3216# 0.0116f
+C37 a_6730_10102# a_n5268_7424# 1.31667f
+C38 GainStage1 a_5136_n6834# 2.87448f
+C39 Div iDAC1 0.12131f
+C40 Tbias a_n44_n524# 0.10217f
+C41 Tbias a_1950_n4494# 0.01404f
+C42 a_38_n6834# vDAC 0.764f
+C43 BandGap a_2068_n3216# 0.21724f
+C44 a_6730_10102# Div 0.38798f
+C45 Tbias a_5136_n6834# 0.05857f
+C46 GainStage1 a_4974_n2836# 0.0131f
+C47 Tbias a_5054_n524# 0.10217f
+C48 a_5136_n6834# InputBuffer 0.7636f
+C49 BandGap a_5938_7392# 0.43827f
+C50 Output GainStage2 3.04747f
+C51 a_1934_n3434# a_2068_n3216# 0.02295f
+C52 Tbias a_n5268_7424# 9.99882f
+C53 a_1934_n3434# a_n44_n524# 0.05137f
+C54 Output Tbias 0.4205f
+C55 a_6730_10102# iDAC1 0.49683f
+C56 a_1950_n4494# a_1934_n3434# 0.02626f
+C57 GainStage1 vDAC 0.64731f
+C58 Tbias Div 2.05079f
+C59 vDAC GainStage2 0.4968f
+C60 GainStage1 a_38_n6834# 0.7636f
+C61 BandGap a_n5268_7424# 0.40202f
+C62 a_38_n6834# GainStage2 2.85904f
+C63 Tbias vDAC 5.31068f
+C64 GainStage1 a_7032_n3434# 0.09831f
+C65 InputBuffer vDAC 0.14291f
+C66 GainStage2 a_n124_n2836# 0.0131f
+C67 Tbias a_38_n6834# 0.05857f
+C68 BandGap Div 0.03069f
+C69 a_5938_7392# a_2068_n3216# 0.03738f
+C70 Tbias a_7032_n3434# 0.05126f
+C71 a_n44_n524# a_2068_n3216# 1.26161f
+C72 Input VDD 4.8707f
+C73 vDAC VDD 9.23381f
+C74 GainStage1 VDD 6.59329f
+C75 InputBuffer VDD 10.3459f
+C76 Output VDD 4.75454f
+C77 BandGap VDD 1.48848f
+C78 iDAC1 VDD 7.27325f
+C79 iDAC2 VDD 4.88984f
+C80 Tbias VDD 47.2361f
+C81 Div VDD 9.73247f
+C82 GainStage2 VDD 8.94344f
+C83 a_5136_n6834# VDD 3.15838f ; **FLOATING
+C84 a_38_n6834# VDD 3.1841f ; **FLOATING
+C85 a_7048_n4494# VDD 0.74477f ; **FLOATING
+C86 a_7032_n3434# VDD 0.2214f ; **FLOATING
+C87 a_1950_n4494# VDD 0.74477f ; **FLOATING
+C88 a_1934_n3434# VDD 0.2214f ; **FLOATING
+C89 a_10342_n2388# VDD 0.32966f ; **FLOATING
+C90 a_4974_n2836# VDD 4.13858f ; **FLOATING
+C91 a_n124_n2836# VDD 4.13801f ; **FLOATING
+C92 a_5054_n524# VDD 5.92862f ; **FLOATING
+C93 a_n44_n524# VDD 5.92482f ; **FLOATING
+C94 a_5938_7392# VDD 1.06361f ; **FLOATING
+C95 a_6730_10102# VDD 4.59153f ; **FLOATING
+C96 a_n5268_7424# VDD 18.4287f ; **FLOATING
+C97 a_2068_n3216# VDD 21.7664f ; **FLOATING
+.ends
+

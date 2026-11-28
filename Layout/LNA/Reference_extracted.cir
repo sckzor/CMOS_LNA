@@ -1,0 +1,32 @@
+* Extracted by KLayout with GF180MCU LVS runset on : 28/11/2026 05:58
+
+* cell Reference
+* pin SUB
+.SUBCKT Reference SUB
+* device instance $1 r0 *1 53.08,18.96 nfet_06v0
+M$1 SUB \$9 \$9 SUB nfet_06v0 L=4U W=10U AS=7.3P AD=2.6P PS=21.46U PD=10.52U
+* device instance $2 r0 *1 57.6,18.96 nfet_06v0
+M$2 \$10 \$9 SUB SUB nfet_06v0 L=4U W=10U AS=2.6P AD=7.3P PS=10.52U PD=21.46U
+* device instance $3 r0 *1 57.6,7.34 nfet_06v0
+M$3 \$5 \$9 SUB SUB nfet_06v0 L=4U W=10U AS=4.9P AD=7.3P PS=20.98U PD=21.46U
+* device instance $4 r0 *1 24.37,8.94 cap_mim_2f0fF
+C$4 \$3 \$2 4.84e-13 cap_mim_2f0fF A=242P P=66U
+* device instance $5 r0 *1 66.33,20.89 pfet_06v0
+M$5 \$1 \$7 \$7 \$1 pfet_06v0 L=4U W=10U AS=7.7P AD=2.6P PS=21.54U PD=10.52U
+* device instance $6 r0 *1 70.85,20.89 pfet_06v0
+M$6 \$8 \$7 \$1 \$1 pfet_06v0 L=4U W=10U AS=2.6P AD=7.7P PS=10.52U PD=21.54U
+* device instance $7 r180 *1 59.29,28.34 pfet_03v3
+M$7 \$1 \$10 \$10 \$1 pfet_03v3 L=0.3U W=0.6U AS=0.39P AD=0.39P PS=2.5U PD=2.5U
+* device instance $8 r180 *1 36.24,27.15 ppolyf_u_1k
+R$8 \$2 \$3 SUB 20000 ppolyf_u_1k L=20U W=1U
+* device instance $9 r0 *1 66.33,7.34 nfet_06v0
+M$9 \$5 \$3 \$7 SUB nfet_06v0 L=4U W=10U AS=7.3P AD=2.6P PS=21.46U PD=10.52U
+* device instance $10 r0 *1 70.85,7.34 nfet_06v0
+M$10 \$8 \$6 \$5 SUB nfet_06v0 L=4U W=10U AS=2.6P AD=7.3P PS=10.52U PD=21.46U
+* device instance $11 r0 *1 -7.47,20.37 nfet_06v0
+M$11 SUB \$11 \$11 SUB nfet_06v0 L=4U W=10U AS=7.3P AD=2.6P PS=21.46U PD=10.52U
+* device instance $12 r0 *1 -2.95,20.37 nfet_06v0
+M$12 \$3 \$11 SUB SUB nfet_06v0 L=4U W=10U AS=2.6P AD=7.3P PS=10.52U PD=21.46U
+* device instance $13 r0 *1 8.57,12.8 pfet_06v0
+M$13 \$2 \$8 \$1 \$1 pfet_06v0 L=10U W=80U AS=31P AD=31P PS=103.1U PD=103.1U
+.ENDS Reference

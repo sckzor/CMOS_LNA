@@ -1,0 +1,390 @@
+GDS input file passed, running in LVS mode
+No explicit top cell specified, using top cell 'TOP'
+LVS input schematic not specified (argument --schematic), using dummy schematic
+Calling MAGIC
+magic -dnull -noconsole -rcfile ../gf180mcuD.magicrc.custom output/LNAMkVII__TOP/magic_CC/TOP_MAGIC_CC_Script.tcl, output file: output/LNAMkVII__TOP/magic_CC/TOP_MAGIC_CC_Output.txt
+
+Magic 8.3 revision 681 - Compiled on Tue Aug 25 11:50:23 AM CEST 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design custom .magicrc for technology gf180mcuD ...
+10 Magic internal units = 1 Lambda
+"gf180mcuD" is not one of the extraction styles Magic knows.
+The current style is "default".
+The extraction styles are: default.
+Input style import: scaleFactor=10, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    obsactive mvobsactive filldiff fillpoly m1hole obsm1 fillm1 obsv1 m2hole obsm2 fillm2 obsv2 m3hole obsm3 fillm3 m4hole obsm4 fillm4 m5hole obsm5 fillm5 glass fillblock lvstext obscomment 
+Scaled tech values by 10 / 1 to match internal grid scaling
+Loading gf180mcuD Device Generator Menu ...
+Loading "output/LNAMkVII__TOP/magic_CC/TOP_MAGIC_CC_Script.tcl" from command line.
+Warning: Calma reading is not undoable!  I hope that's OK.
+Library written using GDS-II Release 6.0
+Library name: LIB
+Reading "$$$CONTEXT_INFO$$$".
+Reading "TOP".
+Extracting TOP into /foss/designs/LNA/MkIII/Layout/LNA/output/LNAMkVII__TOP/magic_CC/TOP.ext:
+Processing TOP
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 15
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 15
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 15
+Device has multiple lengths:  scaling all widths to length 15
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+Device has multiple lengths:  scaling all widths to length 31
+TOP: 63 warnings
+Total of 63 warnings.
+Warning:  Ports "Output" and "I1_default_E" are electrically shorted.
+Warning:  Ports "GainStage2" and "I1_default_B" are electrically shorted.
+Warning:  Ports "VDD" and "GND" are electrically shorted.
+Warning:  Ports "VDD" and "InputBuffer" are electrically shorted.
+Warning:  Ports "VDD" and "I1_default_C" are electrically shorted.
+Warning:  Ports "VDD" and "I1_default_S" are electrically shorted.
+exttospice finished.
+MAGIC succeeded after 0.2806s
+Report DB saved at: output/LNAMkVII__TOP/magic_CC/TOP_MAGIC_report.rdb.gz
+SPICE netlist saved at: output/LNAMkVII__TOP/magic_CC/TOP.pex.spice
+* NGSPICE file created from TOP.ext - technology: gf180mcuD
+
+.subckt TOP Tbias Output GainStage2 GainStage1 Input iDAC2 Div VDD vDAC BandGap iDAC1
+X0 Tbias a_n5268_7424# VDD VDD pfet_06v0 ad=5.2p pd=20.52u as=15.4p ps=41.54u w=20u l=10u
+X1 VDD a_2084_n4276# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=5.74245n ps=1.48138m w=1.225u l=0.155u
+X2 a_n5268_7424# BandGap a_5938_7392# VDD nfet_06v0 ad=7.3p pd=21.46u as=2.6p ps=10.52u w=10u l=4u
+X3 VDD a_6494_n7254# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=1.82u l=0.155u
+X4 VDD a_596_n524# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=7.725u l=0.155u
+X5 a_2099_n3185# a_10500_n1640# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.18u l=0.155u
+X6 a_2099_n3185# a_2068_n3216# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.18u l=0.155u
+X7 a_n5268_7424# a_6730_10102# VDD VDD pfet_06v0 ad=7.7p pd=21.54u as=2.6p ps=10.52u w=10u l=4u
+X8 a_5938_7392# iDAC1 VDD VDD nfet_06v0 ad=7.3p pd=21.46u as=13p ps=22.6u w=10u l=4u
+X9 VDD a_436_n524# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=7.725u l=0.155u
+X10 Tbias a_2322_n3746# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.18u l=0.155u
+X11 vDAC a_436_n7254# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.155u l=0.155u
+X12 VDD a_n5268_7424# Tbias VDD pfet_06v0 ad=15.4p pd=41.54u as=5.2p ps=20.52u w=20u l=10u
+X13 GainStage1 a_916_n7254# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.155u l=0.155u
+X14 VDD a_5054_n524# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=7.725u l=0.155u
+X15 VDD a_10498_n2170# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=1.855u l=0.155u
+X16 VDD a_11864_n524# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=8.275u l=0.155u
+X17 VDD a_10500_n2880# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=1.225u l=0.155u
+X18 Tbias a_11224_n5928# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.155u l=0.155u
+X19 GainStage1 a_1236_n7254# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.155u l=0.155u
+X20 vDAC a_5214_n7254# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.155u l=0.155u
+X21 VDD a_6730_10102# a_6730_10102# VDD pfet_06v0 ad=2.6p pd=10.52u as=7.7p ps=21.54u w=10u l=4u
+X22 VDD a_11704_n524# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=8.275u l=0.155u
+X23 Tbias a_11704_n5928# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.155u l=0.155u
+X24 VDD a_n44_n524# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=7.725u l=0.155u
+X25 Tbias a_10258_n2170# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.18u l=0.155u
+X26 GainStage2 a_2084_n3746# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.18u l=0.155u
+X27 VDD a_7182_n4276# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=1.225u l=0.155u
+X28 vDAC a_276_n7254# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.155u l=0.155u
+X29 VDD a_n5268_7424# Tbias VDD pfet_06v0 ad=5.2p pd=20.52u as=5.2p ps=20.52u w=20u l=10u
+X30 GainStage1 a_756_n7254# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.155u l=0.155u
+X31 VDD a_6014_n7254# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=1.82u l=0.155u
+X32 VDD a_276_n524# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=7.725u l=0.155u
+X33 vDAC a_n44_n7254# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.155u l=0.155u
+X34 GainStage1 a_1076_n7254# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.155u l=0.155u
+X35 vDAC a_5054_n7254# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.155u l=0.155u
+X36 VDD a_116_n524# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=7.725u l=0.155u
+X37 Tbias a_11544_n5928# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.155u l=0.155u
+X38 vDAC a_5534_n7254# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.155u l=0.155u
+X39 VDD iDAC1 iDAC1 VDD nfet_06v0 ad=2.6p pd=10.52u as=7.3p ps=21.46u w=10u l=4u
+X40 a_2099_n3185# a_7166_n3216# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.18u l=0.155u
+X41 VDD a_5694_n524# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=7.725u l=0.155u
+X42 VDD a_2326_n4276# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=1.225u l=0.155u
+X43 Tbias a_7420_n3746# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.18u l=0.155u
+X44 Tbias a_n5268_7424# VDD VDD pfet_06v0 ad=5.2p pd=20.52u as=5.2p ps=20.52u w=20u l=10u
+X45 VDD a_11544_n524# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=8.275u l=0.155u
+X46 a_2099_n3185# a_2099_n3185# VDD VDD pfet_03v3 ad=0.39p pd=2.5u as=0.828p ps=3.96u w=0.6u l=0.3u
+X47 Output VDD VDD ppolyf_u_1k r_width=4u r_length=4u
+X48 VDD a_5534_n524# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=7.725u l=0.155u
+X49 GainStage2 a_50_n4424# VDD dw_n1322_n8206# pfet_03v3 ad=26.45f pd=0.46u as=93.35342p ps=20.29u w=1.12u l=74.99999n
+X50 vDAC a_596_n7254# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.155u l=0.155u
+X51 Tbias Div cap_mim_2f0_m4m5_noshield c_width=22u c_length=11u
+X52 a_2099_n3185# iDAC1 VDD VDD nfet_06v0 ad=7.3p pd=21.46u as=2.6p ps=10.52u w=10u l=4u
+X53 VDD a_6334_n7254# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=1.82u l=0.155u
+X54 GainStage1 a_1396_n7254# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.155u l=0.155u
+X55 vDAC a_5374_n7254# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.155u l=0.155u
+X56 VDD a_50_n3364# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=1.14u l=74.99999n
+X57 Tbias a_11384_n5928# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.155u l=0.155u
+X58 VDD a_5854_n7254# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=1.82u l=0.155u
+X59 Div Tbias VDD ppolyf_u_1k r_width=1u r_length=20u
+X60 Tbias a_11864_n5928# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.155u l=0.155u
+X61 GainStage1 a_7182_n3746# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.18u l=0.155u
+X62 VDD GainStage2 Output VDD npn_10p00x10p00
+X63 Div iDAC2 VDD VDD nfet_06v0 ad=7.3p pd=21.46u as=2.6p ps=10.52u w=10u l=4u
+X64 GainStage1 a_5148_n4424# VDD dw_n1322_n8206# pfet_03v3 ad=26.45f pd=0.46u as=93.35342p ps=20.29u w=1.12u l=74.99999n
+X65 VDD a_6174_n7254# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=1.82u l=0.155u
+X66 a_5938_7392# Div a_6730_10102# VDD nfet_06v0 ad=2.6p pd=10.52u as=7.3p ps=21.46u w=10u l=4u
+X67 VDD a_11384_n524# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=8.275u l=0.155u
+X68 VDD a_5374_n524# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=7.725u l=0.155u
+X69 VDD a_11224_n524# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=8.275u l=0.155u
+X70 VDD a_10258_n2880# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=1.225u l=0.155u
+X71 VDD iDAC2 iDAC2 VDD nfet_06v0 ad=2.6p pd=10.52u as=7.3p ps=21.46u w=10u l=4u
+X72 VDD a_5214_n524# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=7.725u l=0.155u
+X73 VDD a_5148_n3364# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=1.14u l=74.99999n
+X74 VDD a_7424_n4276# VDD dw_n1322_n8206# pfet_03v3 ad=93.35342p pd=20.29u as=0 ps=0 w=1.225u l=0.155u
+X75 vDAC a_116_n7254# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.155u l=0.155u
+X76 vDAC a_5694_n7254# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=93.35342p ps=20.29u w=1.155u l=0.155u
+C0 GainStage2 a_596_n7254# 0.08534f
+C1 GainStage2 a_67_n6775# 2.7064f
+C2 Div iDAC1 0.12131f
+C3 a_5214_n7254# a_5165_n6775# 0.11338f
+C4 a_596_n7254# a_67_n6775# 0.11414f
+C5 Tbias a_n5268_7424# 9.99882f
+C6 Tbias a_2099_n3185# 12.1575f
+C7 vDAC a_5534_n7254# 0.01437f
+C8 GainStage1 a_1076_n7254# 0.01437f
+C9 a_707_n6775# a_67_n6775# 0.06602f
+C10 a_1027_n6775# a_67_n6775# 0.06602f
+C11 a_387_n6775# a_67_n6775# 0.06602f
+C12 GainStage1 a_916_n7254# 0.01437f
+C13 a_227_n6775# GainStage2 0.06602f
+C14 a_5165_n6775# dw_n1322_n8206# 0.04857f
+C15 a_1347_n6775# a_67_n6775# 0.06602f
+C16 a_5165_n6775# a_5374_n7254# 0.11338f
+C17 a_5165_n6775# a_5485_n6775# 0.06602f
+C18 vDAC Output 0.04826f
+C19 vDAC Tbias 5.26407f
+C20 Output GainStage2 3.04747f
+C21 Tbias GainStage2 0.01421f
+C22 Div Tbias 2.05079f
+C23 a_1396_n7254# a_67_n6775# 0.08931f
+C24 a_6494_n7254# a_5165_n6775# 0.08931f
+C25 a_547_n6775# GainStage2 0.06602f
+C26 GainStage2 a_2084_n3746# 0.01731f
+C27 Tbias a_67_n6775# 0.05116f
+C28 vDAC a_276_n7254# 0.01437f
+C29 a_5165_n6775# a_6334_n7254# 0.11338f
+C30 a_5005_n6775# GainStage1 0.06602f
+C31 a_276_n7254# GainStage2 0.09664f
+C32 vDAC GainStage1 0.09903f
+C33 GainStage2 a_50_n4424# 0.02288f
+C34 a_1236_n7254# GainStage1 0.01437f
+C35 Tbias Input 0.15711f
+C36 a_276_n7254# a_67_n6775# 0.11338f
+C37 a_2099_n3185# a_2068_n3216# 0.02112f
+C38 a_5054_n7254# GainStage1 0.1013f
+C39 a_11384_n5928# Input 0.12779f
+C40 GainStage1 a_67_n6775# 0.15711f
+C41 vDAC a_5694_n7254# 0.0134f
+C42 Tbias a_2322_n3746# 0.02113f
+C43 Div iDAC2 0.30751f
+C44 vDAC a_116_n7254# 0.01437f
+C45 a_116_n7254# GainStage2 0.09664f
+C46 vDAC a_436_n7254# 0.01437f
+C47 Output Tbias 0.4205f
+C48 Input a_11864_n5928# 0.12854f
+C49 a_2099_n3185# a_7166_n3216# 0.02112f
+C50 a_436_n7254# GainStage2 0.09664f
+C51 GainStage1 a_5534_n7254# 0.09688f
+C52 Tbias a_10258_n2170# 0.02133f
+C53 vDAC a_5165_n6775# 0.15751f
+C54 a_116_n7254# a_67_n6775# 0.11338f
+C55 a_5165_n6775# a_5805_n6775# 0.06602f
+C56 a_5165_n6775# a_6014_n7254# 0.11338f
+C57 a_756_n7254# a_67_n6775# 0.11414f
+C58 vDAC a_5214_n7254# 0.01437f
+C59 a_436_n7254# a_67_n6775# 0.11338f
+C60 Tbias a_11384_n5928# 0.01446f
+C61 a_5054_n7254# a_5165_n6775# 0.08931f
+C62 a_11224_n5928# Input 0.09744f
+C63 GainStage1 a_1396_n7254# 0.02276f
+C64 Input a_11975_n5249# 0.06602f
+C65 Tbias GainStage1 0.43964f
+C66 GainStage2 a_n93_n6775# 0.06602f
+C67 Tbias a_11864_n5928# 0.01353f
+C68 Input a_11544_n5928# 0.12779f
+C69 vDAC a_5374_n7254# 0.01437f
+C70 Input w_15446_n5078# 0.05192f
+C71 a_5165_n6775# a_5534_n7254# 0.11338f
+C72 GainStage1 a_5325_n6775# 0.06602f
+C73 vDAC a_n44_n7254# 0.02179f
+C74 a_15508_n5016# Input 0.22681f
+C75 GainStage2 a_n44_n7254# 0.09682f
+C76 dw_n1322_n8206# a_67_n6775# 0.04857f
+C77 a_5938_7392# a_n5268_7424# 0.05918f
+C78 a_n5268_7424# a_2099_n3185# 0.44228f
+C79 Tbias a_11224_n5928# 0.02192f
+C80 a_5938_7392# a_2099_n3185# 0.03738f
+C81 a_5165_n6775# a_6125_n6775# 0.06602f
+C82 a_5165_n6775# a_6174_n7254# 0.11338f
+C83 a_5165_n6775# a_5854_n7254# 0.11414f
+C84 a_67_n6775# a_n44_n7254# 0.08931f
+C85 Input dw_n1322_n8206# 0.02474f
+C86 a_11704_n5928# Input 0.12779f
+C87 a_n5268_7424# a_6730_10102# 1.31667f
+C88 a_5938_7392# a_6730_10102# 0.35992f
+C89 a_2099_n3185# a_6730_10102# 0.09199f
+C90 Tbias a_5165_n6775# 0.05116f
+C91 Tbias a_11544_n5928# 0.01446f
+C92 GainStage1 a_5694_n7254# 0.08551f
+C93 a_1076_n7254# a_67_n6775# 0.11338f
+C94 a_756_n7254# GainStage1 0.0134f
+C95 BandGap a_n5268_7424# 0.40202f
+C96 GainStage1 a_7182_n3746# 0.01731f
+C97 Tbias a_7420_n3746# 0.02113f
+C98 BandGap a_5938_7392# 0.43827f
+C99 BandGap a_2099_n3185# 0.21724f
+C100 a_2099_n3185# a_10500_n1640# 0.02162f
+C101 Div a_n5268_7424# 2.10836f
+C102 GainStage1 a_5645_n6775# 0.06602f
+C103 a_916_n7254# a_67_n6775# 0.11338f
+C104 Div a_5938_7392# 1.08727f
+C105 Div a_2099_n3185# 0.14454f
+C106 a_5165_n6775# GainStage1 2.72173f
+C107 Tbias dw_n1322_n8206# 0.04015f
+C108 BandGap a_6730_10102# 0.02463f
+C109 Tbias a_11704_n5928# 0.01446f
+C110 iDAC1 a_n5268_7424# 0.80463f
+C111 iDAC1 a_5938_7392# 0.43871f
+C112 a_5214_n7254# GainStage1 0.09725f
+C113 iDAC1 a_2099_n3185# 0.52559f
+C114 Div a_6730_10102# 0.38798f
+C115 GainStage1 a_5148_n4424# 0.02288f
+C116 a_5165_n6775# a_6445_n6775# 0.06602f
+C117 a_5165_n6775# a_5694_n7254# 0.11414f
+C118 iDAC1 a_6730_10102# 0.49683f
+C119 BandGap Div 0.03069f
+C120 vDAC a_596_n7254# 0.0134f
+C121 vDAC a_5054_n7254# 0.02179f
+C122 GainStage1 a_5374_n7254# 0.09701f
+C123 vDAC a_67_n6775# 0.15751f
+C124 Input a_11655_n5249# 0.06602f
+C125 a_1236_n7254# a_67_n6775# 0.11338f
+C126 vDAC VDD 6.9533f
+C127 Input VDD 7.4431f
+C128 GainStage1 VDD 5.04231f
+C129 Output VDD 4.75476f
+C130 BandGap VDD 1.48848f
+C131 iDAC1 VDD 7.27325f
+C132 iDAC2 VDD 4.88984f
+C133 Tbias VDD 46.4796f
+C134 Div VDD 9.73247f
+C135 GainStage2 VDD 9.1464f
+C136 a_15508_n5016# VDD 1.11805f
+C137 a_11864_n5928# VDD 0.08239f ; **FLOATING
+C138 a_11815_n5249# VDD 0.06602f ; **FLOATING
+C139 a_11704_n5928# VDD 0.09703f ; **FLOATING
+C140 a_11544_n5928# VDD 0.09718f ; **FLOATING
+C141 a_11495_n5249# VDD 0.06602f ; **FLOATING
+C142 a_11384_n5928# VDD 0.09746f ; **FLOATING
+C143 a_11224_n5928# VDD 0.10299f ; **FLOATING
+C144 a_11175_n5249# VDD 0.06602f ; **FLOATING
+C145 a_6605_n6775# VDD 0.06602f ; **FLOATING
+C146 a_6494_n7254# VDD 0.11943f ; **FLOATING
+C147 a_6334_n7254# VDD 0.11101f ; **FLOATING
+C148 a_6285_n6775# VDD 0.06602f ; **FLOATING
+C149 a_6174_n7254# VDD 0.11101f ; **FLOATING
+C150 a_6014_n7254# VDD 0.11101f ; **FLOATING
+C151 a_5965_n6775# VDD 0.06602f ; **FLOATING
+C152 a_5854_n7254# VDD 0.09551f ; **FLOATING
+C153 a_5165_n6775# VDD 3.61826f
+C154 a_1507_n6775# VDD 0.06602f ; **FLOATING
+C155 a_1396_n7254# VDD 0.09667f ; **FLOATING
+C156 a_1236_n7254# VDD 0.09664f ; **FLOATING
+C157 a_1187_n6775# VDD 0.06602f ; **FLOATING
+C158 a_1076_n7254# VDD 0.09664f ; **FLOATING
+C159 a_916_n7254# VDD 0.09664f ; **FLOATING
+C160 a_867_n6775# VDD 0.06602f ; **FLOATING
+C161 a_756_n7254# VDD 0.0821f ; **FLOATING
+C162 a_67_n6775# VDD 3.48833f
+C163 a_7424_n4276# VDD 0.04392f ; **FLOATING
+C164 a_7182_n4276# VDD 0.04374f ; **FLOATING
+C165 a_7420_n3746# VDD 0.03006f ; **FLOATING
+C166 a_7182_n3746# VDD 0.02305f ; **FLOATING
+C167 a_2326_n4276# VDD 0.04392f ; **FLOATING
+C168 a_2084_n4276# VDD 0.04374f ; **FLOATING
+C169 a_2322_n3746# VDD 0.03006f ; **FLOATING
+C170 a_2084_n3746# VDD 0.02305f ; **FLOATING
+C171 a_5148_n3364# VDD 0.02288f ; **FLOATING
+C172 a_50_n3364# VDD 0.02288f ; **FLOATING
+C173 a_12115_n2977# VDD 0.06602f ; **FLOATING
+C174 a_7166_n3216# VDD 0.02338f ; **FLOATING
+C175 a_2068_n3216# VDD 0.02338f ; **FLOATING
+C176 a_10500_n2880# VDD 0.0485f ; **FLOATING
+C177 a_10258_n2880# VDD 0.04914f ; **FLOATING
+C178 a_10498_n2170# VDD 0.05427f ; **FLOATING
+C179 a_10258_n2170# VDD 0.03253f ; **FLOATING
+C180 a_10500_n1640# VDD 0.02688f ; **FLOATING
+C181 a_5945_n2777# VDD 0.06602f ; **FLOATING
+C182 a_847_n2777# VDD 0.06602f ; **FLOATING
+C183 a_11864_n524# VDD 0.23153f ; **FLOATING
+C184 a_11704_n524# VDD 0.24402f ; **FLOATING
+C185 a_11544_n524# VDD 0.24374f ; **FLOATING
+C186 a_11384_n524# VDD 0.24404f ; **FLOATING
+C187 a_11224_n524# VDD 0.22958f ; **FLOATING
+C188 a_5694_n524# VDD 0.22021f ; **FLOATING
+C189 a_5534_n524# VDD 0.23224f ; **FLOATING
+C190 a_5374_n524# VDD 0.23183f ; **FLOATING
+C191 a_5214_n524# VDD 0.23213f ; **FLOATING
+C192 a_5054_n524# VDD 0.22577f ; **FLOATING
+C193 a_596_n524# VDD 0.22021f ; **FLOATING
+C194 a_436_n524# VDD 0.23224f ; **FLOATING
+C195 a_276_n524# VDD 0.23183f ; **FLOATING
+C196 a_116_n524# VDD 0.23213f ; **FLOATING
+C197 a_n44_n524# VDD 0.22577f ; **FLOATING
+C198 a_5938_7392# VDD 1.06361f ; **FLOATING
+C199 a_6730_10102# VDD 4.59153f ; **FLOATING
+C200 a_n5268_7424# VDD 18.4287f ; **FLOATING
+C201 a_2099_n3185# VDD 23.9061f ; **FLOATING
+C202 w_15446_n5078# VDD 20.875f
+C203 dw_n1322_n8206# VDD 0.15845p ; **FLOATING
+.ends
+

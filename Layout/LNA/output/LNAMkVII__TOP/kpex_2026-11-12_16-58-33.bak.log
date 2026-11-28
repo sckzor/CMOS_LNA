@@ -1,0 +1,245 @@
+[2026-11-12 16:58:32,822] [INFO]    GDS input file passed, running in LVS mode
+[2026-11-12 16:58:32,826] [INFO]    No explicit top cell specified, using top cell 'TOP'
+[2026-11-12 16:58:32,827] [INFO]    LVS input schematic not specified (argument --schematic), using dummy schematic
+[2026-11-12 16:58:32,835] [INFO]    Calling MAGIC
+[2026-11-12 16:58:32,836] [SUBPROCESS]    magic -dnull -noconsole -rcfile ../gf180mcuD.magicrc.custom output/LNAMkVII__TOP/magic_CC/TOP_MAGIC_CC_Script.tcl, output file: output/LNAMkVII__TOP/magic_CC/TOP_MAGIC_CC_Output.txt
+[2026-11-12 16:58:32,852] [SUBPROCESS]    
+[2026-11-12 16:58:32,852] [SUBPROCESS]    Magic 8.3 revision 681 - Compiled on Tue Aug 25 11:50:23 AM CEST 2026.
+[2026-11-12 16:58:32,853] [SUBPROCESS]    Starting magic under Tcl interpreter
+[2026-11-12 16:58:32,853] [SUBPROCESS]    Using the terminal as the console.
+[2026-11-12 16:58:32,853] [SUBPROCESS]    Using NULL graphics device.
+[2026-11-12 16:58:32,870] [SUBPROCESS]    Processing system .magicrc file
+[2026-11-12 16:58:32,878] [SUBPROCESS]    Switching to WIRING tool.
+[2026-11-12 16:58:32,878] [SUBPROCESS]    Switching to NETLIST tool.
+[2026-11-12 16:58:32,879] [SUBPROCESS]    Switching to PICK tool.
+[2026-11-12 16:58:32,879] [SUBPROCESS]    Switching to BOX tool.
+[2026-11-12 16:58:32,879] [SUBPROCESS]    Sourcing design custom .magicrc for technology gf180mcuD ...
+[2026-11-12 16:58:32,880] [SUBPROCESS]    10 Magic internal units = 1 Lambda
+[2026-11-12 16:58:32,880] [SUBPROCESS]    "gf180mcuD" is not one of the extraction styles Magic knows.
+[2026-11-12 16:58:32,881] [SUBPROCESS]    The current style is "default".
+[2026-11-12 16:58:32,881] [SUBPROCESS]    The extraction styles are: default.
+[2026-11-12 16:58:32,898] [SUBPROCESS]    Input style import: scaleFactor=10, multiplier=2
+[2026-11-12 16:58:32,987] [SUBPROCESS]    The following types are not handled by extraction and will be treated as non-electrical types:
+[2026-11-12 16:58:32,988] [SUBPROCESS]        obsactive mvobsactive filldiff fillpoly m1hole obsm1 fillm1 obsv1 m2hole obsm2 fillm2 obsv2 m3hole obsm3 fillm3 m4hole obsm4 fillm4 m5hole obsm5 fillm5 glass fillblock lvstext obscomment 
+[2026-11-12 16:58:32,992] [SUBPROCESS]    Scaled tech values by 10 / 1 to match internal grid scaling
+[2026-11-12 16:58:32,994] [SUBPROCESS]    Loading gf180mcuD Device Generator Menu ...
+[2026-11-12 16:58:32,995] [SUBPROCESS]    Loading "output/LNAMkVII__TOP/magic_CC/TOP_MAGIC_CC_Script.tcl" from command line.
+[2026-11-12 16:58:32,995] [SUBPROCESS]    Warning: Calma reading is not undoable!  I hope that's OK.
+[2026-11-12 16:58:32,996] [SUBPROCESS]    Library written using GDS-II Release 6.0
+[2026-11-12 16:58:32,996] [SUBPROCESS]    Library name: LIB
+[2026-11-12 16:58:32,997] [SUBPROCESS]    Reading "$$$CONTEXT_INFO$$$".
+[2026-11-12 16:58:32,997] [SUBPROCESS]    Reading "TOP".
+[2026-11-12 16:58:33,053] [SUBPROCESS]    Extracting TOP into /foss/designs/LNA/MkIII/Layout/LNA/output/LNAMkVII__TOP/magic_CC/TOP.ext:
+[2026-11-12 16:58:33,053] [SUBPROCESS]    Processing TOP
+[2026-11-12 16:58:33,077] [SUBPROCESS]    Device has multiple lengths:  scaling all widths to length 31
+[2026-11-12 16:58:33,078] [SUBPROCESS]    Device has multiple lengths:  scaling all widths to length 31
+[2026-11-12 16:58:33,078] [SUBPROCESS]    Device has multiple lengths:  scaling all widths to length 31
+[2026-11-12 16:58:33,079] [SUBPROCESS]    Device has multiple lengths:  scaling all widths to length 31
+[2026-11-12 16:58:33,079] [SUBPROCESS]    Device has multiple lengths:  scaling all widths to length 31
+[2026-11-12 16:58:33,080] [SUBPROCESS]    Device has multiple lengths:  scaling all widths to length 31
+[2026-11-12 16:58:33,082] [SUBPROCESS]    Device has multiple lengths:  scaling all widths to length 31
+[2026-11-12 16:58:33,083] [SUBPROCESS]    Device has multiple lengths:  scaling all widths to length 31
+[2026-11-12 16:58:33,084] [SUBPROCESS]    Device has multiple lengths:  scaling all widths to length 31
+[2026-11-12 16:58:33,084] [SUBPROCESS]    Device has multiple lengths:  scaling all widths to length 31
+[2026-11-12 16:58:33,084] [SUBPROCESS]    Device has multiple lengths:  scaling all widths to length 31
+[2026-11-12 16:58:33,085] [SUBPROCESS]    Device has multiple lengths:  scaling all widths to length 31
+[2026-11-12 16:58:33,085] [SUBPROCESS]    Device has multiple lengths:  scaling all widths to length 31
+[2026-11-12 16:58:33,085] [SUBPROCESS]    Device has multiple lengths:  scaling all widths to length 31
+[2026-11-12 16:58:33,085] [SUBPROCESS]    Device has multiple lengths:  scaling all widths to length 31
+[2026-11-12 16:58:33,086] [SUBPROCESS]    Device has multiple lengths:  scaling all widths to length 31
+[2026-11-12 16:58:33,086] [SUBPROCESS]    Device has multiple lengths:  scaling all widths to length 31
+[2026-11-12 16:58:33,086] [SUBPROCESS]    Device has multiple lengths:  scaling all widths to length 31
+[2026-11-12 16:58:33,086] [SUBPROCESS]    Device has multiple lengths:  scaling all widths to length 31
+[2026-11-12 16:58:33,087] [SUBPROCESS]    Device has multiple lengths:  scaling all widths to length 31
+[2026-11-12 16:58:33,087] [SUBPROCESS]    Device has multiple lengths:  scaling all widths to length 31
+[2026-11-12 16:58:33,087] [SUBPROCESS]    Device has multiple lengths:  scaling all widths to length 31
+[2026-11-12 16:58:33,087] [SUBPROCESS]    Device has multiple lengths:  scaling all widths to length 31
+[2026-11-12 16:58:33,088] [SUBPROCESS]    Device has multiple lengths:  scaling all widths to length 31
+[2026-11-12 16:58:33,088] [SUBPROCESS]    TOP: 54 warnings
+[2026-11-12 16:58:33,088] [SUBPROCESS]    Total of 54 warnings.
+[2026-11-12 16:58:33,088] [SUBPROCESS]    Warning:  Ports "Output" and "I1_default_E" are electrically shorted.
+[2026-11-12 16:58:33,089] [SUBPROCESS]    Warning:  Ports "VDD" and "GND" are electrically shorted.
+[2026-11-12 16:58:33,089] [SUBPROCESS]    Warning:  Ports "VDD" and "Input" are electrically shorted.
+[2026-11-12 16:58:33,089] [SUBPROCESS]    Warning:  Ports "VDD" and "GainStage1" are electrically shorted.
+[2026-11-12 16:58:33,090] [SUBPROCESS]    Warning:  Ports "VDD" and "GainStage2" are electrically shorted.
+[2026-11-12 16:58:33,090] [SUBPROCESS]    Warning:  Ports "VDD" and "InputBuffer" are electrically shorted.
+[2026-11-12 16:58:33,090] [SUBPROCESS]    Warning:  Ports "VDD" and "I1_default_B" are electrically shorted.
+[2026-11-12 16:58:33,090] [SUBPROCESS]    Warning:  Ports "VDD" and "I1_default_C" are electrically shorted.
+[2026-11-12 16:58:33,091] [SUBPROCESS]    Warning:  Ports "VDD" and "I1_default_S" are electrically shorted.
+[2026-11-12 16:58:33,091] [SUBPROCESS]    exttospice finished.
+[2026-11-12 16:58:33,091] [INFO]    MAGIC succeeded after 0.2546s
+[2026-11-12 16:58:33,095] [SUBPROCESS]    Report DB saved at: output/LNAMkVII__TOP/magic_CC/TOP_MAGIC_report.rdb.gz
+[2026-11-12 16:58:33,095] [SUBPROCESS]    SPICE netlist saved at: output/LNAMkVII__TOP/magic_CC/TOP.pex.spice
+[2026-11-12 16:58:33,096] [SUBPROCESS]    * NGSPICE file created from TOP.ext - technology: gf180mcuD
+
+.subckt TOP Tbias Output iDAC2 Div VDD vDAC BandGap iDAC1
+X0 Tbias a_n5268_7424# VDD VDD pfet_06v0 ad=5.2p pd=20.52u as=15.4p ps=41.54u w=20u l=10u
+X1 a_n5268_7424# BandGap a_5938_7392# VDD nfet_06v0 ad=7.3p pd=21.46u as=2.6p ps=10.52u w=10u l=4u
+X2 VDD a_596_n524# VDD dw_n1322_n8206# pfet_03v3 ad=0.21671n pd=44.14u as=5.76121n ps=2.01594m w=7.725u l=0.155u
+X3 a_2099_n3185# a_10500_n1640# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=0.21671n ps=44.14u w=1.18u l=0.155u
+X4 a_2099_n3185# a_2068_n3216# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=0.21671n ps=44.14u w=1.18u l=0.155u
+X5 a_n5268_7424# a_6730_10102# VDD VDD pfet_06v0 ad=7.7p pd=21.54u as=2.6p ps=10.52u w=10u l=4u
+X6 a_5938_7392# iDAC1 VDD VDD nfet_06v0 ad=7.3p pd=21.46u as=13p ps=22.6u w=10u l=4u
+X7 VDD a_436_n524# VDD dw_n1322_n8206# pfet_03v3 ad=0.21671n pd=44.14u as=0 ps=0 w=7.725u l=0.155u
+X8 Tbias a_2322_n3746# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=0.21671n ps=44.14u w=1.18u l=0.155u
+X9 VDD a_n5268_7424# Tbias VDD pfet_06v0 ad=15.4p pd=41.54u as=5.2p ps=20.52u w=20u l=10u
+X10 VDD a_10500_n2880# VDD dw_n1322_n8206# pfet_03v3 ad=0.21671n pd=44.14u as=0 ps=0 w=1.085u l=0.155u
+X11 VDD a_5054_n524# VDD dw_n1322_n8206# pfet_03v3 ad=0.21671n pd=44.14u as=0 ps=0 w=7.725u l=0.155u
+X12 VDD a_10498_n2170# VDD dw_n1322_n8206# pfet_03v3 ad=0.21671n pd=44.14u as=0 ps=0 w=1.855u l=0.155u
+X13 VDD a_11864_n524# VDD dw_n1322_n8206# pfet_03v3 ad=0.21671n pd=44.14u as=0 ps=0 w=8.275u l=0.155u
+X14 VDD a_6730_10102# a_6730_10102# VDD pfet_06v0 ad=2.6p pd=10.52u as=7.7p ps=21.54u w=10u l=4u
+X15 VDD a_11704_n524# VDD dw_n1322_n8206# pfet_03v3 ad=0.21671n pd=44.14u as=0 ps=0 w=8.275u l=0.155u
+X16 VDD a_n44_n524# VDD dw_n1322_n8206# pfet_03v3 ad=0.21671n pd=44.14u as=0 ps=0 w=7.725u l=0.155u
+X17 Tbias a_10258_n2170# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=0.21671n ps=44.14u w=1.18u l=0.155u
+X18 VDD a_2084_n3746# VDD dw_n1322_n8206# pfet_03v3 ad=0.21671n pd=44.14u as=0 ps=0 w=1.855u l=0.155u
+X19 VDD a_n5268_7424# Tbias VDD pfet_06v0 ad=5.2p pd=20.52u as=5.2p ps=20.52u w=20u l=10u
+X20 VDD a_276_n524# VDD dw_n1322_n8206# pfet_03v3 ad=0.21671n pd=44.14u as=0 ps=0 w=7.725u l=0.155u
+X21 VDD a_116_n524# VDD dw_n1322_n8206# pfet_03v3 ad=0.21671n pd=44.14u as=0 ps=0 w=7.725u l=0.155u
+X22 VDD iDAC1 iDAC1 VDD nfet_06v0 ad=2.6p pd=10.52u as=7.3p ps=21.46u w=10u l=4u
+X23 a_2099_n3185# a_7166_n3216# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=0.21671n ps=44.14u w=1.18u l=0.155u
+X24 VDD a_5694_n524# VDD dw_n1322_n8206# pfet_03v3 ad=0.21671n pd=44.14u as=0 ps=0 w=7.725u l=0.155u
+X25 Tbias a_7420_n3746# VDD dw_n1322_n8206# pfet_03v3 ad=52.9f pd=0.92u as=0.21671n ps=44.14u w=1.18u l=0.155u
+X26 Tbias a_n5268_7424# VDD VDD pfet_06v0 ad=5.2p pd=20.52u as=5.2p ps=20.52u w=20u l=10u
+X27 VDD a_11544_n524# VDD dw_n1322_n8206# pfet_03v3 ad=0.21671n pd=44.14u as=0 ps=0 w=8.275u l=0.155u
+X28 a_2099_n3185# a_2099_n3185# VDD VDD pfet_03v3 ad=0.39p pd=2.5u as=0.828p ps=3.96u w=0.6u l=0.3u
+X29 Output VDD VDD ppolyf_u_1k r_width=4u r_length=4u
+X30 VDD a_5534_n524# VDD dw_n1322_n8206# pfet_03v3 ad=0.21671n pd=44.14u as=0 ps=0 w=7.725u l=0.155u
+X31 Tbias Div cap_mim_2f0_m4m5_noshield c_width=22u c_length=11u
+X32 a_2099_n3185# iDAC1 VDD VDD nfet_06v0 ad=7.3p pd=21.46u as=2.6p ps=10.52u w=10u l=4u
+X33 Div Tbias VDD ppolyf_u_1k r_width=1u r_length=20u
+X34 VDD a_7182_n3746# VDD dw_n1322_n8206# pfet_03v3 ad=0.21671n pd=44.14u as=0 ps=0 w=1.855u l=0.155u
+X35 VDD VDD Output VDD npn_10p00x10p00
+X36 Div iDAC2 VDD VDD nfet_06v0 ad=7.3p pd=21.46u as=2.6p ps=10.52u w=10u l=4u
+X37 VDD a_10258_n2880# VDD dw_n1322_n8206# pfet_03v3 ad=0.21671n pd=44.14u as=0 ps=0 w=1.085u l=0.155u
+X38 a_5938_7392# Div a_6730_10102# VDD nfet_06v0 ad=2.6p pd=10.52u as=7.3p ps=21.46u w=10u l=4u
+X39 VDD a_11384_n524# VDD dw_n1322_n8206# pfet_03v3 ad=0.21671n pd=44.14u as=0 ps=0 w=8.275u l=0.155u
+X40 VDD a_5374_n524# VDD dw_n1322_n8206# pfet_03v3 ad=0.21671n pd=44.14u as=0 ps=0 w=7.725u l=0.155u
+X41 VDD a_11224_n524# VDD dw_n1322_n8206# pfet_03v3 ad=0.21671n pd=44.14u as=0 ps=0 w=8.275u l=0.155u
+X42 VDD iDAC2 iDAC2 VDD nfet_06v0 ad=2.6p pd=10.52u as=7.3p ps=21.46u w=10u l=4u
+X43 VDD a_5214_n524# VDD dw_n1322_n8206# pfet_03v3 ad=0.21671n pd=44.14u as=0 ps=0 w=7.725u l=0.155u
+C0 Div a_2099_n3185# 0.14454f
+C1 a_10258_n2170# Tbias 0.02133f
+C2 Div a_5938_7392# 1.08727f
+C3 Div BandGap 0.03069f
+C4 dw_n1322_n8206# Tbias 0.15636f
+C5 a_2322_n3746# Tbias 0.02113f
+C6 a_7166_n3216# a_2099_n3185# 0.02112f
+C7 a_n5268_7424# Div 2.10836f
+C8 Div Tbias 2.05079f
+C9 vDAC a_n44_n7254# 0.02451f
+C10 Output Tbias 0.4205f
+C11 iDAC1 a_2099_n3185# 0.52559f
+C12 a_6730_10102# a_2099_n3185# 0.09199f
+C13 iDAC1 a_5938_7392# 0.43871f
+C14 a_6730_10102# a_5938_7392# 0.35992f
+C15 BandGap a_6730_10102# 0.02463f
+C16 iDAC2 Div 0.30751f
+C17 a_116_n7254# vDAC 0.01709f
+C18 a_n5268_7424# iDAC1 0.80463f
+C19 Tbias a_11864_n5928# 0.01625f
+C20 a_n5268_7424# a_6730_10102# 1.31667f
+C21 a_7420_n3746# Tbias 0.02113f
+C22 a_436_n7254# vDAC 0.01709f
+C23 vDAC Tbias 5.26407f
+C24 vDAC a_5374_n7254# 0.01709f
+C25 Tbias a_11544_n5928# 0.01718f
+C26 a_5534_n7254# vDAC 0.01709f
+C27 a_2099_n3185# a_5938_7392# 0.03738f
+C28 BandGap a_2099_n3185# 0.21724f
+C29 Tbias a_11224_n5928# 0.02464f
+C30 BandGap a_5938_7392# 0.43827f
+C31 vDAC a_5214_n7254# 0.01709f
+C32 a_5054_n7254# vDAC 0.02451f
+C33 a_n5268_7424# a_2099_n3185# 0.44228f
+C34 a_n5268_7424# a_5938_7392# 0.05918f
+C35 Tbias a_2099_n3185# 12.1575f
+C36 a_n5268_7424# BandGap 0.40202f
+C37 a_5694_n7254# vDAC 0.01612f
+C38 a_10500_n1640# a_2099_n3185# 0.02162f
+C39 a_2068_n3216# a_2099_n3185# 0.02112f
+C40 Tbias a_11704_n5928# 0.01718f
+C41 a_n5268_7424# Tbias 9.99882f
+C42 Div iDAC1 0.12131f
+C43 Div a_6730_10102# 0.38798f
+C44 dw_n1322_n8206# vDAC 0.14132f
+C45 a_596_n7254# vDAC 0.01612f
+C46 a_276_n7254# vDAC 0.01709f
+C47 Tbias a_11384_n5928# 0.01718f
+C48 Output vDAC 0.04826f
+C49 a_6730_10102# iDAC1 0.49683f
+C50 vDAC VDD 7.07066f
+C51 Output VDD 7.80223f
+C52 BandGap VDD 1.48848f
+C53 iDAC1 VDD 7.27325f
+C54 iDAC2 VDD 4.88984f
+C55 Tbias VDD 46.8943f
+C56 Div VDD 9.73247f
+C57 a_15508_n5016# VDD 1.34485f ; **FLOATING
+C58 a_11864_n5928# VDD 0.21093f
+C59 a_11704_n5928# VDD 0.22481f
+C60 a_11544_n5928# VDD 0.22497f
+C61 a_11384_n5928# VDD 0.22524f
+C62 a_11224_n5928# VDD 0.20043f
+C63 a_6494_n7254# VDD 0.21146f ; **FLOATING
+C64 a_6334_n7254# VDD 0.22713f ; **FLOATING
+C65 a_6174_n7254# VDD 0.22719f ; **FLOATING
+C66 a_6014_n7254# VDD 0.22721f ; **FLOATING
+C67 a_5854_n7254# VDD 0.21521f ; **FLOATING
+C68 a_5694_n7254# VDD 0.20281f
+C69 a_5534_n7254# VDD 0.21027f
+C70 a_5374_n7254# VDD 0.21039f
+C71 a_5214_n7254# VDD 0.21063f
+C72 a_5054_n7254# VDD 0.19061f
+C73 a_1396_n7254# VDD 0.21146f ; **FLOATING
+C74 a_1236_n7254# VDD 0.22711f ; **FLOATING
+C75 a_1076_n7254# VDD 0.22711f ; **FLOATING
+C76 a_916_n7254# VDD 0.22711f ; **FLOATING
+C77 a_756_n7254# VDD 0.21508f ; **FLOATING
+C78 a_596_n7254# VDD 0.20264f
+C79 a_436_n7254# VDD 0.21002f
+C80 a_276_n7254# VDD 0.21002f
+C81 a_116_n7254# VDD 0.21002f
+C82 a_n44_n7254# VDD 0.18613f
+C83 a_7424_n4276# VDD 0.04664f ; **FLOATING
+C84 a_7182_n4276# VDD 0.04667f ; **FLOATING
+C85 a_7420_n3746# VDD 0.03006f ; **FLOATING
+C86 a_7182_n3746# VDD 0.04036f ; **FLOATING
+C87 a_12115_n2977# VDD 0.06602f ; **FLOATING
+C88 a_7166_n3216# VDD 0.02338f ; **FLOATING
+C89 a_5148_n4424# VDD 0.3624f ; **FLOATING
+C90 a_2326_n4276# VDD 0.04664f ; **FLOATING
+C91 a_2084_n4276# VDD 0.04667f ; **FLOATING
+C92 a_2322_n3746# VDD 0.03006f ; **FLOATING
+C93 a_2084_n3746# VDD 0.04036f ; **FLOATING
+C94 a_2068_n3216# VDD 0.02338f ; **FLOATING
+C95 a_50_n4424# VDD 0.36101f ; **FLOATING
+C96 a_10500_n2880# VDD 0.0485f ; **FLOATING
+C97 a_10258_n2880# VDD 0.04914f ; **FLOATING
+C98 a_10498_n2170# VDD 0.05427f ; **FLOATING
+C99 a_10258_n2170# VDD 0.03253f ; **FLOATING
+C100 a_10500_n1640# VDD 0.02688f ; **FLOATING
+C101 a_5945_n2777# VDD 0.06602f ; **FLOATING
+C102 a_847_n2777# VDD 0.06602f ; **FLOATING
+C103 a_11864_n524# VDD 0.23153f ; **FLOATING
+C104 a_11704_n524# VDD 0.24402f ; **FLOATING
+C105 a_11544_n524# VDD 0.24374f ; **FLOATING
+C106 a_11384_n524# VDD 0.24404f ; **FLOATING
+C107 a_11224_n524# VDD 0.22958f ; **FLOATING
+C108 a_5694_n524# VDD 0.22126f ; **FLOATING
+C109 a_5534_n524# VDD 0.23224f ; **FLOATING
+C110 a_5374_n524# VDD 0.23183f ; **FLOATING
+C111 a_5214_n524# VDD 0.23213f ; **FLOATING
+C112 a_5054_n524# VDD 0.22577f ; **FLOATING
+C113 a_596_n524# VDD 0.22126f ; **FLOATING
+C114 a_436_n524# VDD 0.23224f ; **FLOATING
+C115 a_276_n524# VDD 0.23183f ; **FLOATING
+C116 a_116_n524# VDD 0.23213f ; **FLOATING
+C117 a_n44_n524# VDD 0.22577f ; **FLOATING
+C118 a_5938_7392# VDD 1.06361f ; **FLOATING
+C119 a_6730_10102# VDD 4.59153f ; **FLOATING
+C120 a_n5268_7424# VDD 18.4287f ; **FLOATING
+C121 a_2099_n3185# VDD 23.9068f ; **FLOATING
+C122 w_15446_n5078# VDD 20.9269f ; **FLOATING
+C123 dw_n1322_n8206# VDD 0.13563p ; **FLOATING
+.ends
+
