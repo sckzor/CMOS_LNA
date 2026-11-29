@@ -5,7 +5,6 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 def load_qucss_dataset(filepath: Path) -> dict[str, np.ndarray]:
-    """Parse a Qucs-S .dat.ngspice (or .dat.xyce) file into a dict of NumPy arrays."""
     data = {}
     current_var = None
     values = []

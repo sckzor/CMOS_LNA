@@ -9,7 +9,6 @@ CORNERS = ["typical", "ff", "ss", "sf", "fs"]
 
 CORNER_PATTERN = r"(?:typical|ff|ss|sf|fs)"
 def generate_corner_schematic(lines: list[str], corner: str, stem: str) -> list[str]:
-    """Return schematic lines updated for the given process corner."""
     passive_corner = "typical" if corner in ("sf", "fs") else corner
     out_lines = []
 
@@ -44,7 +43,6 @@ def generate_corner_schematic(lines: list[str], corner: str, stem: str) -> list[
     return out_lines
 
 def run_qucs_s(sch_path: Path, dat_path: Path, qucs_dir: Path, qucs_bin: str = "qucs-s") -> bool:
-    """Invoke Qucs-S in CLI batch mode to simulate a schematic."""
     out_file = dat_path.with_suffix(".dat.ngspice")
     cmd = [qucs_bin, "-n", "-i", str(sch_path), "-o", str(out_file), "--ngspice", "--run"]
     print(f"Running: {' '.join(cmd)}")

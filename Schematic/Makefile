@@ -1,7 +1,11 @@
 TEST_DIR := LNA/Testing
 
+default:
+	echo "You need to specify a mode (validate-sch, validate-lay or extract)"
+
+extract:
+
 validate: s-parameters temp power supply compression linearity s-parameter-mc
-	echo "done"
 
 s-parameters: $(TEST_DIR)/Corner_Simulation.py $(TEST_DIR)/LNA_Testing_S_Parameters.sch $(TEST_DIR)/S_Parameter_Plot.py
 	python3 $(TEST_DIR)/Corner_Simulation.py -d ../ $(TEST_DIR)/LNA_Testing_S_Parameters.sch 
@@ -28,5 +32,5 @@ linearity:  $(TEST_DIR)/Corner_Simulation.py $(TEST_DIR)/LNA_Testing_Linearity.s
 	python3 $(TEST_DIR)/Linearity_Plot.py $(TEST_DIR)/LNA_Testing_Linearity_corners/
 	
 s-parameters-mc: $(TEST_DIR)/Corner_Simulation.py $(TEST_DIR)/LNA_Testing_S_Parameters_MC.sch $(TEST_DIR)/S_Parameter_MC_Plot.py
-	cd .. && qucs-s -n -i Schematic/$(TEST_DIR)/LNA_Testing_S_Parameters_MC.sch -o Schematic/$(TEST_DIR)/LNA_Testing_S_Parameters_MC/LNA_Testing_S_Parameters_MC.ngspice.dat --ngspice --run
+	cd .. && qucs-s -n -i Schematic/$(TEST_DIR)/LNA_Testing_S_Parameters_MC.sch -o Schematic/$(TEST_DIR)/LNA_Testing_S_Parameters_MC/LNA_Testing_S_Parameters_MC.dat.ngspice --ngspice --run
 	python3 $(TEST_DIR)/S_Parameter_MC_Plot.py $(TEST_DIR)/LNA_Testing_S_Parameters_MC/mc_sp_data.csv

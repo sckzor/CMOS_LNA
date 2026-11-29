@@ -1,2 +1,4 @@
 *.ngspice
+*.lvsdb
+*.lyrdb
 backups/

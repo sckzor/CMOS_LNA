@@ -1,0 +1,698 @@
+scale 1000 1 0.5
+rnode "GND.n0" 0 0 9488 4392 0
+rnode "GND.t19" 0 0 6628 -4798 0
+rnode "GND.n1" 0 0 5368 2344 0
+rnode "GND.n2" 0 0 5368 2344 0
+rnode "GND.n3" 0 0 1530 -4798 0
+rnode "GND.n4" 0 0 1714 -6468 0
+rnode "GND.n5" 0 0 2314 3496 0
+rnode "GND.n6" 0 0 2314 3496 0
+rnode "GND.n7" 0 0 1546 2344 0
+rnode "GND.n8" 0 0 2314 3496 0
+rnode "GND.n9" 0 0 2314 3496 0
+rnode "GND.n10" 0 0 9488 4136 0
+rnode "GND.n11" 0 0 4314 6452 0
+rnode "GND.n12" 0 0 1674 2344 0
+rnode "GND.n13" 0 0 -6360 2344 0
+rnode "GND.n14" 0 0 -6360 2344 0
+rnode "GND.n15" 0 0 17794 -1162 0
+rnode "GND.n16" 0 0 13978 2344 0
+rnode "GND.n17" 0 0 12210 -4308 0
+rnode "GND.n18" 0 0 13492 6302 0
+rnode "GND.n19" 0 0 13978 2344 0
+rnode "GND.n20" 0 0 -6930 -644 0
+rnode "GND.n21" 0 0 2434 6302 0
+rnode "GND.n22" 0 0 2314 4520 0
+rnode "GND.n23" 0 0 1546 2344 0
+rnode "GND.n24" 0 0 -394 2344 0
+rnode "GND.n25" 0 0 -9065 -1686 0
+rnode "GND.n26" 0 0 250 -4364 0
+rnode "GND.n27" 0 0 -18 -5834 0
+rnode "GND.n28" 0 0 570 -5834 0
+rnode "GND.n29" 0 0 518 -5834 0
+rnode "GND.n30" 0 0 250 -5834 0
+rnode "GND.n31" 0 0 198 -5834 0
+rnode "GND.n32" 0 0 50 -4760 0
+rnode "GND.n33" 0 0 50 -4448 0
+rnode "GND.n34" 0 0 -9065 -1686 0
+rnode "GND.n35" 0 0 -1662 -6612 0
+rnode "GND.n36" 0 0 -6930 -644 0
+rnode "GND.n37" 0 0 -6930 -5088 0
+rnode "GND.n38" 0 0 -9152 -2866 0
+rnode "GND.n39" 0 0 -9152 -2866 0
+rnode "GND.n40" 0 0 -6930 -5088 0
+rnode "GND.t38" 0 0 -4064 -4492 0
+rnode "GND.t37" 0 0 -4064 -4092 0
+rnode "GND.n41" 0 0 -4064 -4802 0
+rnode "GND.n42" 0 0 -4189 -5046 0
+rnode "GND.n43" 0 0 -4708 -4793 0
+rnode "GND.t22" 0 0 2140 -4434 0
+rnode "GND.t58" 0 0 1530 -5834 0
+rnode "GND.t25" 0 0 2352 -4434 0
+rnode "GND.t23" 0 0 2170 -4434 0
+rnode "GND.n44" 0 0 2260 -4434 0
+rnode "GND.t24" 0 0 2382 -4434 0
+rnode "GND.n45" 0 0 2776 -4434 0
+rnode "GND.t5" 0 0 7238 -4434 0
+rnode "GND.t7" 0 0 7480 -4434 0
+rnode "GND.n46" 0 0 7874 -4434 0
+rnode "GND.n47" 0 0 -1662 1038 0
+rnode "GND.n48" 0 0 3658 12465 0
+rnode "GND.t28" 0 0 -7476 10998 0
+rnode "GND.t27" 0 0 -7024 10998 0
+rnode "GND.t29" 0 0 -7076 10998 0
+rnode "GND.t26" 0 0 -6572 10998 0
+rnode "GND.t32" 0 0 1266 12354 0
+rnode "GND.n49" 0 0 3576 12354 0
+rnode "GND.t62" 0 0 5086 10716 0
+rnode "GND.t64" 0 0 5034 10716 0
+rnode "GND.n50" 0 0 4940 8392 0
+rnode "GND.t60" 0 -0 5538 10716 0
+rnode "GND.t31" 0 0 15908 2242 0
+rnode "GND.t30" 0 0 15908 -1358 0
+rnode "GND.n51" 0 0 15161 -3168 0
+rnode "GND.n52" 0 0 8042 -8622 0
+rnode "GND.n53" 0 0 10434 -3314 0
+rnode "GND.n54" 0 0 10434 -3314 0
+rnode "GND.t34" 0 0 10522 -3038 0
+rnode "GND.t36" 0 0 10340 -3038 0
+rnode "GND.n55" 0 0 10432 -3038 0
+rnode "GND.n56" 0 0 9886 -3038 0
+rnode "GND.t33" 0 0 10552 -3038 0
+rnode "GND.t35" 0 0 10310 -3038 0
+rnode "GND.n57" 0 0 8042 -8622 0
+rnode "GND.n58" 0 0 10309 -3168 0
+rnode "GND.n59" 0 0 10310 -3314 0
+rnode "GND.n60" 0 0 10310 -3314 0
+rnode "GND.n61" 0 0 10310 -3314 0
+rnode "GND.n62" 0 0 10434 -3314 0
+rnode "GND.n63" 0 0 10558 -3314 0
+rnode "GND.t0" 0 0 11278 -4308 0
+rnode "GND.t1" 0 0 11438 -4308 0
+rnode "GND.t2" 0 0 11598 -4308 0
+rnode "GND.t3" 0 0 11758 -4308 0
+rnode "GND.t4" 0 0 11918 -4308 0
+rnode "GND.n64" 0 0 9372 -8622 0
+rnode "GND.n65" 0 0 9244 -8622 0
+rnode "GND.n66" 0 0 9116 -8622 0
+rnode "GND.n67" 0 0 8988 -8622 0
+rnode "GND.n68" 0 0 8860 -8622 0
+rnode "GND.n69" 0 0 8732 -8622 0
+rnode "GND.n70" 0 0 8604 -8622 0
+rnode "GND.n71" 0 0 8476 -8622 0
+rnode "GND.n72" 0 0 8348 -8622 0
+rnode "GND.n73" 0 0 8220 -8622 0
+rnode "GND.n74" 0 0 8092 -8622 0
+rnode "GND.n75" 0 0 8042 -8622 0
+rnode "GND.n76" 0 0 7964 -8622 0
+rnode "GND.n77" 0 0 7836 -8622 0
+rnode "GND.n78" 0 0 7708 -8622 0
+rnode "GND.n79" 0 0 7580 -8622 0
+rnode "GND.n80" 0 0 7452 -8622 0
+rnode "GND.n81" 0 0 7324 -8622 0
+rnode "GND.n82" 0 0 7196 -8622 0
+rnode "GND.n83" 0 0 7068 -8622 0
+rnode "GND.n84" 0 0 6940 -8622 0
+rnode "GND.n85" 0 0 6812 -8622 0
+rnode "GND.n86" 0 0 4402 -8622 0
+rnode "GND.n87" 0 0 4274 -8622 0
+rnode "GND.n88" 0 0 1842 -8622 0
+rnode "GND.n89" 0 0 2098 -8622 0
+rnode "GND.n90" 0 0 2354 -8622 0
+rnode "GND.n91" 0 0 2610 -8622 0
+rnode "GND.n92" 0 0 2866 -8622 0
+rnode "GND.n93" 0 0 3122 -8622 0
+rnode "GND.n94" 0 0 3378 -8622 0
+rnode "GND.n95" 0 0 3634 -8622 0
+rnode "GND.n96" 0 0 3890 -8622 0
+rnode "GND.n97" 0 0 4018 -8622 0
+rnode "GND.n98" 0 0 4274 -8622 0
+rnode "GND.n99" 0 0 -1662 -6612 0
+rnode "GND.n100" 0 0 1714 -8622 0
+rnode "GND.n101" 0 0 1842 -8622 0
+rnode "GND.n102" 0 0 1842 -8622 0
+rnode "GND.n103" 0 0 1970 -8622 0
+rnode "GND.n104" 0 0 1970 -8622 0
+rnode "GND.n105" 0 0 2098 -8622 0
+rnode "GND.n106" 0 0 2098 -8622 0
+rnode "GND.n107" 0 0 2226 -8622 0
+rnode "GND.n108" 0 0 2226 -8622 0
+rnode "GND.n109" 0 0 2354 -8622 0
+rnode "GND.n110" 0 0 2354 -8622 0
+rnode "GND.n111" 0 0 2482 -8622 0
+rnode "GND.n112" 0 0 2482 -8622 0
+rnode "GND.n113" 0 0 2610 -8622 0
+rnode "GND.n114" 0 0 2610 -8622 0
+rnode "GND.n115" 0 0 2738 -8622 0
+rnode "GND.n116" 0 0 2738 -8622 0
+rnode "GND.n117" 0 0 2866 -8622 0
+rnode "GND.n118" 0 0 2866 -8622 0
+rnode "GND.n119" 0 0 2994 -8622 0
+rnode "GND.n120" 0 0 2994 -8622 0
+rnode "GND.n121" 0 0 3122 -8622 0
+rnode "GND.n122" 0 0 3122 -8622 0
+rnode "GND.n123" 0 0 3250 -8622 0
+rnode "GND.n124" 0 0 3250 -8622 0
+rnode "GND.n125" 0 0 3378 -8622 0
+rnode "GND.n126" 0 0 3378 -8622 0
+rnode "GND.n127" 0 0 3506 -8622 0
+rnode "GND.n128" 0 0 3506 -8622 0
+rnode "GND.n129" 0 0 3634 -8622 0
+rnode "GND.n130" 0 0 3634 -8622 0
+rnode "GND.n131" 0 0 3762 -8622 0
+rnode "GND.n132" 0 0 3762 -8622 0
+rnode "GND.n133" 0 0 3890 -8622 0
+rnode "GND.n134" 0 0 3890 -8622 0
+rnode "GND.n135" 0 0 4018 -8622 0
+rnode "GND.n136" 0 0 4146 -8622 0
+rnode "GND.n137" 0 0 4146 -8622 0
+rnode "GND.n138" 0 0 4146 -8622 0
+rnode "GND.n139" 0 0 1714 -8622 0
+rnode "GND.n140" 0 0 4402 -8622 0
+rnode "GND.n141" 0 0 4402 -8622 0
+rnode "GND.n142" 0 0 6812 -8622 0
+rnode "GND.n143" 0 0 9372 -8622 0
+rnode "GND.n144" 0 0 6940 -8622 0
+rnode "GND.n145" 0 0 7068 -8622 0
+rnode "GND.n146" 0 0 9372 -8622 0
+rnode "GND.n147" 0 0 7196 -8622 0
+rnode "GND.n148" 0 0 7324 -8622 0
+rnode "GND.n149" 0 0 9372 -8622 0
+rnode "GND.n150" 0 0 7452 -8622 0
+rnode "GND.n151" 0 0 7580 -8622 0
+rnode "GND.n152" 0 0 7708 -8622 0
+rnode "GND.n153" 0 0 9372 -8622 0
+rnode "GND.n154" 0 0 7836 -8622 0
+rnode "GND.n155" 0 0 7964 -8622 0
+rnode "GND.n156" 0 0 9372 -8622 0
+rnode "GND.n157" 0 0 8092 -8622 0
+rnode "GND.n158" 0 0 8220 -8622 0
+rnode "GND.n159" 0 0 9372 -8622 0
+rnode "GND.n160" 0 0 8348 -8622 0
+rnode "GND.n161" 0 0 8476 -8622 0
+rnode "GND.n162" 0 0 9372 -8622 0
+rnode "GND.n163" 0 0 8604 -8622 0
+rnode "GND.n164" 0 0 8732 -8622 0
+rnode "GND.n165" 0 0 9372 -8622 0
+rnode "GND.n166" 0 0 8860 -8622 0
+rnode "GND.n167" 0 0 8988 -8622 0
+rnode "GND.n168" 0 0 9116 -8622 0
+rnode "GND.n169" 0 0 9372 -8622 0
+rnode "GND.n170" 0 0 9244 -8622 0
+rnode "GND.n171" 0 0 9372 -8622 0
+rnode "GND.n172" 0 0 9372 -8622 0
+rnode "GND.n173" 0 0 9500 -8622 0
+rnode "GND.n174" 0 0 17794 -1162 0
+rnode "GND.n175" 0 0 17794 -1162 0
+rnode "GND.n176" 0 0 15161 -526 0
+rnode "GND.n177" 0 0 13528 9730 0
+rnode "GND.n178" 0 0 13492 6302 0
+rnode "GND.t59" 0 0 8188 8392 0
+rnode "GND.t20" 0 0 7284 8392 0
+rnode "GND.n179" 0 0 5124 7214 0
+rnode "GND.n180" 0 0 6442 8392 0
+rnode "GND.n181" 0 0 5398 10994 0
+rnode "GND.t61" 0 0 5138 8392 0
+rnode "GND.n182" 0 0 4940 8392 0
+rnode "GND.n183" 0 0 4940 8392 0
+rnode "GND.t63" 0 0 4634 10716 0
+rnode "GND.n184" 0 0 3888 10716 0
+rnode "GND.n185" 0 0 3888 10716 0
+rnode "GND.n186" 0 0 3726 12674 0
+rnode "GND.n187" 0 0 3576 12636 0
+rnode "GND.n188" 0 0 -7024 12636 0
+rnode "GND.n189" 0 0 -7951 7024 0
+rnode "GND.n190" 0 0 -1662 1038 0
+rnode "GND.n191" 0 0 -464 3249 0
+rnode "GND.n192" 0 0 3592 6302 0
+rnode "GND.n193" 0 0 3592 6302 0
+rnode "GND.n194" 0 0 3592 6302 0
+rnode "GND.t8" 0 0 7450 -4434 0
+rnode "GND.t6" 0 0 7268 -4434 0
+rnode "GND.n195" 0 0 7358 -4434 0
+rnode "GND.t17" 0 0 6308 -5834 0
+rnode "GND.t15" 0 0 6256 -5834 0
+rnode "GND.t13" 0 0 5988 -5834 0
+rnode "GND.t11" 0 0 5936 -5834 0
+rnode "GND.t18" 0 0 6548 -5834 0
+rnode "GND.t16" 0 0 6388 -5834 0
+rnode "GND.t14" 0 0 6228 -5834 0
+rnode "GND.t12" 0 0 6068 -5834 0
+rnode "GND.t10" 0 0 5908 -5834 0
+rnode "GND.t48" 0 0 5748 -5834 0
+rnode "GND.t47" 0 0 5588 -5834 0
+rnode "GND.t46" 0 0 5428 -5834 0
+rnode "GND.t9" 0 0 5348 -3864 0
+rnode "GND.t45" 0 0 5268 -5834 0
+rnode "GND.t44" 0 0 5108 -5834 0
+rnode "GND.n196" 0 0 5262 -4092 0
+rnode "GND.t56" 0 0 1210 -5834 0
+rnode "GND.t54" 0 0 1158 -5834 0
+rnode "GND.t52" 0 0 890 -5834 0
+rnode "GND.t50" 0 0 838 -5834 0
+rnode "GND.n197" 0 0 1210 -4798 0
+rnode "GND.n198" 0 0 1674 -5834 0
+rnode "GND.n199" 0 0 1674 -5834 0
+rnode "GND.t57" 0 0 1450 -5834 0
+rnode "GND.t55" 0 0 1290 -5834 0
+rnode "GND.t53" 0 0 1130 -5834 0
+rnode "GND.t51" 0 0 970 -5834 0
+rnode "GND.t49" 0 -0 810 -5834 0
+rnode "GND.n200" 0 0 792 -6433 0
+rnode "GND.t43" 0 0 650 -5834 0
+rnode "GND.t42" 0 0 490 -5834 0
+rnode "GND.t41" 0 0 330 -5834 0
+rnode "GND.t21" 0 0 250 -3864 0
+rnode "GND.t40" 0 0 170 -5834 0
+rnode "GND.t39" 0 0 10 -5834 0
+rnode "GND.n201" 0 0 -158 -3863 0
+rnode "GND.n202" 0 0 -4708 -939 0
+rnode "GND.n203" 0 0 -4708 -939 0
+rnode "GainStage2" 0 0 -3236 -2780 0
+resist "GND" "GND.n0" 0.0
+resist "GND.t19" "GND.n0" 1.18535
+resist "GND.n16" "GND.n15" 2.5712
+resist "GND.n75" "GND.n74" 0.015
+resist "GND.n172" "GND.n171" 0.0196184
+resist "GND.n169" "GND.n168" 0.0196184
+resist "GND.n165" "GND.n164" 0.0196184
+resist "GND.n162" "GND.n161" 0.0196184
+resist "GND.n160" "GND.n159" 0.0196184
+resist "GND.n156" "GND.n155" 0.0196184
+resist "GND.n154" "GND.n153" 0.0196184
+resist "GND.n149" "GND.n148" 0.0196184
+resist "GND.n146" "GND.n145" 0.0196184
+resist "GND.n143" "GND.n142" 0.0196184
+resist "GND.n141" "GND.n140" 0.0196184
+resist "GND.n138" "GND.n137" 0.0196184
+resist "GND.n133" "GND.n96" 0.0196184
+resist "GND.n130" "GND.n95" 0.0196184
+resist "GND.n126" "GND.n94" 0.0196184
+resist "GND.n122" "GND.n93" 0.0196184
+resist "GND.n118" "GND.n92" 0.0196184
+resist "GND.n114" "GND.n91" 0.0196184
+resist "GND.n110" "GND.n90" 0.0196184
+resist "GND.n106" "GND.n89" 0.0196184
+resist "GND.n102" "GND.n88" 0.0196184
+resist "GND.n170" "GND.n169" 0.0196184
+resist "GND.n166" "GND.n165" 0.0196184
+resist "GND.n163" "GND.n162" 0.0196184
+resist "GND.n159" "GND.n158" 0.0196184
+resist "GND.n157" "GND.n156" 0.0196184
+resist "GND.n153" "GND.n152" 0.0196184
+resist "GND.n150" "GND.n149" 0.0196184
+resist "GND.n147" "GND.n146" 0.0196184
+resist "GND.n144" "GND.n143" 0.0196184
+resist "GND.n140" "GND.n87" 0.0196184
+resist "GND.n138" "GND.n97" 0.0196184
+resist "GND.n131" "GND.n96" 0.0196184
+resist "GND.n127" "GND.n95" 0.0196184
+resist "GND.n123" "GND.n94" 0.0196184
+resist "GND.n119" "GND.n93" 0.0196184
+resist "GND.n115" "GND.n92" 0.0196184
+resist "GND.n111" "GND.n91" 0.0196184
+resist "GND.n107" "GND.n90" 0.0196184
+resist "GND.n103" "GND.n89" 0.0196184
+resist "GND.n42" "GND.n41" 0.0225
+resist "GND.n76" "GND.n75" 0.0234
+resist "GND.n75" "GND.n52" 0.0254902
+resist "GND.n57" "GND.n52" 0.0254902
+resist "GND.n24" "GND.n6" 0.0631638
+resist "GND.n174" "GND.n15" 0.0333333
+resist "GND.n175" "GND.n174" 0.0333333
+resist "GND.n1" "GND.n2" 0.0106817
+resist "GND.n173" "GND.n64" 0.0384
+resist "GND.n65" "GND.n64" 0.0384
+resist "GND.n66" "GND.n65" 0.0384
+resist "GND.n67" "GND.n66" 0.0384
+resist "GND.n68" "GND.n67" 0.0384
+resist "GND.n69" "GND.n68" 0.0384
+resist "GND.n70" "GND.n69" 0.0384
+resist "GND.n71" "GND.n70" 0.0384
+resist "GND.n72" "GND.n71" 0.0384
+resist "GND.n73" "GND.n72" 0.0384
+resist "GND.n74" "GND.n73" 0.0384
+resist "GND.n77" "GND.n76" 0.0384
+resist "GND.n78" "GND.n77" 0.0384
+resist "GND.n79" "GND.n78" 0.0384
+resist "GND.n80" "GND.n79" 0.0384
+resist "GND.n81" "GND.n80" 0.0384
+resist "GND.n82" "GND.n81" 0.0384
+resist "GND.n83" "GND.n82" 0.0384
+resist "GND.n84" "GND.n83" 0.0384
+resist "GND.n85" "GND.n84" 0.0384
+resist "GND.n98" "GND.n86" 0.0384
+resist "GND.n136" "GND.n98" 0.0384
+resist "GND.n136" "GND.n135" 0.0384
+resist "GND.n135" "GND.n134" 0.0384
+resist "GND.n134" "GND.n132" 0.0384
+resist "GND.n132" "GND.n129" 0.0384
+resist "GND.n129" "GND.n128" 0.0384
+resist "GND.n128" "GND.n125" 0.0384
+resist "GND.n125" "GND.n124" 0.0384
+resist "GND.n124" "GND.n121" 0.0384
+resist "GND.n121" "GND.n120" 0.0384
+resist "GND.n120" "GND.n117" 0.0384
+resist "GND.n117" "GND.n116" 0.0384
+resist "GND.n116" "GND.n113" 0.0384
+resist "GND.n113" "GND.n112" 0.0384
+resist "GND.n112" "GND.n109" 0.0384
+resist "GND.n109" "GND.n108" 0.0384
+resist "GND.n108" "GND.n105" 0.0384
+resist "GND.n105" "GND.n104" 0.0384
+resist "GND.n104" "GND.n101" 0.0384
+resist "GND.n101" "GND.n100" 0.0384
+resist "GND.n171" "GND.n170" 0.0384
+resist "GND.n168" "GND.n167" 0.0384
+resist "GND.n167" "GND.n166" 0.0384
+resist "GND.n164" "GND.n163" 0.0384
+resist "GND.n161" "GND.n160" 0.0384
+resist "GND.n158" "GND.n157" 0.0384
+resist "GND.n155" "GND.n154" 0.0384
+resist "GND.n152" "GND.n151" 0.0384
+resist "GND.n151" "GND.n150" 0.0384
+resist "GND.n148" "GND.n147" 0.0384
+resist "GND.n145" "GND.n144" 0.0384
+resist "GND.n137" "GND.n87" 0.0384
+resist "GND.n133" "GND.n97" 0.0384
+resist "GND.n131" "GND.n130" 0.0384
+resist "GND.n127" "GND.n126" 0.0384
+resist "GND.n123" "GND.n122" 0.0384
+resist "GND.n119" "GND.n118" 0.0384
+resist "GND.n115" "GND.n114" 0.0384
+resist "GND.n111" "GND.n110" 0.0384
+resist "GND.n107" "GND.n106" 0.0384
+resist "GND.n103" "GND.n102" 0.0384
+resist "GND.n1" "GND.n5" 0.0889312
+resist "GND.n190" "GND.n47" 0.0477064
+resist "GND.n194" "GND.n193" 0.0477064
+resist "GND.n193" "GND.n192" 0.0477064
+resist "GND.n4" "GND.n3" 0.0492602
+resist "GND.n179" "GND.n11" 0.0578545
+resist "GND.n19" "GND.n18" 0.0590909
+resist "GND.n178" "GND.n18" 0.0590909
+resist "GND.n2" "GND.n11" 0.0646166
+resist "GND.n0" "GND.n1" 0.190707
+resist "GND.n22" "GND.n21" 0.0658915
+resist "GND.n194" "GND.n11" 0.0691814
+resist "GND.n33" "GND.n32" 0.0702
+resist "GND.n179" "GND.n50" 0.0758369
+resist "GND.n182" "GND.n50" 0.0770492
+resist "GND.n16" "GND.n10" 0.117701
+resist "GND.n40" "GND.n37" 0.115556
+resist "GND.n39" "GND.n38" 0.115556
+resist "GND.n14" "GND.n20" 0.115236
+resist "GND.n20" "GND.n36" 0.115556
+resist "GND.n38" "GND.n25" 0.115983
+resist "GND.n37" "GND.n25" 0.115983
+resist "GND.n99" "GND.n35" 0.13
+resist "GND.n3" "GND.n197" 0.144
+resist "GND.n42" "GND.n40" 0.14649
+resist "GND.n28" "GND.n29" 0.1638
+resist "GND.n30" "GND.n31" 0.1638
+resist "GND.t62" "GND.t64" 0.1638
+resist "GND.t27" "GND.t29" 0.1638
+resist "GND.t13" "GND.t11" 0.1638
+resist "GND.t17" "GND.t15" 0.1638
+resist "GND.t52" "GND.t50" 0.1638
+resist "GND.t56" "GND.t54" 0.1638
+resist "GND.n13" "GND.n24" 0.194711
+resist "GND.n187" "GND.n186" 0.177632
+resist "GND.n19" "GND.n16" 0.00301328
+resist "GND.n198" "GND.n4" 0.26
+resist "GND.n199" "GND.n198" 0.26
+resist "GND.n4" "GND.n2" 0.271922
+resist "GND.n39" "GND.n13" 0.333792
+resist "GND.n182" "GND.t61" 0.310008
+resist "GND.n21" "GND.n194" 0.3474
+resist "GND.n183" "GND.n182" 0.380767
+resist "GND.n40" "GND.n39" 0.383136
+resist "GND.n198" "GND.t58" 0.4711
+resist "GainStage2" "GND.n25" 2.19074
+resist "GND.n185" "GND.n184" 0.52
+resist "GND.n59" "GND.n58" 0.579736
+resist "GND.n185" "GND.n50" 0.677145
+resist "GND.n86" "GND.n85" 0.723
+resist "GND.n142" "GND.n141" 0.723
+resist "GND.n186" "GND.n185" 0.8811
+resist "GND.n19" "GND.n17" 0.944191
+resist "GND.n203" "GND.n202" 1.3
+resist "GND.n14" "GND.n13" 0.011451
+resist "GND.n43" "GND.n42" 1.39342
+resist "GND.n19" "GND.t31" 1.47136
+resist "GND.n41" "GND.t37" 1.48571
+resist "GND.t19" "GND.t17" 1.54184
+resist "GND.n197" "GND.t56" 1.54184
+resist "GND.n3" "GND.t58" 1.54184
+resist "GND.n32" "GND.n30" 1.55039
+resist "GND.n32" "GND.n28" 1.68395
+resist "GND.t19" "GND.t13" 1.68584
+resist "GND.n197" "GND.t52" 1.68584
+resist "GND.n100" "GND.n99" 1.702
+resist "GND.n32" "GND.n27" 1.84775
+resist "GND.n41" "GND.t38" 1.98236
+resist "GND.n21" "GND.n47" 2.08111
+resist "GainStage2" "GND.n33" 2.1447
+resist "GND.n172" "GND.t19" 2.24094
+resist "GND.n169" "GND.t19" 2.24094
+resist "GND.n165" "GND.t19" 2.24094
+resist "GND.n162" "GND.t19" 2.24094
+resist "GND.n159" "GND.t19" 2.24094
+resist "GND.n156" "GND.t19" 2.24094
+resist "GND.n153" "GND.t19" 2.24094
+resist "GND.n149" "GND.t19" 2.24094
+resist "GND.n146" "GND.t19" 2.24094
+resist "GND.n143" "GND.t19" 2.24094
+resist "GND.n140" "GND.n139" 2.24094
+resist "GND.n139" "GND.n138" 2.24094
+resist "GND.n139" "GND.n96" 2.24094
+resist "GND.n139" "GND.n95" 2.24094
+resist "GND.n139" "GND.n94" 2.24094
+resist "GND.n139" "GND.n93" 2.24094
+resist "GND.n139" "GND.n92" 2.24094
+resist "GND.n139" "GND.n91" 2.24094
+resist "GND.n139" "GND.n90" 2.24094
+resist "GND.n139" "GND.n89" 2.24094
+resist "GND.n139" "GND.n88" 2.24094
+resist "GND.n12" "GND.n9" 0.341714
+resist "GND.n23" "GND.n22" 1.12193
+resist "GND.n8" "GND.n6" 0.0502708
+resist "GND.n188" "GND.t27" 2.25474
+resist "GND.n62" "GND.n54" 2.62047
+resist "GND.n33" "GND.n26" 3.33447
+resist "GND.n180" "GND.n179" 3.43079
+resist "GND.n24" "GND.n201" 3.6497
+resist "GND.n62" "GND.n61" 3.71395
+resist "GND.n186" "GND.t62" 3.98628
+resist "GND.n196" "GND.t45" 4.16489
+resist "GND.n102" "GND.n101" 4.5
+resist "GND.n104" "GND.n103" 4.5
+resist "GND.n106" "GND.n105" 4.5
+resist "GND.n108" "GND.n107" 4.5
+resist "GND.n110" "GND.n109" 4.5
+resist "GND.n112" "GND.n111" 4.5
+resist "GND.n114" "GND.n113" 4.5
+resist "GND.n116" "GND.n115" 4.5
+resist "GND.n118" "GND.n117" 4.5
+resist "GND.n120" "GND.n119" 4.5
+resist "GND.n122" "GND.n121" 4.5
+resist "GND.n124" "GND.n123" 4.5
+resist "GND.n126" "GND.n125" 4.5
+resist "GND.n128" "GND.n127" 4.5
+resist "GND.n130" "GND.n129" 4.5
+resist "GND.n132" "GND.n131" 4.5
+resist "GND.n134" "GND.n133" 4.5
+resist "GND.n135" "GND.n97" 4.5
+resist "GND.n137" "GND.n136" 4.5
+resist "GND.n98" "GND.n87" 4.5
+resist "GND.n141" "GND.n86" 4.5
+resist "GND.n142" "GND.n85" 4.5
+resist "GND.n144" "GND.n84" 4.5
+resist "GND.n145" "GND.n83" 4.5
+resist "GND.n147" "GND.n82" 4.5
+resist "GND.n148" "GND.n81" 4.5
+resist "GND.n150" "GND.n80" 4.5
+resist "GND.n151" "GND.n79" 4.5
+resist "GND.n152" "GND.n78" 4.5
+resist "GND.n154" "GND.n77" 4.5
+resist "GND.n155" "GND.n76" 4.5
+resist "GND.n157" "GND.n74" 4.5
+resist "GND.n158" "GND.n73" 4.5
+resist "GND.n160" "GND.n72" 4.5
+resist "GND.n161" "GND.n71" 4.5
+resist "GND.n163" "GND.n70" 4.5
+resist "GND.n164" "GND.n69" 4.5
+resist "GND.n166" "GND.n68" 4.5
+resist "GND.n167" "GND.n67" 4.5
+resist "GND.n168" "GND.n66" 4.5
+resist "GND.n170" "GND.n65" 4.5
+resist "GND.n171" "GND.n64" 4.5
+resist "GND.n167" "GND.t19" 4.5
+resist "GND.n151" "GND.t19" 4.5
+resist "GND.n139" "GND.n4" 0.100917
+resist "GND.n10" "GND.n0" 0.017564
+resist "GND.n9" "GND.n22" 0.00810858
+resist "GND.n9" "GND.n6" 0.041807
+resist "GND.n5" "GND.n12" 0.011468
+resist "GND.n23" "GND.n8" 0.0369686
+resist "GND.n5" "GND.n6" 0.216908
+resist "GND.n7" "GND.n6" 0.00693313
+resist "GND.n12" "GND.n8" 0.00969592
+resist "GND.n12" "GND.n7" 0.699381
+resist "GND.n7" "GND.n23" 0.11267
+resist "GND.n100" "GND.n88" 4.51962
+resist "GND.n173" "GND.n172" 4.51962
+resist "GND.n15" "GND.n173" 4.5921
+resist "GND.n55" "GND.t34" 4.725
+resist "GND.n195" "GND.t6" 4.725
+resist "GND.n44" "GND.t23" 4.725
+resist "GND.n55" "GND.t36" 4.83
+resist "GND.n195" "GND.t8" 4.83
+resist "GND.n44" "GND.t25" 4.83
+resist "GND.n54" "GND.n53" 5.2
+resist "GND.n60" "GND.n59" 5.2
+resist "GND.n61" "GND.n56" 5.61054
+resist "GND.t19" "GND.n195" 6.49421
+resist "GND.n4" "GND.n44" 6.49421
+resist "GND.n60" "GND.n54" 7.23333
+resist "GND.n63" "GND.n62" 7.86013
+resist "GND.n58" "GND.t35" 9.50292
+resist "GND.n61" "GND.n60" 9.7
+resist "GND.n200" "GND.t49" 10.2059
+resist "GND.t19" "GND.n46" 10.5326
+resist "GND.n187" "GND.n49" 10.7339
+resist "GND.n56" "GND.n10" 10.7393
+resist "GND.n4" "GND.n45" 10.7395
+resist "GND.n178" "GND.n177" 11.408
+resist "GND.n188" "GND.n187" 12.5526
+resist "GND.n56" "GND.n55" 16.1454
+resist "GND.n192" "GND.n48" 28.4106
+resist "GND.n181" "GND.t60" 34.0161
+resist "GND.t21" "GND.t41" 45.3594
+resist "GND.t40" "GND.t21" 45.3594
+resist "GND.t9" "GND.t46" 55.5318
+resist "GND.t45" "GND.t9" 55.5318
+resist "GND.n184" "GND.n48" 55.8837
+resist "GND.n63" "GND.n53" 71.8873
+resist "GND.n59" "GND.n53" 71.8873
+resist "GND.t63" "GND.n183" 74.3496
+resist "GND.t43" "GND.n200" 80.5129
+resist "GND.t42" "GND.t43" 90.7188
+resist "GND.t41" "GND.t42" 90.7188
+resist "GND.t39" "GND.t40" 90.7188
+resist "GND.t4" "GND.t3" 92.7578
+resist "GND.t3" "GND.t2" 92.7578
+resist "GND.t2" "GND.t1" 92.7578
+resist "GND.t1" "GND.t0" 92.7578
+resist "GND.n201" "GND.t39" 95.2547
+resist "GND.n203" "GND.n36" 100.33
+resist "GND.n196" "GND.t44" 106.899
+resist "GND.t16" "GND.t18" 111.064
+resist "GND.t14" "GND.t16" 111.064
+resist "GND.t12" "GND.t14" 111.064
+resist "GND.t10" "GND.t12" 111.064
+resist "GND.t48" "GND.t10" 111.064
+resist "GND.t47" "GND.t48" 111.064
+resist "GND.t46" "GND.t47" 111.064
+resist "GND.t55" "GND.t57" 111.064
+resist "GND.t53" "GND.t55" 111.064
+resist "GND.t51" "GND.t53" 111.064
+resist "GND.n183" "GND.n181" 111.281
+resist "GND.n57" "GND.n46" 116.617
+resist "GND.n200" "GND.t51" 123.558
+resist "GND.t37" "GND.n34" 132.215
+resist "GND.n43" "GND.n34" 145.258
+resist "GND.t18" "GND.t19" 155.489
+resist "GND.t57" "GND.n199" 155.489
+resist "GND.n189" "GND.n188" 166.232
+resist "GND.t7" "GND.t5" 167.984
+resist "GND.t24" "GND.t22" 167.984
+resist "GND.n17" "GND.t4" 169.283
+resist "GND.n184" "GND.t63" 181.257
+resist "GND.n202" "GND.n14" 1.34781
+resist "GND.n43" "GND.n37" 206.25
+resist "GND.n25" "GND.n34" 213.925
+resist "GND.n176" "GND.n19" 238.201
+resist "GND.n25" "GND.n203" 254.055
+resist "GND.n189" "GND.t28" 264.976
+resist "GND.n180" "GND.t20" 266.819
+resist "GND.n99" "GND.n47" 267.75
+resist "GND.n46" "GND.t7" 273.494
+resist "GND.n45" "GND.t24" 273.494
+resist "GND.t20" "GND.t59" 286.466
+resist "GND.n202" "GND.n43" 321.167
+resist "GND.t19" "GND.t5" 323.473
+resist "GND.n199" "GND.t22" 323.473
+resist "GND.n181" "GND.n180" 325.636
+resist "GND.n49" "GND.n48" 346.104
+resist "GND.n193" "GND.n18" 346.5
+resist "GND.n193" "GND.n47" 364.7
+resist "GND.n38" "GND.n20" 366.833
+resist "GND.n176" "GND.n175" 371.362
+resist "GND.n174" "GND.n18" 393.103
+resist "GND.n99" "GND.n52" 406.63
+resist "GND.t0" "GND.n63" 417.41
+resist "GND.n51" "GND.t30" 433.063
+resist "GND.t26" "GND.t28" 504.291
+resist "GND.n177" "GND.n176" 517.478
+resist "GND.n190" "GND.n36" 572.049
+resist "GND.n174" "GND.n52" 583.787
+resist "GND.n191" "GND.n190" 751.962
+resist "GND.n25" "GND.n35" 819.304
+resist "GND.n201" "GND.n35" 852.756
+resist "GND.n4" "GND.n196" 997.971
+resist "GND.n175" "GND.n51" 1171.31
+resist "GND.n191" "GND.n189" 1283.88
+resist "GND.n58" "GND.n57" 1507.62
+resist "GND.t44" "GND.n45" 1618.75
+resist "GND.t59" "GND.n178" 1680.77
+resist "GND.n17" "GND.n51" 1710.8
+resist "GND.n192" "GND.n191" 1745.96
+resist "GND.t35" "GND.t33" 2299.71
+resist "GND.n49" "GND.t32" 9750
+resist "GND.t32" "GND.t26" 30555
+resist "GND.n181" "GND.n177" 54896.9
+device msubckt npn_10p00x10p00 -8110 -4046 -8109 -4045  "GND" "GainStage2" 9440 0 "Output" 0 4000000,8000 "VDD" 0 11289600,13440
+device rsubckt ppolyf_u_1k -734 12254 -733 12255  "GND.t32" "a_n734_12254#" 400 0 "Div" 4000 25600,656 "Tbias" 4000 25600,656
+device msubckt nfet_06v0 -7876 9998 -7875 9999  "GND.t28" "iDAC2" 1600 0 "iDAC2" 2000 292000,4292 "GND.t29" 2000 104000,2104
+device msubckt nfet_06v0 -6972 9998 -6971 9999  "GND.t26" "iDAC2" 1600 0 "GND.t27" 2000 104000,2104 "Div" 2000 292000,4292
+device msubckt nfet_06v0 4234 9716 4235 9717  "GND.t63" "iDAC1" 1600 0 "iDAC1" 2000 292000,4292 "GND.t64" 2000 104000,2104
+device msubckt nfet_06v0 5138 9716 5139 9717  "GND.t60" "iDAC1" 1600 0 "GND.t62" 2000 104000,2104 "a_2068_n3216#" 2000 292000,4292
+device msubckt nfet_06v0 5138 7392 5139 7393  "GND.t60" "iDAC1" 1600 0 "GND.t61" 2000 520000,4520 "a_5938_7392#" 2000 292000,4292
+device msubckt nfet_06v0 6884 7392 6885 7393  "GND.t20" "Div" 1600 0 "a_6730_10102#" 2000 292000,4292 "a_5938_7392#" 2000 104000,2104
+device msubckt nfet_06v0 7788 7392 7789 7393  "GND.t59" "BandGap" 1600 0 "a_5938_7392#" 2000 104000,2104 "a_n5268_7424#" 2000 292000,4292
+device rsubckt ppolyf_u_1k -4464 -4492 -4463 -4491  "GND.t37" "a_n4464_n4492#" 1600 0 "Output" 800 102400,1856 "GND.t38" 800 102400,1856
+device msubckt nfet_03v3 10280 -3098 10281 -3097  "GND.t35" "a_10258_n2880#" 120 0 "a_10124_n3098#" 120 18720,552 "GND.t36" 120 10920,302
+device msubckt nfet_03v3 10522 -3098 10523 -3097  "GND.t33" "a_10258_n2880#" 120 0 "GND.t34" 120 10920,302 "a_10258_n2880#" 120 19440,564
+device rsubckt ppolyf_s 50 -4364 51 -4363  "GND.t21" "a_50_n4364#" 800 0 "a_n124_n2836#" 1000 32000,960 "GainStage2" 1000 32000,960
+device rsubckt ppolyf_s 5148 -4364 5149 -4363  "GND.t9" "a_5148_n4364#" 800 0 "a_4974_n2836#" 1000 32000,960 "GainStage1" 1000 32000,960
+device msubckt nfet_03v3 2110 -4494 2111 -4493  "GND.t22" "a_1950_n4494#" 120 0 "a_1950_n4494#" 120 19200,560 "GND.t23" 120 10920,302
+device msubckt nfet_03v3 2352 -4494 2353 -4493  "GND.t24" "a_1950_n4494#" 120 0 "GND.t25" 120 10920,302 "a_n44_n524#" 120 18960,556
+device msubckt nfet_03v3 7208 -4494 7209 -4493  "GND.t5" "a_7048_n4494#" 120 0 "a_7048_n4494#" 120 19200,560 "GND.t6" 120 10920,302
+device msubckt nfet_03v3 7450 -4494 7451 -4493  "GND.t7" "a_7048_n4494#" 120 0 "GND.t8" 120 10920,302 "a_5054_n524#" 120 18960,556
+device msubckt nfet_03v3 -18 -6834 -17 -6833  "GND.t39" "vDAC" 112 0 "GainStage2" 2000 240000,4240 "a_38_n6834#" 2000 104000,2104
+device msubckt nfet_03v3 142 -6834 143 -6833  "GND.t40" "vDAC" 112 0 "a_38_n6834#" 2000 104000,2104 "GainStage2" 2000 104000,2104
+device msubckt nfet_03v3 302 -6834 303 -6833  "GND.t41" "vDAC" 112 0 "GainStage2" 2000 104000,2104 "a_38_n6834#" 2000 104000,2104
+device msubckt nfet_03v3 462 -6834 463 -6833  "GND.t42" "vDAC" 112 0 "a_38_n6834#" 2000 104000,2104 "GainStage2" 2000 104000,2104
+device msubckt nfet_03v3 622 -6834 623 -6833  "GND.t43" "vDAC" 112 0 "GainStage2" 2000 104000,2104 "a_38_n6834#" 2000 104000,2104
+device msubckt nfet_03v3 782 -6834 783 -6833  "GND.t49" "GainStage1" 112 0 "a_38_n6834#" 2000 104000,2104 "GND.t50" 2000 104000,2104
+device msubckt nfet_03v3 942 -6834 943 -6833  "GND.t51" "GainStage1" 112 0 "GND.t52" 2000 104000,2104 "a_38_n6834#" 2000 104000,2104
+device msubckt nfet_03v3 1102 -6834 1103 -6833  "GND.t53" "GainStage1" 112 0 "a_38_n6834#" 2000 104000,2104 "GND.t54" 2000 104000,2104
+device msubckt nfet_03v3 1262 -6834 1263 -6833  "GND.t55" "GainStage1" 112 0 "GND.t56" 2000 104000,2104 "a_38_n6834#" 2000 104000,2104
+device msubckt nfet_03v3 1422 -6834 1423 -6833  "GND.t57" "GainStage1" 112 0 "a_38_n6834#" 2000 104000,2104 "GND.t58" 2000 528000,4528
+device msubckt nfet_03v3 5080 -6834 5081 -6833  "GND.t44" "vDAC" 112 0 "GainStage1" 2000 240000,4240 "a_5136_n6834#" 2000 104000,2104
+device msubckt nfet_03v3 5240 -6834 5241 -6833  "GND.t45" "vDAC" 112 0 "a_5136_n6834#" 2000 104000,2104 "GainStage1" 2000 104000,2104
+device msubckt nfet_03v3 5400 -6834 5401 -6833  "GND.t46" "vDAC" 112 0 "GainStage1" 2000 104000,2104 "a_5136_n6834#" 2000 104000,2104
+device msubckt nfet_03v3 5560 -6834 5561 -6833  "GND.t47" "vDAC" 112 0 "a_5136_n6834#" 2000 104000,2104 "GainStage1" 2000 104000,2104
+device msubckt nfet_03v3 5720 -6834 5721 -6833  "GND.t48" "vDAC" 112 0 "GainStage1" 2000 104000,2104 "a_5136_n6834#" 2000 104000,2104
+device msubckt nfet_03v3 5880 -6834 5881 -6833  "GND.t10" "InputBuffer" 112 0 "a_5136_n6834#" 2000 104000,2104 "GND.t11" 2000 104000,2104
+device msubckt nfet_03v3 6040 -6834 6041 -6833  "GND.t12" "InputBuffer" 112 0 "GND.t13" 2000 104000,2104 "a_5136_n6834#" 2000 104000,2104
+device msubckt nfet_03v3 6200 -6834 6201 -6833  "GND.t14" "InputBuffer" 112 0 "a_5136_n6834#" 2000 104000,2104 "GND.t15" 2000 104000,2104
+device msubckt nfet_03v3 6360 -6834 6361 -6833  "GND.t16" "InputBuffer" 112 0 "GND.t17" 2000 104000,2104 "a_5136_n6834#" 2000 104000,2104
+device msubckt nfet_03v3 6520 -6834 6521 -6833  "GND.t18" "InputBuffer" 112 0 "a_5136_n6834#" 2000 104000,2104 "GND.t19" 2000 528000,4528
+device msubckt nfet_03v3 11250 -5308 11251 -5307  "GND.t0" "Tbias" 112 0 "InputBuffer" 2000 240000,4240 "Input" 2000 104000,2104
+device msubckt nfet_03v3 11410 -5308 11411 -5307  "GND.t1" "Tbias" 112 0 "Input" 2000 104000,2104 "InputBuffer" 2000 104000,2104
+device msubckt nfet_03v3 11570 -5308 11571 -5307  "GND.t2" "Tbias" 112 0 "InputBuffer" 2000 104000,2104 "Input" 2000 104000,2104
+device msubckt nfet_03v3 11730 -5308 11731 -5307  "GND.t3" "Tbias" 112 0 "Input" 2000 104000,2104 "InputBuffer" 2000 104000,2104
+device msubckt nfet_03v3 11890 -5308 11891 -5307  "GND.t4" "Tbias" 112 0 "InputBuffer" 2000 104000,2104 "Input" 2000 220000,4220
+device rsubckt ppolyf_s 15508 -4958 15509 -4957  "GND.t30" "a_15508_n4958#" 1600 0 "GND.t31" 7200 62400,1756 "Input" 7200 62400,1756

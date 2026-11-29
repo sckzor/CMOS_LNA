@@ -1,0 +1,10 @@
+* Extracted by KLayout with GF180MCU LVS runset on : 29/11/2026 21:12
+
+* cell OutputBuffer
+.SUBCKT OutputBuffer
+* device instance $1 r0 *1 -2.74,3.92 npn_10p00x10p00
+Q$1 \$4 \$5 \$6 SUB npn_10p00x10p00 AE=100P PE=40U AB=131.7904P PB=45.92U
++ AC=131.7904P PC=45.92U NE=1
+* device instance $2 r0 *1 11.59,-2.21 ppolyf_u_1k
+R$2 SUB \$6 SUB 1000 ppolyf_u_1k L=4U W=4U
+.ENDS OutputBuffer
