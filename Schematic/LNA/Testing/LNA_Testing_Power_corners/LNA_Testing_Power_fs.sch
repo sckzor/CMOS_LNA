@@ -1,9 +1,9 @@
 <Qucs Schematic 26.1.1>
 <Properties>
-  <View=-2055,-161,2671,1007,0.795726,1071,0>
+  <View=-1470,-384,1669,1141,0.795726,460,0>
   <Grid=10,10,1>
-  <DataSet=LNA_Testing_Power_MkI.dat>
-  <DataDisplay=LNA_Testing_Power_MkI.dpl>
+  <DataSet=LNA_Testing_Power_fs.dat>
+  <DataDisplay=LNA_Testing_Power_fs.dpl>
   <OpenDisplay=0>
   <Script=LNA_Testing_Power_MkI.m>
   <RunScript=0>
@@ -34,11 +34,13 @@
   <R R1 1 620 -110 -26 15 0 0 "50 Ohm" 1 "26.85" 0 "0.0" 0 "0.0" 0 "26.85" 0 "US" 0>
   <Pac P1 1 150 -40 18 -26 0 1 "1" 1 "50 Ohm" 1 "-20 dBm" 0 "1.7 GHz" 0 "26.85" 0 "true" 0 "false" 0>
   <.TR TR1 1 -656 143 0 50 0 0 "lin" 1 "0" 1 "0.02 us" 1 "2000" 0 "Trapezoidal" 0 "2" 0 "1 ns" 0 "1e-16" 0 "150" 0 "0.001" 0 "1 pA" 0 "1 uV" 0 "26.85" 0 "1e-3" 0 "1e-6" 0 "1" 0 "CroutLU" 0 "no" 0 "yes" 0 "0" 0>
-  <SpiceLib SpiceLib5 1 -640 -311 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "FS" 1>
   <Idc I1 1 490 -220 -77 -26 0 3 "20 uA" 1>
   <NutmegEq NutmegEq1 1 -390 310 -31 16 0 0 "ALL" 1 "curr_mA=I(V2) * -1000" 1 "pow=I(V2) * -3.3" 1 "avg_pow=mean(pow)" 1 "avg_curr=mean(curr_mA)" 1>
-  <Sub SUB1 1 390 -110 -26 88 0 0 "Schematic/LNA/LNAMkII.sch" 0>
-  <Idc I2 1 -40 -150 -77 -26 0 3 "32 uA" 1>
+  <Sub SUB1 1 390 -110 -26 195 0 0 "Schematic/LNA/LNA.sch" 0>
+  <Vdc V3 1 500 30 18 -26 0 1 "2.5 V" 1>
+  <GND * 1 500 60 0 0 0 0>
+  <Idc I2 1 -40 -150 -77 -26 0 3 "8 uA" 1>
+  <SpiceLib SpiceLib5 1 -640 -311 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "fs" 1>
 </Components>
 <Wires>
   <40 -160 40 -140 "" 0 0 0 "">
@@ -58,12 +60,14 @@
   <490 -190 490 -160 "" 0 0 0 "">
   <490 -300 490 -250 "" 0 0 0 "">
   <390 -300 490 -300 "" 0 0 0 "">
-  <-40 -180 -40 -300 "" 0 0 0 "">
+  <-40 -300 -40 -180 "" 0 0 0 "">
   <-40 -300 40 -300 "" 0 0 0 "">
   <-40 -120 -40 40 "" 0 0 0 "">
   <-40 40 260 40 "" 0 0 0 "">
-  <260 40 260 -60 "" 0 0 0 "">
+  <260 -60 260 40 "" 0 0 0 "">
   <260 -60 310 -60 "" 0 0 0 "">
+  <470 -20 500 -20 "" 0 0 0 "">
+  <500 -20 500 0 "" 0 0 0 "">
 </Wires>
 <Diagrams>
   <Rect -82 599 702 449 3 #c0c0c0 1 00 1 0 2e-09 2e-08 1 0.00980008 0.0005 0.0145 1 -1 0.2 1 315 0 225 1 0 0 "" "" "">

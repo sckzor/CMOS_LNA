@@ -1,9 +1,9 @@
 <Qucs Schematic 26.1.1>
 <Properties>
-  <View=-5268,-1311,2846,3185,0.42002,1571,349>
+  <View=-1587,-1434,2953,1257,0.90035,1104,790>
   <Grid=10,10,1>
-  <DataSet=LNA_Testing_S_Parameters_MkII.dat>
-  <DataDisplay=LNA_Testing_S_Parameters_MkII.dpl>
+  <DataSet=LNA_Testing_S_Parameters_typical.dat>
+  <DataDisplay=LNA_Testing_S_Parameters_typical.dpl>
   <OpenDisplay=0>
   <Script=LNA_Testing_S_Parameters_MkII.m>
   <RunScript=0>
@@ -25,7 +25,7 @@
   <SpiceLib SpiceLib4 1 -640 49 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "res_typical" 1>
   <.SP SP1 1 -356 143 0 50 0 0 "lin" 1 "1 MHz" 1 "5 GHz" 1 "200" 1 "yes" 0 "1" 0 "2" 0 "no" 0 "no" 0>
   <SpicePar SpicePar1 1 -156 163 -29 16 0 0 "sw_stat_global=0" 1 "sw_stat_mismatch=0" 1 "fnoicor=1" 1>
-  <SpiceLib SpiceLib5 1 -640 -311 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "FF" 1>
+  <SpiceLib SpiceLib5 1 -640 -311 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "typical" 1>
   <Pac P1 1 260 -140 -26 18 0 0 "1" 1 "50 Ohm" 1 "0 dBm" 0 "1 MHz" 0 "26.85" 0 "true" 0 "false" 0>
   <Vdc V1 1 260 -190 -26 -56 1 0 "1.2 V" 1>
   <GND * 1 190 -120 0 0 0 0>
@@ -38,12 +38,12 @@
   <NutmegEq NutmegEq4 1 1660 190 -31 16 0 0 "ALL" 1 "I_3V3_mA=-i(V2) * 1000" 1>
   <.DC DC1 1 -660 310 0 31 0 0 "26.85" 0 "0.001" 0 "1 pA" 0 "1 uV" 0 "no" 0 "150" 0 "no" 0 "none" 0 "CroutLU" 0>
   <NutmegEq NutmegEq2 1 64 163 -31 16 0 0 "SP1" 1 "s11_db=dB(s_1_1)" 1 "s21_db=dB(s_2_1)" 1 "s12_db=dB(s_1_2)" 1 "s22_db=dB(s_2_2)" 1 "nf_db=10 * log( cy_2_2 / ( boltz * 10 * (y_2_1 ^ 2) ))" 1>
-  <NutmegEq NutmegEq3 1 514 153 -31 16 0 0 "SP1" 1 "delta=(s_1_1 * s_2_2) - (s_1_2 * s_2_1)" 1 "rollett=(1 - (abs(s_1_1) ^ 2) - (abs(s_2_2) ^ 2) + (abs(delta) ^ 2))  / max((2 * abs(s_1_2 * s_2_1)), 0.000000001)" 1 "mu=(1 - (abs(s_1_1) ^ 2))  / ( abs((s_2_2 - (delta * conj(s_1_1)))) + abs(s_1_2 * s_2_1) )" 1>
   <GND * 1 -20 -210 0 0 0 0>
-  <Idc I2 1 110 -260 -77 -26 0 3 "10 uA" 1>
   <Sub SUB1 1 490 -140 -26 195 0 0 "Schematic/LNA/LNA.sch" 0>
   <Vdc V3 1 600 0 18 -26 0 1 "2.5 V" 1>
   <GND * 1 600 30 0 0 0 0>
+  <NutmegEq NutmegEq3 1 514 153 -31 16 0 0 "SP1" 1 "delta=(s_1_1 * s_2_2) - (s_1_2 * s_2_1)" 1 "rollett=(1 - (abs(s_1_1) ^ 2) - (abs(s_2_2) ^ 2) + (abs(delta) ^ 2))  / max((2 * abs(s_1_2 * s_2_1)), 1e-12)" 1 "mu=(1 - (abs(s_1_1) ^ 2))  / ( abs((s_2_2 - (delta * conj(s_1_1)))) + abs(s_1_2 * s_2_1) )" 1>
+  <Idc I2 1 110 -260 -77 -26 0 3 "8 uA" 1>
 </Components>
 <Wires>
   <290 -190 410 -190 "" 0 0 0 "">
