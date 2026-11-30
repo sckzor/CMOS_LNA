@@ -6,7 +6,9 @@ This project is released under the MIT License. Copyright 2026 Charlie Sands & L
 
 This project intends to develop an integrated L-band block down converter including a low-noise amplifier, down converting mixer, and integrated local oscillator on the GF180MCU 180nm CMOS process node.  As a stepping stone towards this goal, we are targeting a tape-out of a noise amplifier through Wafer.Space on GF180MCU thanks to the Open Circuit Design Chipalooza Challenge.  This low-noise amplifier will validate many of the components which will be used on the down converter and allow for more detailed process characterization at microwave frequencies.
 
-All components of the design target broadband operation between approximately 300 MHz and 2 GHz, will allow for down conversion of interesting signals in the UHF, L, and S band spectra. An integrated oscillator will provide a switchable L-band local oscillator signal to the mixer, allowing for standalone operation of the circuit as an integrated low-noise block (LNB) for applications such as reception of GOES weather satellite HRIT transmissions, GPS, and amateur radio (23 cm band).
+All components of the design target broadband operation between approximately 200 MHz and 2 GHz, will allow for amplification of interesting signals in the UHF, L, and S band spectra. Applications include reception of GOES weather satellite HRIT transmissions, GPS, ISM transmissions (900 MHz LoRa, etc.), and amateur radio (70 cm, 33 cm and 23 cm bands).
+
+This circuit is designed to have a similar function as Infineon's SiGe BGA series amplifiers (such as the [BGA641](https://www.infineon.com/assets/row/public/documents/30/49/infineon-bga614-datasheet-en.pdf)).
 
 Our goal is to develop this project using only open source tools, as such the tool chain used is:
 
@@ -15,21 +17,21 @@ Our goal is to develop this project using only open source tools, as such the to
 - OpenEMS for full wave electromagnetic simulations
 - KLayout for layout
 
-A subset of the target performance metrics submitted in the proposal for our project is included in the table below.
+The target performance metrics for the LNA is included in the table below.
 
 | Parameter                           | Minimum   | Typical   | Maximum |
 | ----------------------------------- | --------- | --------- | ------- |
-| Frequency Range                     | 900 MHz   | 1.7 GHz   | 2 GHz   |
-| Power Gain                          | 10 dB     | 18 dB     | 27 dB   |
-| Noise Figure                        | 2.2 dB    | 3 dB      | 7 dB    |
-| Input Return Loss w/ Package (S11)  | -15 dB    | -20 dB    | -25 dB  |
-| Output Return Loss w/ Package (S22) | -10 dB    | -15 dB    | -20 dB  |
-| IIP3                                | -12.5 dBm | -11.5 dBm | -10 dBm |
-| DC Power Consumption                | 15 mW     | 35 mW     | 130 mW  |
-| Voltage Supply                      | —         | 5 V       | —       |
-| Temperature Stability               | -25 °C    | —         | 125 °C  |
+| Frequency Range                     | 200 MHz   | 1.7 GHz   | 2 GHz   |
+| Power Gain                          | 10 dB     | 20 dB     | 34 dB   |
+| Input Return Loss w/ Package (S11)  | -6 dB     | -5 dB     | -4 dB   |
+| Output Return Loss w/ Package (S22) | -3 dB     | -4 dB     | -6 dB   |
+| IIP3                                | -19 dBm   | -13 dBm   | -10 dBm |
+| OP1dB                               | -30 dBm   | -26 dBm   | -18 dBm |
+| DC Power Consumption                | 30 mW     | 50 mW     | 60 mW   |
+| Voltage Supply                      | 3.0 V     | 3.3 V     | 3.4 V   |
+| Temperature Stability               | -25 °C    | 25 °C     | 125 °C  |
 
-
+The main pitfall of this design is the lack of a high power output drive stage.  This would not be problematic if the LNA was integrated into a larger on-chip communications system, but it limits the stand alone performance of the LNA.
 
 ## LNA Architecture
 
@@ -43,7 +45,7 @@ The design is made up of six components, an input buffer, two gain stages, an ou
 
 *Most Up-To-Date Schematic: Schematic/Input Buffer/InputBuffer.sch*
 
-The input buffer is a common gate amplifier that provides a high quality impedance match between the source, and adds voltage gain to the system and the input of the LNA and performs an impedance conversion from the 50Ω input impedance of the circuit to the high impedance CMOS stages, where realizing voltage gain is easy.  The source loading resistor, in series with the input reactance of the common gate amplifier (proportional to 1/g<sub>m</sub>) is matched such that the input presents a nearly flat 50Ω impedance across the frequency band.  In reality, the match is fairly good.
+The input buffer is a common gate amplifier that provides a high quality impedance match between the source, and adds voltage gain to the system and the input of the LNA and performs an impedance conversion from the 50Ω input impedance of the circuit to the high impedance CMOS stages, where realizing voltage gain is easy.  The source loading resistor, in series with the input reactance of the common gate amplifier (proportional to 1/g<sub>m</sub>) is matched such that the input presents a nearly flat 50Ω impedance across the frequency band.  The match is fairly good.
 
 |Name|Type|Width|Length|Oxide Thickness|
 |-------|-----|-------|--------|-------------------|
