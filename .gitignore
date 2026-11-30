@@ -2,6 +2,8 @@
 *.lvsdb
 *.lyrdb
 *.cir
+*.nodes
+*.sim
 backups/
 Layout/output/
 Layout/LNA/drc_results.txt
