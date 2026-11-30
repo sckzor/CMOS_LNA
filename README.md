@@ -224,6 +224,8 @@ Preliminary testing and characterization of the LNA is available [here](Schemati
 
 ## Validation Instructions
 
+The instructions must be followed in order to ensure all dependencies are satisfied.
+
 ### Schematic Level Performance Validation
 
 To verify the performance of the schematic level simulations of the LNA, enter the `Schematic` directory.
@@ -253,6 +255,22 @@ Schematic/LNA/Testing/LNA_Testing_Linearity_corners/linearity_corners.svg
 
 Verify that these performance metrics match the specifications.
 
+### Layout LVS and DRC Validation
+
+To generate the netlists needed for LVS, navigate to the `Schematic` directory in the repository root and run the following command.
+
+```
+make lvs-net-gen
+```
+
+This will run qucs-s, generating the following spice netlist files
+
+```
+Schematic/Netlists/gain_stage_netlist.cir
+Schematic/Netlists/input_buffer_netlist.cir
+Schematic/Netlists/output_buffer_netlist.cir
+Schematic/Netlists/reference_netlist.cir
+```
 
 ### Layout LVS and DRC Validation
 
