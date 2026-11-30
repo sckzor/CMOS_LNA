@@ -7,7 +7,7 @@ default:
 
 validate: drc lvs
 
-drc: $(GDS_DIR)/LNA.klay.gds $(GDS_DIR)/LNA.klay.klib $(GDS_DIR)/LNA.klay.lyrdb
+drc:
 	klayout -b -r $(PDK_DIR)/libs.tech/klayout/tech/drc/gf180mcu.drc -rd input=$(GDS_DIR)/LNA.klay.gds -rd report=LNA_auto.klay.lyrdb -rd decks="all,-density" | tee /tmp/drc_output.txt
 	
 	if grep -Fq "DRC RESULT: SUCCESS" /tmp/drc_output.txt; then \
