@@ -2,13 +2,9 @@
 
 ![LNA Block Diagram](/Images/LNA_Diagram.png)
 
-*Most Up-To-Date Schematic: Schematic/LNA/LNAMkII.sch*
-
 
 
 ## S Parameter Test Bench
-
-*Most Up-To-Date Test Bench: Schematic/LNA/LNA_Testing_S_Parameters_MkII.sch*
 
 This testing was performed using the QUCS-S S parameter simulation utility.  It shows the linear response of the amplifier at all corners.
 
@@ -83,7 +79,6 @@ This testing was performed using the QUCS-S S parameter simulation utility.  It 
 
 ## Compression Test Bench
 
-*Most Up-To-Date Test Bench: Schematic/LNA/LNA_Testing_Compression_MkI.sch*
 
 Gain compression testing was performed using a sweep of transient simulations, measuring the LNAs response to a tone at 1.7 GHz.  This gives the most accurate compression results.  Compression is clearly a weak spot for this design, sometimes compressing at output powers as low as -19 dBm.  This is one of the effects of degenerating the cascode drains in the middle gain stages to flatten the frequency response of the amplifier.  The degeneration limits the output power.
 
@@ -129,7 +124,6 @@ Gain compression testing was performed using a sweep of transient simulations, m
 
 ## Linearity Test Bench
 
-*Most Up-To-Date Test Bench: Schematic/LNA/LNA_Testing_Linearity_MkI.sch*
 
 Linearity of the amplifier was assessed using a standard two tone test characterizing third order intermodulation products at ~1.7 GHz.  The test was performed at two different power input levels, -20 dBm and -30 dBm.  Interestingly, higher input power seemed to improve linearity slightly.  Both of these power levels are significantly far away from the compression point of the amplifier, so there were not concerns of beginning to compress any stages of the amplifier.
 
@@ -255,7 +249,6 @@ The "CalculateOIP3.py" file was used to calculate the amplifier OIP3 from the ex
 
 ## DC Power Consumption Test Bench
 
-*Most Up-To-Date Test Bench: Schematic/LNA/LNA_Testing_Power_MkI.sch*
 
 The average and peak DC power consumption of the LNA was characterized when saturated with a 1.7GHz tone.
 
@@ -307,7 +300,6 @@ The average and peak DC power consumption of the LNA was characterized when satu
 
 ## Supply Sweep Test Bench
 
-*Most Up-To-Date Test Bench: Schematic/LNA/LNA_Testing_Power_MkI.sch*
 The LNA voltage supply was sweeped between 2 and 4 volts.  As expected, the gain was positively correlated with operating voltage.  The thin oxide on the transistors will break down above 3.3V, but it is good to see the stability margins on the LNA at slightly higher voltage.  The amplifier remained stable across the entire voltage sweep at all corners, which was good.
 
 
@@ -339,8 +331,6 @@ The LNA voltage supply was sweeped between 2 and 4 volts.  As expected, the gain
 
 
 ## Temperature Test Bench
-
-*Most Up-To-Date Test Bench: Schematic/LNA/LNA_Testing_Temp_MkI.sch*
 
 Temperature was sweeped between between -25C and 125C, the automotive component temperature range.  The gain of the LNA fell off somewhat significantly after 80C, although it never stopped providing gain.  This was to be expected because this LNA does not have any temperature compensation (nor does it really have a way to implement that architecturally).  More importantly, the amplifier remained stable across the entire temperature sweep at all corners.
 

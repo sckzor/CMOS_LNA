@@ -1,12 +1,8 @@
 # Biasing Reference Supply
 
-*Most Up-To-Date Schematic: Schematic/LDO/Reference.sch*
-
 This characterization assumes an ideally stable 1.2V supply because the performance of the GF180MCU harness band gap reference design remains unclear.  In actuality, many of these performance metrics may be limited by the stability of the band gap reference.  Testing was performed with the reference supply unloaded because the biased transistor gates provide nearly no additional loading to the reference.
 
 ## Rise Time Test Bench
-
-*Most Up-To-Date Schematic: Schematic/LDO/LDO_Testing_Rise_Time_MkI.sch*
 
 The voltage reference takes at most 500 nS to stabilize, reaching the desired steady output voltage.
 
@@ -33,7 +29,6 @@ The voltage reference takes at most 500 nS to stabilize, reaching the desired st
 
 ## Supply Voltage Test Bench
 
-*Most Up-To-Date Schematic: Schematic/LDO/LDO_Testing_Supply_MkI.sch*
 
 The bias supply reference remains functional and stable between 3V and 4V.
 
@@ -59,8 +54,6 @@ The bias supply reference remains functional and stable between 3V and 4V.
 
 
 ## Temperature Sweep Test Bench
-
-*Most Up-To-Date Schematic: Schematic/LDO/LDO_Testing_Temp_MkI.sch*
 
 Temperature was swept over the automotive span of -25 C to 125 C.  The LDO remained stable over the entire temperature span.
 
@@ -96,8 +89,6 @@ Temperature was swept over the automotive span of -25 C to 125 C.  The LDO remai
 
 
 ## Monte Carlo Mismatch Test Bench
-
-*Most Up-To-Date Schematic: Schematic/LDO/LDO_Monte_Carlo_MkI.sch*
 
 A 3000 run Monte Carlo simulation was performed using the typical transistor corner in order to assess drift in the output due to transistor mismatch.  The results showed a 2 standard deviation drift of around ±10 mV.  This is more than enough for the bias supply.  This uses the worst-case die-to-die variance model.  It is likely matching would be better on transistors near each other on the same die.
 
