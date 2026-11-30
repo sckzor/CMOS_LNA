@@ -3,3 +3,10 @@
 *.lyrdb
 *.cir
 backups/
+Layout/output/
+Layout/LNA/drc_results.txt
+Layout/LNA/lvs_results.txt
+Layout/LNA/backups/
+Layout/backups/
+Schematic/LNA/Testing/*/
+Schematic/LNA/Testing/*/

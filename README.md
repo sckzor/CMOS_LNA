@@ -31,7 +31,7 @@ The target performance metrics for the LNA is included in the table below.
 | Voltage Supply                      | 3.0 V     | 3.3 V     | 3.4 V   |
 | Temperature Stability               | -25 °C    | 25 °C     | 125 °C  |
 
-The main pitfall of this design is the lack of a high power output drive stage.  This would not be problematic if the LNA was integrated into a larger on-chip communications system, but it limits the stand alone performance of the LNA.
+The main pitfall of this design is the lack of a high power output drive stage.  This would not be problematic if the LNA was integrated into a larger on-chip communications system, but it limits the stand alone performance of the device.  I have not found a good way to drive a high frequency analog signal off chip in GF180MCU.
 
 ## LNA Architecture
 
