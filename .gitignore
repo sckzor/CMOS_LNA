@@ -1,4 +1,5 @@
 *.ngspice
 *.lvsdb
 *.lyrdb
+*.cir
 backups/

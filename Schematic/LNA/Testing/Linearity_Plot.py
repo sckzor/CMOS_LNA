@@ -160,6 +160,7 @@ for dat_file in dat_files:
 
     freq = np.asarray(dataset["frequency"].real, dtype=float)
     zoom_mask = (freq >= ZOOM_MIN_HZ) & (freq <= ZOOM_MAX_HZ)
+
     if not np.any(zoom_mask):
         zoom_mask = np.ones_like(freq, dtype=bool)
     freq_zoom_ghz = freq[zoom_mask] / 1e9
@@ -217,3 +218,10 @@ render_summary_table(ax_table, summary_rows)
 
 fig.tight_layout()
 fig.savefig(data_dir / "linearity_corners.svg")
+
+print(
+    f"{dat_file.name}: total={len(freq)}, "
+    f"range=({freq.min()/1e9:.4f}..{freq.max()/1e9:.4f} GHz), "
+    f"in_zoom={np.count_nonzero(zoom_mask)}, "
+    f"zoom_pts_ghz={freq[zoom_mask]/1e9}"
+)

@@ -1,6 +1,6 @@
 <Qucs Schematic 26.1.1>
 <Properties>
-  <View=-1956,-175,1400,1762,0.779817,782,158>
+  <View=-1761,-417,1400,761,0.779817,782,0>
   <Grid=10,10,1>
   <DataSet=LNA_Testing_Compression_typical.dat>
   <DataDisplay=LNA_Testing_Compression_typical.dpl>
@@ -24,7 +24,6 @@
   <SpiceLib SpiceLib4 1 -640 49 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "res_typical" 1>
   <NutmegEq NutmegEq1 1 90 150 -31 16 0 0 "FFT1" 1 "max_out=vecmax(mag(v(output)))" 1 "max_in=vecmax(mag(v(input)))" 1 "gain=max_out/max_in" 1>
   <SpicePar SpicePar1 1 -156 163 -29 16 0 0 "sw_stat_global=0" 1 "sw_stat_mismatch=0" 1 "fnoicor=1" 1 "p_val=-60" 1>
-  <SpiceLib SpiceLib5 1 -640 -311 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "typical" 1>
   <GND * 1 170 -20 0 0 0 0>
   <Vdc V1 1 150 -150 -26 -56 1 0 "1.2 V" 1>
   <GND * 1 90 -120 0 0 0 0>
@@ -35,12 +34,13 @@
   <Vdc V2 1 410 -270 -26 18 0 0 "3.3 V" 1>
   <R R1 1 770 -100 -26 15 0 0 "50 Ohm" 1 "26.85" 0 "0.0" 0 "0.0" 0 "26.85" 0 "US" 0>
   <GND * 1 850 -80 0 0 0 0>
-  <Pac P2 1 170 -50 -106 -26 1 1 "1" 1 "50 Ohm" 1 "{p_val}" 0 "1.7 GHz" 0 "26.85" 0 "true" 0 "false" 0>
   <Sub SUB1 1 530 -100 -26 195 0 0 "Schematic/LNA/LNA.sch" 0>
   <Vdc V3 1 640 40 18 -26 0 1 "2.5 V" 1>
   <GND * 1 640 70 0 0 0 0>
   <Idc I2 1 40 -140 -77 -26 0 3 "8 uA" 1>
   <.CUSTOMSIM CUSTOM1 1 -470 160 0 31 0 0 "let start_p = -60\nlet stop_p = 0\nlet step_p = 5\nlet p_cur = start_p\n\nlet gain_array = vector(7)\n\nlet idx = 0\n\nset appendwrite\n\nwhile p_cur <= stop_p\n  \n  alterparam P_val = $&p_cur\n  reset\n  \n  tran 5e-11 1e-08 0\n  set specwindow=hanning\n  linearize v(input) v(output) \n  fft v(input) v(output) \n  let max_out = vecmax(mag(v(output)))\n  let max_in = vecmax(mag(v(input)))\n  let gain = 20 * log10( max_out/max_in )\n  let power_in = p_cur\n  let power_out = p_cur + gain\n  write compression.raw power_in power_out gain\n  reset\n\n  *write compression.raw v(output)[1] v(input)[1] gain\n  \n  let p_cur = p_cur + step_p\n  let idx = idx + 1\nend\n\nunset appendwrite\n\n" 1 "" 0 "compression.raw" 0>
+  <Pac P2 1 170 -50 -106 -26 1 1 "1" 1 "50 Ohm" 1 "{p_val}" 0 "2 GHz" 0 "26.85" 0 "true" 0 "false" 0>
+  <SpiceLib SpiceLib5 1 -640 -311 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "typical" 1>
 </Components>
 <Wires>
   <180 -150 450 -150 "" 0 0 0 "">

@@ -36,9 +36,9 @@
   <Port VDD 1 470 730 -72 -23 0 3 "1" 1 "analog" 0>
   <Port Input 1 210 790 -23 12 0 0 "3" 1 "analog" 0>
   <Port Output 1 620 940 4 -50 0 2 "2" 1 "analog" 0>
-  <R_SPICE R3 1 470 1020 15 -26 0 1 "ppolyf_u_1k r_width=2u r_length=2u" 0 "" 0 "" 0 "" 0 "" 0 "3" 1 "X" 1>
   <BJT_SPICE Q1 1 470 790 -26 34 0 0 "4" 1 "npn" 1 "X" 1 "NPN_10P00X10P00 m=1" 0 "" 0 "" 0 "" 0 "" 0>
   <Port VSS 1 470 1100 12 4 0 1 "4" 1 "analog" 0>
+  <R_SPICE R3 1 470 1020 15 -26 0 1 "ppolyf_u_1k r_width=4u r_length=4u" 0 "" 0 "" 0 "" 0 "" 0 "3" 1 "X" 1>
 </Components>
 <Wires>
   <470 730 470 760 "" 0 0 0 "">

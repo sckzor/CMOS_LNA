@@ -1,6 +1,6 @@
 <Qucs Schematic 26.1.1>
 <Properties>
-  <View=-1142,-380,7411,3355,0.892875,1086,0>
+  <View=-1020,-451,2107,1297,0.504005,0,0>
   <Grid=10,10,1>
   <DataSet=LNA_Testing_Linearity.dat>
   <DataDisplay=LNA_Testing_Linearity.dpl>
@@ -23,7 +23,6 @@
   <SpiceLib SpiceLib4 1 -640 49 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "res_typical" 1>
   <SpicePar SpicePar1 1 -156 163 -29 16 0 0 "sw_stat_global=0" 1 "sw_stat_mismatch=0" 1 "fnoicor=1" 1 "p_val=-60" 1>
   <.FFT FFT1 0 -646 153 0 50 0 0 "10GHz" 1 "0.2MHz" 1 "hanning" 1 "2" 0 "0" 0 "yes" 0>
-  <.CUSTOMSIM CUSTOM1 1 -470 160 0 31 0 0 "set appendwrite\n  \nalterparam P_val = -30\nreset\ntran 5e-11 1e-06 0\nset specwindow=hanning\nlinearize v(input) v(output) \nfft v(input) v(output) \nlet out_p1 = v(output)\nlet out_p1_db = (log10(out_p1) * 20) - (10 * log10(50)) + 30\nlet in_p1 = v(input)\nlet in_p1_db = (log10(in_p1) * 20) - (10 * log10(50)) + 30\n\n\nwrite linearity_p1.raw in_p1 out_p1\n\n\nalterparam P_val = -8\nreset\ntran 5e-11 1e-06 0\nset specwindow=none\nlinearize v(input) v(output) \nfft v(input) v(output) \nlet out_p2 = v(output)\nlet out_p2_db = (log10(out_p2) * 20) - (10 * log10(50)) + 30\nlet in_p2 = v(input)\nlet in_p2_db = (log10(in_p2) * 20) - (10 * log10(50)) + 30\n\n\nwrite linearity_p2.raw in_p2 out_p2\nreset\n\nunset appendwrite\n\n" 1 "" 0 "linearity_p1.raw;linearity_p2.raw" 0>
   <GND * 1 750 -40 0 0 0 0>
   <Vdc V3 1 590 -170 -26 -56 1 0 "1.2 V" 1>
   <GND * 1 530 -140 0 0 0 0>
@@ -42,6 +41,7 @@
   <GND * 1 1070 50 0 0 0 0>
   <SpiceLib SpiceLib5 1 -640 -311 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "typical" 1>
   <Idc I2 1 470 -160 -77 -26 0 3 "8 uA" 1>
+  <.CUSTOMSIM CUSTOM1 1 -470 160 0 31 0 0 "set appendwrite\n  \nalterparam P_val = -30\nreset\ntran 2.5e-11 220e-9 20e-9\nset specwindow=hanning\nlinearize v(input) v(output) \nfft v(input) v(output) \nlet out_p1 = v(output)\nlet out_p1_db = (log10(out_p1) * 20) - (10 * log10(50)) + 30\nlet in_p1 = v(input)\nlet in_p1_db = (log10(in_p1) * 20) - (10 * log10(50)) + 30\n\n\nwrite linearity_p1.raw in_p1 out_p1\n\n\nalterparam P_val = -8\nreset\ntran 2.5e-11 220e-9 20e-9\nset specwindow=none\nlinearize v(input) v(output) \nfft v(input) v(output) \nlet out_p2 = v(output)\nlet out_p2_db = (log10(out_p2) * 20) - (10 * log10(50)) + 30\nlet in_p2 = v(input)\nlet in_p2_db = (log10(in_p2) * 20) - (10 * log10(50)) + 30\n\n\nwrite linearity_p2.raw in_p2 out_p2\nreset\n\nunset appendwrite\n\n" 1 "" 0 "linearity_p1.raw;linearity_p2.raw" 0>
 </Components>
 <Wires>
   <620 -170 880 -170 "" 0 0 0 "">
@@ -69,10 +69,10 @@
   <470 -320 470 -190 "" 0 0 0 "">
   <470 -320 960 -320 "" 0 0 0 "">
   <960 -320 960 -290 "" 0 0 0 "">
-  <880 -70 790 -70 "" 0 0 0 "">
+  <790 -70 880 -70 "" 0 0 0 "">
   <790 -70 790 20 "" 0 0 0 "">
-  <790 20 470 20 "" 0 0 0 "">
-  <470 20 470 -130 "" 0 0 0 "">
+  <470 20 790 20 "" 0 0 0 "">
+  <470 -130 470 20 "" 0 0 0 "">
 </Wires>
 <Diagrams>
   <Rect 1040 1077 696 419 3 #c0c0c0 1 00 0 0 5e+08 5e+09 1 -0.005 0.005 0.04 1 -1 0.2 1 315 0 225 1 0 0 "" "" "">

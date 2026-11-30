@@ -1,10 +1,35 @@
-* Extracted by KLayout with GF180MCU LVS runset on : 29/11/2026 21:12
+* Extracted by KLayout with GF180MCU LVS runset on : 30/11/2026 05:09
 
-* cell OutputBuffer
-.SUBCKT OutputBuffer
-* device instance $1 r0 *1 -2.74,3.92 npn_10p00x10p00
-Q$1 \$4 \$5 \$6 SUB npn_10p00x10p00 AE=100P PE=40U AB=131.7904P PB=45.92U
-+ AC=131.7904P PC=45.92U NE=1
-* device instance $2 r0 *1 11.59,-2.21 ppolyf_u_1k
-R$2 SUB \$6 SUB 1000 ppolyf_u_1k L=4U W=4U
-.ENDS OutputBuffer
+* cell Reference
+.SUBCKT Reference
+* device instance $1 r0 *1 59.29,28.34 pfet_03v3
+M$1 \$346 \$346 \$1 \$1 pfet_03v3 L=0.3U W=0.6U AS=0.39P AD=0.39P PS=2.5U
++ PD=2.5U
+* device instance $2 r0 *1 8.57,12.8 pfet_06v0
+M$2 \$7 \$405 \$1 \$1 pfet_06v0 L=10U W=80U AS=31P AD=31P PS=103.1U PD=103.1U
+* device instance $6 r0 *1 66.33,20.89 pfet_06v0
+M$6 \$1 \$5 \$5 \$1 pfet_06v0 L=4U W=10U AS=7.7P AD=2.6P PS=21.54U PD=10.52U
+* device instance $7 r0 *1 70.85,20.89 pfet_06v0
+M$7 \$405 \$5 \$1 \$1 pfet_06v0 L=4U W=10U AS=2.6P AD=7.7P PS=10.52U PD=21.54U
+* device instance $8 r0 *1 57.6,7.34 nfet_06v0
+M$8 \$4 \$288 SUB SUB nfet_06v0 L=4U W=10U AS=4.9P AD=7.3P PS=20.98U PD=21.46U
+* device instance $9 r0 *1 66.33,7.34 nfet_06v0
+M$9 \$4 \$2 \$5 SUB nfet_06v0 L=4U W=10U AS=7.3P AD=2.6P PS=21.46U PD=10.52U
+* device instance $10 r0 *1 70.85,7.34 nfet_06v0
+M$10 \$405 \$6 \$4 SUB nfet_06v0 L=4U W=10U AS=2.6P AD=7.3P PS=10.52U PD=21.46U
+* device instance $11 r0 *1 53.08,18.96 nfet_06v0
+M$11 SUB \$288 \$288 SUB nfet_06v0 L=4U W=10U AS=7.3P AD=2.6P PS=21.46U
++ PD=10.52U
+* device instance $12 r0 *1 57.6,18.96 nfet_06v0
+M$12 \$346 \$288 SUB SUB nfet_06v0 L=4U W=10U AS=2.6P AD=7.3P PS=10.52U
++ PD=21.46U
+* device instance $13 r0 *1 -7.47,20.37 nfet_06v0
+M$13 SUB \$375 \$375 SUB nfet_06v0 L=4U W=10U AS=7.3P AD=2.6P PS=21.46U
++ PD=10.52U
+* device instance $14 r0 *1 -2.95,20.37 nfet_06v0
+M$14 \$2 \$375 SUB SUB nfet_06v0 L=4U W=10U AS=2.6P AD=7.3P PS=10.52U PD=21.46U
+* device instance $15 r0 *1 36.24,27.15 ppolyf_u_1k
+R$15 \$2 \$7 SUB 20000 ppolyf_u_1k L=20U W=1U
+* device instance $16 r0 *1 24.37,8.94 cap_mim_2f0fF
+C$16 \$2 \$7 4.84e-13 cap_mim_2f0fF A=242P P=66U
+.ENDS Reference

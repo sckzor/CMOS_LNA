@@ -1,6 +1,6 @@
 <Qucs Schematic 26.1.1>
 <Properties>
-  <View=-895,-181,1466,910,0.807583,220,0>
+  <View=-895,-423,1344,668,0.807583,120,0>
   <Grid=10,10,1>
   <DataSet=LNA_Testing_Supply_ff.dat>
   <DataDisplay=LNA_Testing_Supply_ff.dpl>
@@ -24,7 +24,6 @@
   <SpicePar SpicePar1 1 -156 163 -29 16 0 0 "sw_stat_global=0" 1 "sw_stat_mismatch=0" 1>
   <NutmegEq NutmegEq2 1 64 163 -31 16 0 0 "ALL" 1 "s11_db=dB(s_1_1)" 1 "s21_db=dB(s_2_1)" 1 "s12_db=dB(s_1_2)" 1 "s22_db=dB(s_2_2)" 1 "max_gain=vecmax(s21_db)" 1>
   <.SP SP1 1 -356 143 0 50 0 0 "lin" 1 "1 MHz" 1 "3 GHz" 1 "200" 1 "yes" 0 "1" 0 "2" 0 "no" 0 "no" 0>
-  <SpiceLib SpiceLib5 1 -640 -311 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "ff" 1>
   <Pac P1 1 340 -160 -26 18 0 0 "1" 1 "50 Ohm" 1 "0 dBm" 0 "1 MHz" 0 "26.85" 0 "true" 0 "false" 0>
   <Vdc V1 1 340 -210 -26 -56 1 0 "1.2 V" 1>
   <GND * 1 270 -140 0 0 0 0>
@@ -35,12 +34,13 @@
   <C C2 1 710 -160 -26 17 1 2 "10 pF" 1 "" 0 "neutral" 0>
   <Vdc V2 1 60 -280 -84 -26 1 1 "3.3 V" 1>
   <GND * 1 60 -230 0 0 0 0>
-  <Idc I2 1 190 -280 -77 -26 0 3 "10 uA" 1>
   <Sub SUB1 1 570 -160 -26 195 0 0 "Schematic/LNA/LNA.sch" 0>
   <Vdc V3 1 680 -20 18 -26 0 1 "2.5 V" 1>
   <GND * 1 680 10 0 0 0 0>
   <.SW SW1 1 -520 140 0 50 0 0 "SP1" 1 "lin" 1 "V2" 1 "0 V" 1 "4 V" 1 "100" 1>
   <NutmegEq NutmegEq3 1 354 153 -31 16 0 0 "ALL" 1 "delta=(s_1_1 * s_2_2) - (s_1_2 * s_2_1)" 1 "rollett=(1 - (abs(s_1_1) ^ 2) - (abs(s_2_2) ^ 2) + (abs(delta) ^ 2))  / max((2 * abs(s_1_2 * s_2_1)), 1e-12)" 1 "mu=(1 - (abs(s_1_1) ^ 2))  / ( abs((s_2_2 - (delta * conj(s_1_1)))) + abs(s_1_2 * s_2_1) )" 1 "min_rollett=minimum(rollett)" 1>
+  <Idc I2 1 190 -280 -77 -26 0 3 "16 uA" 1>
+  <SpiceLib SpiceLib5 1 -640 -311 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "ff" 1>
 </Components>
 <Wires>
   <370 -210 490 -210 "" 0 0 0 "">

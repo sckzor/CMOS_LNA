@@ -75,8 +75,6 @@ x GainStage1 a_7048_n4494# a_7032_n3434# VDD s=19200,560 d=10680,298 l=60 w=120 
 x iDAC2 iDAC2 GND GND s=292000,4292 d=104000,2104 l=800 w=2000 x=-7875 y=9998 nfet_06v0
 x vDAC GainStage2 a_38_n6834# GND s=104000,2104 d=104000,2104 l=56 w=2000 x=302 y=-6833 nfet_03v3
 x Tbias Input InputBuffer GND s=104000,2104 d=104000,2104 l=56 w=2000 x=11410 y=-5307 nfet_03v3
-C VDD a_2068_n3216# 6.6
-C VDD Div 2.5
 C GainStage2 a_38_n6834# 2.9
 C VDD a_4974_n2836# 3.1
 C VDD a_10124_n3098# 3.4
@@ -96,6 +94,8 @@ C Tbias a_2068_n3216# 12.1
 C Tbias Div 2.1
 C VDD a_5054_n524# 4.9
 C Tbias VDD 9.2
+C VDD a_2068_n3216# 6.6
+C VDD Div 2.5
 C Input0 4.9
 R Input 462
 C vDAC0 11.0

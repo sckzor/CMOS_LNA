@@ -1,6 +1,6 @@
 <Qucs Schematic 26.1.1>
 <Properties>
-  <View=-2776,-1455,4597,1416,1.08942,3536,1072>
+  <View=-709,-886,2281,785,0.527267,1,0>
   <Grid=10,10,1>
   <DataSet=LNA_Testing_S_Parameters_MC.dat>
   <DataDisplay=LNA_Testing_S_Parameters_MC.dpl>
@@ -43,7 +43,7 @@
   <Idc I2 1 110 -260 -77 -26 0 3 "8 uA" 1>
   <SpiceLib SpiceLib5 1 -640 -311 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "typical" 1>
   <SpicePar SpicePar1 1 -156 163 -29 16 0 0 "sw_stat_global=1" 1 "sw_stat_mismatch=1" 1 "fnoicor=1" 1>
-  <.CUSTOMSIM CUSTOM1 1 1377 -281 0 31 0 0 "cd /foss/designs/LNA/MkIV/\nshell mkdir ./Schematic/LNA/Testing/LNA_Testing_S_Parameters_MC/\n\nlet idx = 0\nlet max_runs = 301\n\nunset appendwrite\nset wr_vecnames\nset wr_singlescale\n\nwhile idx <= max_runs\n  reset\n\n  sp lin 41 100Meg 3G\n\n  wrdata './Schematic/LNA/Testing/LNA_Testing_S_Parameters_MC/mc_sp_data.csv' S_1_1 S_1_2 S_2_1 S_2_2\n\n  if idx = 0\n    set appendwrite\n    unset wr_vecnames\n  end\n\n  let idx = idx + 1\nend\n\nunset appendwrite" 1 "" 0 "" 0>
+  <.CUSTOMSIM CUSTOM1 1 1377 -281 0 31 0 0 "cd /foss/designs/LNA/MkIV/\nshell mkdir ./Schematic/LNA/Testing/LNA_Testing_S_Parameters_MC/\n\nlet idx = 0\nlet max_runs = 101\n\nunset appendwrite\nset wr_vecnames\nset wr_singlescale\n\nwhile idx <= max_runs\n  reset\n\n  sp lin 41 100Meg 3G\n\n  wrdata './Schematic/LNA/Testing/LNA_Testing_S_Parameters_MC/mc_sp_data.csv' S_1_1 S_1_2 S_2_1 S_2_2\n\n  if idx = 0\n    set appendwrite\n    unset wr_vecnames\n  end\n\n  let idx = idx + 1\nend\n\nunset appendwrite" 1 "" 0 "" 0>
 </Components>
 <Wires>
   <290 -190 410 -190 "" 0 0 0 "">
