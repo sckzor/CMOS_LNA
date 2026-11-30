@@ -3,8 +3,27 @@ TEST_DIR := LNA/Testing
 default:
 	echo "You need to specify a mode (validate-sch, validate-lay or lvs-net-gen)"
 
-validate-sch: s-parameters temp power supply compression linearity s-parameters-mc
+images:
+	mkdir -p ../Images/Schematic
+	cp $(TEST_DIR)/LNA_Testing_S_Parameters_corners/s_parameters_corners.svg ../Images/Schematic/
+	cp $(TEST_DIR)/LNA_Testing_S_Parameters_MC/mc_sp_data.svg ../Images/Schematic/
+	cp $(TEST_DIR)/LNA_Testing_Temp_corners/temp_corners.svg ../Images/Schematic/
+	cp $(TEST_DIR)/LNA_Testing_Power_corners/power_corners.svg ../Images/Schematic/
+	cp $(TEST_DIR)/LNA_Testing_Supply_corners/supply_corners.svg ../Images/Schematic/
+	cp $(TEST_DIR)/LNA_Testing_Compression_corners/compression_corners.svg ../Images/Schematic/
+	cp $(TEST_DIR)/LNA_Testing_Linearity_corners/linearity_corners.svg ../Images/Schematic/
 
+	mkdir -p ../Images/Layout
+	cp $(TEST_DIR)/LNA_Layout_Testing_S_Parameters_corners/s_parameters_corners.svg ../Images/Layout/
+	cp $(TEST_DIR)/LNA_Layout_Testing_S_Parameters_MC/mc_sp_data.svg ../Images/Layout/
+	cp $(TEST_DIR)/LNA_Layout_Testing_Temp_corners/temp_corners.svg ../Images/Layout/
+	cp $(TEST_DIR)/LNA_Layout_Testing_Power_corners/power_corners.svg ../Images/Layout/
+	cp $(TEST_DIR)/LNA_Layout_Testing_Supply_corners/supply_corners.svg ../Images/Layout/
+	cp $(TEST_DIR)/LNA_Layout_Testing_Compression_corners/compression_corners.svg ../Images/Layout/
+	cp $(TEST_DIR)/LNA_Layout_Testing_Linearity_corners/linearity_corners.svg ../Images/Layout/
+
+validate-sch: s-parameters temp power supply compression linearity s-parameters-mc
+	
 s-parameters: $(TEST_DIR)/Corner_Simulation.py $(TEST_DIR)/LNA_Testing_S_Parameters.sch $(TEST_DIR)/S_Parameter_Plot.py
 	python3 $(TEST_DIR)/Corner_Simulation.py -d ../ $(TEST_DIR)/LNA_Testing_S_Parameters.sch 
 	python3 $(TEST_DIR)/S_Parameter_Plot.py $(TEST_DIR)/LNA_Testing_S_Parameters_corners/
