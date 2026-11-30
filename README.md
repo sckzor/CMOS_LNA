@@ -226,6 +226,14 @@ Preliminary testing and characterization of the LNA is available [here](Schemati
 
 The instructions must be followed in order to ensure all dependencies are satisfied.
 
+### PDK Selection
+
+First, select the correct PDK in the IIC-OSIC-TOOLS container with the following command.
+
+```
+sak-pdk gf180mcuD
+```
+
 ### Schematic Level Performance Validation
 
 To verify the performance of the schematic level simulations of the LNA, enter the `Schematic` directory.

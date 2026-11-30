@@ -8,5 +8,7 @@ Layout/LNA/drc_results.txt
 Layout/LNA/lvs_results.txt
 Layout/LNA/backups/
 Layout/backups/
+Layout/Pad/output/
 Schematic/LNA/Testing/*/
-Schematic/LNA/Testing/*/
+
+
