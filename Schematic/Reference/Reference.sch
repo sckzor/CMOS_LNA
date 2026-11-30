@@ -1,6 +1,6 @@
 <Qucs Schematic 26.1.1>
 <Properties>
-  <View=-1095,-377,662,605,0.897149,0,0>
+  <View=-617,-376,935,817,0.741445,0,0>
   <Grid=10,10,1>
   <DataSet=Reference.dat>
   <DataDisplay=Reference.dpl>
@@ -52,8 +52,6 @@
   <GND * 1 50 430 0 0 0 0>
   <GND * 1 -130 430 0 0 0 0>
   <GND * 1 -280 350 0 0 0 0>
-  <MOS_SPICE X3 1 -230 -60 0 34 1 2 "X" 1 "4" 1 "nmos" 1 "nfet_06v0 L=4u W=10u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)' ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0" 0 "" 0 "" 0 "" 0 "" 0>
-  <MOS_SPICE X4 1 -90 -230 0 34 1 2 "X" 1 "4" 1 "pmos" 1 "pfet_03v3 L=0.3u W=0.6u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)' ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0" 0 "" 0 "" 0 "" 0 "" 0>
   <MOS_SPICE X5 1 -90 -60 -26 34 0 0 "X" 1 "4" 1 "nmos" 1 "nfet_06v0 L=4u W=10u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)' ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0" 0 "" 0 "" 0 "" 0 "" 0>
   <Port TBias 1 40 -210 -72 -23 0 3 "7" 1 "analog" 0>
   <GND * 1 -270 -40 0 0 0 0>
@@ -61,6 +59,8 @@
   <GND * 1 -90 50 0 0 0 0>
   <GND * 1 -50 -40 0 0 0 0>
   <Sub SUB2 1 -340 150 -26 192 0 0 "./Schematic/Reference/LDO.sch" 0>
+  <MOS_SPICE X4 1 -90 -230 0 34 1 2 "X" 1 "4" 1 "pmos" 1 "pfet_03v3 L=0.3u W=0.6u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)' ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0" 0 "" 0 "" 0 "" 0 "" 0>
+  <MOS_SPICE X3 1 -230 -60 0 34 1 2 "X" 1 "4" 1 "nmos" 1 "nfet_06v0 L=4u W=10u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)' ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0" 0 "" 0 "" 0 "" 0 "" 0>
 </Components>
 <Wires>
   <-100 270 -100 310 "" 0 0 0 "">

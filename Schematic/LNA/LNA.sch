@@ -1,6 +1,6 @@
 <Qucs Schematic 26.1.1>
 <Properties>
-  <View=-2270,-678,160,680,0.648827,1,0>
+  <View=-3096,-610,955,1107,0.648827,570,0>
   <Grid=10,10,1>
   <DataSet=LNA.dat>
   <DataDisplay=LNA.dpl>
@@ -118,8 +118,11 @@
   <Text -420 270 12 #000000 0 "Gain Stage">
   <Text -70 60 12 #000000 0 "Output Buffer Amplifier">
   <Text -1550 260 12 #000000 0 "Reference Bias Generator">
-  <Text -1890 320 12 #ff0000 0 "Provided By Harness \nBand Gap Reference">
-  <Text -2230 -480 12 #ff0000 0 "Provided By Harness \nVoltage Rail">
+  <Text -1480 10 12 #ff0000 0 "Provided By Harness \nBand Gap Reference">
+  <Text -1650 -290 12 #ff0000 0 "Provided By Harness \nVoltage Rail">
   <Text 20 110 12 #ff0000 0 "Pad Ring Pin">
   <Text -1150 230 12 #ff0000 0 "Pad Ring Pin">
+  <Text -2030 -50 12 #ff0000 0 "Provided By \nHarness iDAC">
+  <Text -2030 10 12 #ff0000 0 "Provided By \nHarness iDAC">
+  <Text -1250 -180 12 #ff0000 0 "Provided By \nHarness vDAC">
 </Paintings>
