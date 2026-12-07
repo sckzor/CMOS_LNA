@@ -50,8 +50,8 @@ The input buffer is a common gate amplifier that provides a high quality impedan
 |Name|Type|Width|Length|Oxide Thickness|
 |-------|-----|-------|--------|-------------------|
 | M1 | pfet | 50.0u | 0.28u | Thin (3v3) |
-| M2 | nfet | 50.0u | 0.28u | Thin (3v3) |
-| R2 | ppolyf_s | 1u | 9u | - |
+| M2 | nfet | 200.0u | 0.28u | Thin (3v3) |
+| R2 | ppolyf_u | 4u | 4u | - |
 
 
 ### Gain Stage
@@ -163,7 +163,12 @@ Preliminary testing and characterization of the LNA is available [here](Schemati
 
 ### S Parameter Corner Test Bench
 
+#### S Parameters (Rectangular Plot)
 ![S Parameter](/Images/Schematic/s_parameters_corners.svg)
+#### S Parameters (Smith Plot)
+![S Parameter Smith](/Images/Schematic/s_parameters_smith.svg)
+#### Noise Figure
+![S Parameter Smith](/Images/Schematic/noise_figure_corners.svg)
 
 ### S Parameter Monte Carlo Test Bench
 
@@ -194,7 +199,12 @@ Preliminary testing and characterization of the LNA is available [here](Schemati
 
 ### S Parameter Corner Test Bench
 
+#### S Parameters (Rectangular Plot)
 ![S Parameter](/Images/Layout/s_parameters_corners.svg)
+#### S Parameters (Smith Plot)
+![S Parameter Smith](/Images/Layout/s_parameters_smith.svg)
+#### Noise Figure
+![S Parameter Smith](/Images/Layout/noise_figure_corners.svg)
 
 ### S Parameter Monte Carlo Test Bench
 
@@ -223,16 +233,6 @@ Preliminary testing and characterization of the LNA is available [here](Schemati
 
 
 ## Validation Instructions
-
-The instructions must be followed in order to ensure all dependencies are satisfied.
-
-### PDK Selection
-
-First, select the correct PDK in the IIC-OSIC-TOOLS container with the following command.
-
-```
-sak-pdk gf180mcuD
-```
 
 ### Schematic Level Performance Validation
 
@@ -263,22 +263,6 @@ Schematic/LNA/Testing/LNA_Testing_Linearity_corners/linearity_corners.svg
 
 Verify that these performance metrics match the specifications.
 
-### Layout LVS and DRC Validation
-
-To generate the netlists needed for LVS, navigate to the `Schematic` directory in the repository root and run the following command.
-
-```
-make lvs-net-gen
-```
-
-This will run qucs-s, generating the following spice netlist files
-
-```
-Schematic/Netlists/gain_stage_netlist.cir
-Schematic/Netlists/input_buffer_netlist.cir
-Schematic/Netlists/output_buffer_netlist.cir
-Schematic/Netlists/reference_netlist.cir
-```
 
 ### Layout LVS and DRC Validation
 
