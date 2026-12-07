@@ -1,6 +1,6 @@
 <Qucs Schematic 26.1.1>
 <Properties>
-  <View=-589,-322,1076,574,0.983227,61,0>
+  <View=-615,-232,641,507,1.25499,0,46>
   <Grid=10,10,1>
   <DataSet=InputBuffer.dat>
   <DataDisplay=InputBuffer.dpl>
@@ -52,10 +52,10 @@
   <MOS_SPICE X1 1 80 -70 -26 34 0 0 "X" 1 "4" 1 "pmos" 1 "pfet_03v3 L=0.28u W=10.0u nf=5 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)' ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0" 0 "" 0 "" 0 "" 0 "" 0>
   <GND * 1 -170 380 0 0 0 0>
   <GND * 1 -20 110 0 0 0 0>
-  <MOS_SPICE X2 1 80 190 -26 34 0 0 "X" 1 "4" 1 "nmos" 1 "nfet_03v3 L=0.28u W=40.00u nf=5 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)' ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0" 0 "" 0 "" 0 "" 0 "" 0>
   <C_SPICE C3 1 -170 330 17 -26 0 1 "cap_mim_2f0fF c_width=30u c_length=30u" 0 "" 0 "" 0 "" 0 "" 0 "2" 1 "X" 1>
   <C_SPICE C4 1 -20 60 17 -26 0 1 "cap_mim_2f0fF c_width=30u c_length=30u" 0 "" 0 "" 0 "" 0 "" 0 "2" 1 "X" 1>
   <R_SPICE R2 1 80 350 15 -26 0 1 "ppolyf_u r_width=4u r_length=4u" 0 "" 0 "" 0 "" 0 "" 0 "3" 1 "X" 1>
+  <MOS_SPICE X2 1 80 190 -26 34 0 0 "X" 1 "4" 1 "nmos" 1 "nfet_03v3 L=0.28u W=40.00u nf=5 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)' ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0" 0 "" 0 "" 0 "" 0 "" 0>
 </Components>
 <Wires>
   <80 -150 130 -150 "" 0 0 0 "">
@@ -87,7 +87,7 @@
   <-170 360 -170 380 "" 0 0 0 "">
   <-20 90 -20 110 "" 0 0 0 "">
   <-20 -70 -20 30 "" 0 0 0 "">
-  <50 -70 -20 -70 "" 0 0 0 "">
+  <-20 -70 50 -70 "" 0 0 0 "">
 </Wires>
 <Diagrams>
 </Diagrams>

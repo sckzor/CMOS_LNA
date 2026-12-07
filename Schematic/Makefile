@@ -6,6 +6,8 @@ default:
 images:
 	mkdir -p ../Images/Schematic
 	cp $(TEST_DIR)/LNA_Testing_S_Parameters_corners/s_parameters_corners.svg ../Images/Schematic/
+	cp $(TEST_DIR)/LNA_Testing_S_Parameters_corners/s_parameters_smith.svg ../Images/Schematic/
+	cp $(TEST_DIR)/LNA_Testing_S_Parameters_corners/noise_figure_corners.svg ../Images/Schematic/
 	cp $(TEST_DIR)/LNA_Testing_S_Parameters_MC/mc_sp_data.svg ../Images/Schematic/
 	cp $(TEST_DIR)/LNA_Testing_Temp_corners/temp_corners.svg ../Images/Schematic/
 	cp $(TEST_DIR)/LNA_Testing_Power_corners/power_corners.svg ../Images/Schematic/
@@ -15,6 +17,8 @@ images:
 
 	mkdir -p ../Images/Layout
 	cp $(TEST_DIR)/LNA_Layout_Testing_S_Parameters_corners/s_parameters_corners.svg ../Images/Layout/
+	cp $(TEST_DIR)/LNA_Layout_Testing_S_Parameters_corners/s_parameters_smith.svg ../Images/Layout/
+	cp $(TEST_DIR)/LNA_Layout_Testing_S_Parameters_corners/noise_figure_corners.svg ../Images/Layout/
 	cp $(TEST_DIR)/LNA_Layout_Testing_S_Parameters_MC/mc_sp_data.svg ../Images/Layout/
 	cp $(TEST_DIR)/LNA_Layout_Testing_Temp_corners/temp_corners.svg ../Images/Layout/
 	cp $(TEST_DIR)/LNA_Layout_Testing_Power_corners/power_corners.svg ../Images/Layout/

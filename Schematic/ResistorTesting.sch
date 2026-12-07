@@ -1,6 +1,6 @@
 <Qucs Schematic 26.1.1>
 <Properties>
-  <View=-1021,-253,2163,1247,0.587188,0,0>
+  <View=-992,-330,2162,986,0.859702,449,0>
   <Grid=10,10,1>
   <DataSet=ResistorTesting.dat>
   <DataDisplay=ResistorTesting.dpl>
