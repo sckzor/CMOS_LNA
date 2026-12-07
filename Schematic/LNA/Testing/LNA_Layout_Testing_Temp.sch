@@ -31,7 +31,6 @@
   <Vdc V2 1 -20 -250 -84 -26 1 1 "3.3 V" 1>
   <GND * 1 -20 -200 0 0 0 0>
   <GND * 1 600 40 0 0 0 0>
-  <Idc I2 1 110 -250 -77 -26 0 3 "16 uA" 1>
   <NutmegEq NutmegEq3 1 354 153 -31 16 0 0 "ALL" 1 "delta=(s_1_1 * s_2_2) - (s_1_2 * s_2_1)" 1 "rollett=(1 - (abs(s_1_1) ^ 2) - (abs(s_2_2) ^ 2) + (abs(delta) ^ 2))  / max((2 * abs(s_1_2 * s_2_1)), 1e-12)" 1 "mu=(1 - (abs(s_1_1) ^ 2))  / ( abs((s_2_2 - (delta * conj(s_1_1)))) + abs(s_1_2 * s_2_1) )" 1 "min_rollett=minimum(rollett)" 1>
   <Sub SUB1 1 490 -130 -26 195 0 0 "Schematic/LNA/LNA_Layout.sch" 0>
   <SpiceInclude SpiceInclude1 1 -636 -507 -37 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/design.ngspice" 1 "" 0 "" 0 "" 0 "" 0>
@@ -42,6 +41,7 @@
   <SpiceLib SpiceLib5 1 -660 -421 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "typical" 1>
   <SpiceLib SpiceLib6 1 -660 29 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "diode_typical" 1>
   <Vdc V3 1 600 10 18 -26 0 1 "3 V" 1>
+  <Idc I2 1 110 -250 -77 -26 0 3 "12 uA" 1>
 </Components>
 <Wires>
   <290 -180 410 -180 "" 0 0 0 "">

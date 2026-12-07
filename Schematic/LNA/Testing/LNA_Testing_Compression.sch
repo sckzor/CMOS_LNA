@@ -1,6 +1,6 @@
 <Qucs Schematic 26.1.1>
 <Properties>
-  <View=-1076,-541,1530,916,0.604667,0,0>
+  <View=-947,-502,1659,955,0.604667,0,0>
   <Grid=10,10,1>
   <DataSet=LNA_Testing_Compression.dat>
   <DataDisplay=LNA_Testing_Compression.dpl>

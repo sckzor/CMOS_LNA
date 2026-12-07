@@ -1,6 +1,6 @@
 <Qucs Schematic 26.1.1>
 <Properties>
-  <View=-1135,-535,1979,654,0.74088,339,0>
+  <View=-1095,-571,2019,1170,0.506031,0,0>
   <Grid=10,10,1>
   <DataSet=LNA_Layout_Testing_Power.dat>
   <DataDisplay=LNA_Layout_Testing_Power.dpl>
@@ -41,7 +41,7 @@
   <SpiceLib SpiceLib6 1 -640 19 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "diode_typical" 1>
   <Vdc V3 1 500 30 18 -26 0 1 "3 V" 1>
   <NutmegEq NutmegEq1 1 -390 310 -31 16 0 0 "ALL" 1 "curr_mA=I(V2) * -1000" 1 "pow=I(V2) * -3.3" 1 "avg_pow=mean(pow)" 1 "avg_curr=mean(curr_mA)" 1 "vbias_curr=I(V3)" 1>
-  <Idc I2 1 -40 -150 -77 -26 0 3 "8 uA" 1>
+  <Idc I2 1 -40 -150 -77 -26 0 3 "12 uA" 1>
 </Components>
 <Wires>
   <40 -160 40 -140 "" 0 0 0 "">
