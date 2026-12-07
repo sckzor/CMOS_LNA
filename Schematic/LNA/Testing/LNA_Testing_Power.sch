@@ -1,6 +1,6 @@
 <Qucs Schematic 26.1.1>
 <Properties>
-  <View=-1052,-552,1932,1454,0.615835,262,354>
+  <View=-1189,-550,1459,1214,0.615835,0,26>
   <Grid=10,10,1>
   <DataSet=LNA_Testing_Power.dat>
   <DataDisplay=LNA_Testing_Power.dpl>
@@ -81,8 +81,8 @@
   <Rect -82 1129 702 449 3 #c0c0c0 1 00 1 0 2e-09 2e-08 1 0.0195527 0.002 0.0331832 1 -1 0.2 1 315 0 225 1 0 0 "" "" "">
 	<"ngspice/tran.curr_ma" #ff0000 0 3 0 0 0>
   </Rect>
-  <Rect 698 1129 702 449 3 #c0c0c0 1 00 1 0 2e-09 2e-08 1 0.00869122 0.005 0.04 1 -1 0.2 1 315 0 225 1 0 0 "" "" "">
-	<"ngspice/tran.pow" #0000ff 0 3 0 0 0>
+  <Rect 738 1129 702 449 3 #c0c0c0 1 00 1 0 2e-09 2e-08 1 0.00869122 0.005 0.04 1 -1 0.2 1 315 0 225 1 0 0 "" "" "">
+	<"ngspice/tran.curr_bias_ma" #0000ff 0 3 0 0 0>
   </Rect>
 </Diagrams>
 <Paintings>
