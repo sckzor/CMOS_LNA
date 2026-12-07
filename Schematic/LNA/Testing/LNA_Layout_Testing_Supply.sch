@@ -1,6 +1,6 @@
 <Qucs Schematic 26.1.1>
 <Properties>
-  <View=-1012,-1076,1582,869,1.30241,797,619>
+  <View=-1012,-581,1582,869,0.607586,0,0>
   <Grid=10,10,1>
   <DataSet=LNA_Layout_Testing_Supply.dat>
   <DataDisplay=LNA_Layout_Testing_Supply.dpl>
@@ -40,8 +40,8 @@
   <SpiceLib SpiceLib4 1 -580 -81 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "res_typical" 1>
   <SpiceLib SpiceLib5 1 -580 -441 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "typical" 1>
   <SpiceLib SpiceLib6 1 -580 9 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "diode_typical" 1>
-  <Vdc V3 1 680 -20 18 -26 0 1 "3 V" 1>
-  <Idc I2 1 190 -280 -77 -26 0 3 "20 uA" 1>
+  <Idc I2 1 190 -280 -77 -26 0 3 "16 uA" 1>
+  <Vdc V3 1 680 -20 18 -26 0 1 "2.0 V" 1>
 </Components>
 <Wires>
   <370 -210 490 -210 "" 0 0 0 "">
