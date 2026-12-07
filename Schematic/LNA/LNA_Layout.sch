@@ -1,6 +1,6 @@
 <Qucs Schematic 26.1.1>
 <Properties>
-  <View=-1566,-273,728,1009,0.687117,0,0>
+  <View=-527,-60,717,635,1.26688,0,0>
   <Grid=10,10,1>
   <DataSet=LNA_Layout.dat>
   <DataDisplay=LNA_Layout.dpl>
@@ -51,11 +51,11 @@
   <Port Vbias 1 -180 400 -23 12 0 0 "8" 1 "analog" 0>
   <GND * 1 20 510 0 0 0 0>
   <GND * 1 -90 340 0 0 0 3>
-  <SPICE X1 1 20 280 -26 -239 0 0 "/foss/designs/LNA/MkIV/Layout/output/TOP_fixed.pex.spice" 1 "_netInputBuffer,_netTbias,_netOutput,_netGainStage2,_netGainStage1,_netInput,_netiDAC2,_netDiv,_netGND,_netVDD,_netvDAC,_netBandGap,_netiDAC1" 0 "yes" 0 "none" 0 "" 0>
   <GND * 1 -330 240 0 0 0 0>
   <C C1 1 -330 210 17 -26 0 1 "2.2 pF" 1 "" 0 "neutral" 0>
   <GND * 1 270 300 0 0 0 0>
   <C C2 1 270 270 17 -26 0 1 "2.2 pF" 1 "" 0 "neutral" 0>
+  <SPICE X2 1 20 280 -26 -239 0 0 "Layout/output/TOP_fixed.pex.spice" 1 "_netInputBuffer,_netTbias,_netOutput,_netGainStage2,_netGainStage1,_netInput,_netiDAC2,_netDiv,_netGND,_netVDD,_netvDAC,_netBandGap,_netiDAC1" 0 "yes" 0 "none" 0 "" 0>
 </Components>
 <Wires>
   <50 340 160 340 "" 0 0 0 "">

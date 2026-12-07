@@ -1,6 +1,6 @@
 <Qucs Schematic 26.1.1>
 <Properties>
-  <View=-926,-451,1435,869,0.667424,0,0>
+  <View=-926,-581,1582,849,1.30241,835,208>
   <Grid=10,10,1>
   <DataSet=LNA_Layout_Testing_Supply.dat>
   <DataDisplay=LNA_Layout_Testing_Supply.dpl>
@@ -16,11 +16,6 @@
 <Symbol>
 </Symbol>
 <Components>
-  <SpiceInclude SpiceInclude1 1 -616 -397 -37 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/design.ngspice" 1 "" 0 "" 0 "" 0 "" 0>
-  <SpiceLib SpiceLib1 1 -640 -221 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "bjt_typical" 1>
-  <SpiceLib SpiceLib2 1 -640 -131 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "cap_mim" 1>
-  <SpiceLib SpiceLib3 1 -640 -41 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "mimcap_typical" 1>
-  <SpiceLib SpiceLib4 1 -640 49 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "res_typical" 1>
   <SpicePar SpicePar1 1 -156 163 -29 16 0 0 "sw_stat_global=0" 1 "sw_stat_mismatch=0" 1>
   <NutmegEq NutmegEq2 1 64 163 -31 16 0 0 "ALL" 1 "s11_db=dB(s_1_1)" 1 "s21_db=dB(s_2_1)" 1 "s12_db=dB(s_1_2)" 1 "s22_db=dB(s_2_2)" 1 "max_gain=vecmax(s21_db)" 1>
   <.SP SP1 1 -356 143 0 50 0 0 "lin" 1 "1 MHz" 1 "3 GHz" 1 "200" 1 "yes" 0 "1" 0 "2" 0 "no" 0 "no" 0>
@@ -34,13 +29,19 @@
   <C C2 1 710 -160 -26 17 1 2 "10 pF" 1 "" 0 "neutral" 0>
   <Vdc V2 1 60 -280 -84 -26 1 1 "3.3 V" 1>
   <GND * 1 60 -230 0 0 0 0>
-  <Vdc V3 1 680 -20 18 -26 0 1 "2.5 V" 1>
   <GND * 1 680 10 0 0 0 0>
   <.SW SW1 1 -520 140 0 50 0 0 "SP1" 1 "lin" 1 "V2" 1 "0 V" 1 "4 V" 1 "100" 1>
   <NutmegEq NutmegEq3 1 354 153 -31 16 0 0 "ALL" 1 "delta=(s_1_1 * s_2_2) - (s_1_2 * s_2_1)" 1 "rollett=(1 - (abs(s_1_1) ^ 2) - (abs(s_2_2) ^ 2) + (abs(delta) ^ 2))  / max((2 * abs(s_1_2 * s_2_1)), 1e-12)" 1 "mu=(1 - (abs(s_1_1) ^ 2))  / ( abs((s_2_2 - (delta * conj(s_1_1)))) + abs(s_1_2 * s_2_1) )" 1 "min_rollett=minimum(rollett)" 1>
   <Idc I2 1 190 -280 -77 -26 0 3 "16 uA" 1>
-  <SpiceLib SpiceLib5 1 -640 -311 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "typical" 1>
   <Sub SUB1 1 570 -160 -26 195 0 0 "Schematic/LNA/LNA_Layout.sch" 0>
+  <SpiceInclude SpiceInclude1 1 -556 -527 -37 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/design.ngspice" 1 "" 0 "" 0 "" 0 "" 0>
+  <SpiceLib SpiceLib1 1 -580 -351 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "bjt_typical" 1>
+  <SpiceLib SpiceLib2 1 -580 -261 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "cap_mim" 1>
+  <SpiceLib SpiceLib3 1 -580 -171 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "mimcap_typical" 1>
+  <SpiceLib SpiceLib4 1 -580 -81 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "res_typical" 1>
+  <SpiceLib SpiceLib5 1 -580 -441 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "typical" 1>
+  <SpiceLib SpiceLib6 1 -580 9 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "diode_typical" 1>
+  <Vdc V3 1 680 -20 18 -26 0 1 "3 V" 1>
 </Components>
 <Wires>
   <370 -210 490 -210 "" 0 0 0 "">

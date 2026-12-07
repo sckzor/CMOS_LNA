@@ -95,5 +95,6 @@ lvs:
 	  
 pex:
 	kpex --pdk gf180mcuD --magic --magicrc gf180mcuD.magicrc.custom --magic_pre_flatten  --magic_mode RC --gds $(GDS_DIR)/LNA.klay.gds
+	kpex --pdk gf180mcuD --magic --magicrc gf180mcuD.magicrc.custom --magic_pre_flatten  --magic_mode CC --gds $(GDS_DIR)/LNA.klay.gds
 	python3 Fix_LNA_BJT.py output/LNA__TOP/magic_RC/TOP.pex.spice --comment -o output/TOP_fixed.pex.spice
 

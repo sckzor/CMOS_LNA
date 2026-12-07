@@ -1,6 +1,6 @@
 <Qucs Schematic 26.1.1>
 <Properties>
-  <View=-1020,-451,2107,1297,0.504005,0,0>
+  <View=-1110,-551,2196,1297,0.476732,0,0>
   <Grid=10,10,1>
   <DataSet=LNA_Layout_Testing_Linearity.dat>
   <DataDisplay=LNA_Layout_Testing_Linearity.dpl>
@@ -16,11 +16,6 @@
 <Symbol>
 </Symbol>
 <Components>
-  <SpiceInclude SpiceInclude1 1 -616 -397 -37 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/design.ngspice" 1 "" 0 "" 0 "" 0 "" 0>
-  <SpiceLib SpiceLib1 1 -640 -221 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "bjt_typical" 1>
-  <SpiceLib SpiceLib2 1 -640 -131 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "cap_mim" 1>
-  <SpiceLib SpiceLib3 1 -640 -41 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "mimcap_typical" 1>
-  <SpiceLib SpiceLib4 1 -640 49 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "res_typical" 1>
   <SpicePar SpicePar1 1 -156 163 -29 16 0 0 "sw_stat_global=0" 1 "sw_stat_mismatch=0" 1 "fnoicor=1" 1 "p_val=-60" 1>
   <.FFT FFT1 0 -646 153 0 50 0 0 "10GHz" 1 "0.2MHz" 1 "hanning" 1 "2" 0 "0" 0 "yes" 0>
   <GND * 1 750 -40 0 0 0 0>
@@ -36,12 +31,18 @@
   <GND * 1 1280 -100 0 0 0 0>
   <Pac P5 1 600 -70 -106 -26 1 1 "1" 1 "100 Ohm" 1 "{p_val}" 0 "1.75 GHz" 0 "26.85" 0 "true" 0 "false" 0>
   <Pac P3 1 750 -70 -106 -26 1 1 "2" 1 "100 Ohm" 1 "{p_val}" 0 "1.7 GHz" 0 "26.85" 0 "true" 0 "false" 0>
-  <Vdc V5 1 1070 20 18 -26 0 1 "2.5 V" 1>
   <GND * 1 1070 50 0 0 0 0>
-  <SpiceLib SpiceLib5 1 -640 -311 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "typical" 1>
-  <Idc I2 1 470 -160 -77 -26 0 3 "8 uA" 1>
   <Sub SUB2 1 960 -120 -26 195 0 0 "Schematic/LNA/LNA_Layout.sch" 0>
   <.CUSTOMSIM CUSTOM1 1 -470 160 0 31 0 0 "set appendwrite\n  \nalterparam P_val = -30\nreset\ntran 2.5e-11 220e-9 20e-9\nset specwindow=hanning\nlinearize v(input) v(output) \nfft v(input) v(output) \nlet out_p1 = v(output)\nlet out_p1_db = (log10(out_p1) * 20) - (10 * log10(50)) + 30\nlet in_p1 = v(input)\nlet in_p1_db = (log10(in_p1) * 20) - (10 * log10(50)) + 30\n\n\nwrite linearity_p1.raw in_p1 out_p1\n\n\nalterparam P_val = -8\nreset\ntran 2.5e-11 220e-9 20e-9\nset specwindow=none\nlinearize v(input) v(output) \nfft v(input) v(output) \nlet out_p2 = v(output)\nlet out_p2_db = (log10(out_p2) * 20) - (10 * log10(50)) + 30\nlet in_p2 = v(input)\nlet in_p2_db = (log10(in_p2) * 20) - (10 * log10(50)) + 30\n\n\nwrite linearity_p2.raw in_p2 out_p2\nreset\n\nunset appendwrite\n\n" 1 "" 0 "linearity_p1.raw;linearity_p2.raw" 0>
+  <SpiceInclude SpiceInclude1 1 -616 -497 -37 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/design.ngspice" 1 "" 0 "" 0 "" 0 "" 0>
+  <SpiceLib SpiceLib1 1 -640 -321 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "bjt_typical" 1>
+  <SpiceLib SpiceLib2 1 -640 -231 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "cap_mim" 1>
+  <SpiceLib SpiceLib3 1 -640 -141 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "mimcap_typical" 1>
+  <SpiceLib SpiceLib4 1 -640 -51 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "res_typical" 1>
+  <SpiceLib SpiceLib5 1 -640 -411 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "typical" 1>
+  <SpiceLib SpiceLib6 1 -640 39 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "diode_typical" 1>
+  <Vdc V5 1 1070 20 18 -26 0 1 "3 V" 1>
+  <Idc I2 1 470 -160 -77 -26 0 3 "16 uA" 1>
 </Components>
 <Wires>
   <620 -170 880 -170 "" 0 0 0 "">
@@ -77,23 +78,23 @@
 <Diagrams>
   <Rect 1040 1077 696 419 3 #c0c0c0 1 00 0 0 5e+08 5e+09 1 -0.005 0.005 0.04 1 -1 0.2 1 315 0 225 1 0 0 "" "" "">
 	<"ngspice/ac.out_p1" #ff0000 0 3 0 0 0>
-	  <Mkr 1.69992e+09/0/0/0/0 307 -353 3 1 0>
-	  <Mkr 1.74991e+09/0/0/0/0 304 -298 3 1 0>
+	  <Mkr 1.69992e+09/0/0/0/0/0/0/0/0 307 -353 3 1 0>
+	  <Mkr 1.74991e+09/0/0/0/0/0/0/0/0 304 -298 3 1 0>
   </Rect>
   <Rect 1040 566 700 416 3 #c0c0c0 1 00 0 0 5e+08 3e+09 1 -0.00567761 0.01 0.0624558 1 -1 0.2 1 315 0 225 1 0 0 "" "" "">
 	<"ngspice/ac.out_p2" #ff0000 0 3 0 0 0>
-	  <Mkr 1.69992e+09/0/0/0/0 447 -341 3 1 0>
-	  <Mkr 1.74991e+09/0/0/0/0 448 -279 3 1 0>
-	  <Mkr 1.79991e+09/0/0/0/0 90 -222 3 1 0>
-	  <Mkr 1.64992e+09/0/0/0/0 95 -156 3 1 0>
+	  <Mkr 1.69992e+09/0/0/0/0/0/0/0/0 447 -341 3 1 0>
+	  <Mkr 1.74991e+09/0/0/0/0/0/0/0/0 448 -279 3 1 0>
+	  <Mkr 1.79991e+09/0/0/0/0/0/0/0/0 90 -222 3 1 0>
+	  <Mkr 1.64992e+09/0/0/0/0/0/0/0/0 95 -156 3 1 0>
   </Rect>
   <Rect 210 1077 696 419 3 #c0c0c0 1 00 0 0 5e+08 5e+09 1 -0.000750717 0.002 0.00825788 1 -1 0.2 1 315 0 225 1 0 0 "" "" "">
 	<"ngspice/ac.in_p1" #0000ff 0 3 0 0 0>
-	  <Mkr 1.74991e+09/0/0/0/0 304 -333 3 1 0>
+	  <Mkr 1.74991e+09/0/0/0/0/0/0/0/0 304 -333 3 1 0>
   </Rect>
   <Rect 210 566 700 416 3 #c0c0c0 1 00 0 0 5e+08 5e+09 1 -0.00235958 0.005 0.0259685 1 -1 0.2 1 315 0 225 1 0 0 "" "" "">
 	<"ngspice/ac.in_p2" #0000ff 0 3 0 0 0>
-	  <Mkr 1.74991e+09/0/0/0/0 325 -349 3 1 0>
+	  <Mkr 1.74991e+09/0/0/0/0/0/0/0/0 325 -349 3 1 0>
   </Rect>
 </Diagrams>
 <Paintings>

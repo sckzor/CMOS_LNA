@@ -1,6 +1,6 @@
 <Qucs Schematic 26.1.1>
 <Properties>
-  <View=371,147,1578,822,1.30519,0,0>
+  <View=-103,-94,2036,1102,0.736743,0,0>
   <Grid=10,10,1>
   <DataSet=InputBuffer_LVS_SS.dat>
   <DataDisplay=InputBuffer_LVS_SS.dpl>
@@ -14,6 +14,11 @@
   <FrameText3=Revision:>
 </Properties>
 <Symbol>
+  <.ID -20 -16 SUB>
+  <Line -20 20 40 0 #000080 2 1>
+  <Line 20 20 0 -40 #000080 2 1>
+  <Line -20 -20 40 0 #000080 2 1>
+  <Line -20 20 0 -40 #000080 2 1>
 </Symbol>
 <Components>
   <.DC DC1 1 970 190 0 31 0 0 "26.85" 0 "0.001" 0 "1 pA" 0 "1 uV" 0 "no" 0 "150" 0 "no" 0 "none" 0 "CroutLU" 0>

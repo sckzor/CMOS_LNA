@@ -27,7 +27,9 @@ validate-sch: s-parameters temp power supply compression linearity s-parameters-
 s-parameters: $(TEST_DIR)/Corner_Simulation.py $(TEST_DIR)/LNA_Testing_S_Parameters.sch $(TEST_DIR)/S_Parameter_Plot.py
 	python3 $(TEST_DIR)/Corner_Simulation.py -d ../ $(TEST_DIR)/LNA_Testing_S_Parameters.sch 
 	python3 $(TEST_DIR)/S_Parameter_Plot.py $(TEST_DIR)/LNA_Testing_S_Parameters_corners/
-
+	python3 $(TEST_DIR)/S_Parameter_Smith_Plot.py $(TEST_DIR)/LNA_Testing_S_Parameters_corners/
+	python3 $(TEST_DIR)/Noise_Plot.py $(TEST_DIR)/LNA_Testing_S_Parameters_corners/
+	
 temp:  $(TEST_DIR)/Corner_Simulation.py $(TEST_DIR)/LNA_Testing_Temp.sch $(TEST_DIR)/Temp_Plot.py
 	python3 $(TEST_DIR)/Corner_Simulation.py -d ../ $(TEST_DIR)/LNA_Testing_Temp.sch 
 	python3 $(TEST_DIR)/Temp_Plot.py $(TEST_DIR)/LNA_Testing_Temp_corners/
@@ -57,6 +59,8 @@ validate-lay: s-parameters-lay temp-lay power-lay supply-lay compression-lay lin
 s-parameters-lay: $(TEST_DIR)/Corner_Simulation.py $(TEST_DIR)/LNA_Layout_Testing_S_Parameters.sch $(TEST_DIR)/S_Parameter_Plot.py
 	python3 $(TEST_DIR)/Corner_Simulation.py -d ../ $(TEST_DIR)/LNA_Layout_Testing_S_Parameters.sch 
 	python3 $(TEST_DIR)/S_Parameter_Plot.py $(TEST_DIR)/LNA_Layout_Testing_S_Parameters_corners/
+	python3 $(TEST_DIR)/S_Parameter_Smith_Plot.py $(TEST_DIR)/LNA_Layout_Testing_S_Parameters_corners/
+	python3 $(TEST_DIR)/Noise_Plot.py $(TEST_DIR)/LNA_Layout_Testing_S_Parameters_corners/
 
 temp-lay:  $(TEST_DIR)/Corner_Simulation.py $(TEST_DIR)/LNA_Layout_Testing_Temp.sch $(TEST_DIR)/Temp_Plot.py
 	python3 $(TEST_DIR)/Corner_Simulation.py -d ../ $(TEST_DIR)/LNA_Layout_Testing_Temp.sch 
