@@ -42,7 +42,7 @@
   <SpiceLib SpiceLib5 1 -640 -411 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "typical" 1>
   <SpiceLib SpiceLib6 1 -640 39 -14 16 0 0 "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" 1 "diode_typical" 1>
   <Vdc V5 1 1070 20 18 -26 0 1 "3 V" 1>
-  <Idc I2 1 470 -160 -77 -26 0 3 "12 uA" 1>
+  <Idc I2 1 470 -160 -77 -26 0 3 "20 uA" 1>
 </Components>
 <Wires>
   <620 -170 880 -170 "" 0 0 0 "">
